@@ -9,5 +9,5 @@ Communication Plan:
 
 //TODO 
 * Modify the README document.
-* Customize the issues.
+* Customize the issues.  // Colors and explanations seems good, no need to change them. Maybe we can add a few more.
 * Create issues and assign them. 
