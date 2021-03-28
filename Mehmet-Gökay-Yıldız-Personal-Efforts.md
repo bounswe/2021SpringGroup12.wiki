@@ -17,13 +17,11 @@
   - ***Date and Time:** 27 March 2021, 19:00 - 20:00
   - **Duration:** 60 mins
   - **Type of Work:** Research
-
-- 4.
-  - **Task:** Updating the README file(Issue #2)
-  - **Date and Time:** 28 March 2021, 21:30- 22:00
-  - **Duration:** 30 mins
-  - **Type of Work:** README preperation
-
+- 4. 
+  - **Task:** Repository research.
+  - **Date and Time:** 28 March  2021, 20:00- 21:00
+  - **Duration:** 60 mins
+  - **Type of Work:** Research
 
 - 5.
   - **Task:** Created personal wiki page.
@@ -31,12 +29,11 @@
   - **Duration:** 30 mins
   - **Type of Work:** Wiki page preperation
 
-
-- 6. 
-  - **Task:** Repository research.
-  - **Date and Time:** 28 March  2021, 20:00- 21:00
-  - **Duration:** 60 mins
-  - **Type of Work:** Research
+- 6.
+  - **Task:** Updating the README file(Issue #2)
+  - **Date and Time:** 28 March 2021, 21:30- 22:00
+  - **Duration:** 30 mins
+  - **Type of Work:** README preperation
 
 
 - 7.
