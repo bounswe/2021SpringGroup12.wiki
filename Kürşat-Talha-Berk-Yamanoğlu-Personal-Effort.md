@@ -25,9 +25,15 @@
   - **Type of Work:** Research
 
 - 5. 
-  - **Task:** Creating this page.
+  - **Task:** Creating this page
   - **Date and Time:** 29 March 2021, 23:00 - 23:15
   - **Duration:** 15 mins
   - **Type of Work:** Arrangement
-- Total: 3 hours 25 mins
+
+- 6. 
+  - **Task:** Adding Custom Side Bar to Wiki
+  - **Date and Time:** 29 March 2021, 23:30 - 00:15
+  - **Duration:** 45 mins
+  - **Type of Work:** Arrangement
+- Total: 4 hours 10 mins
 ***
