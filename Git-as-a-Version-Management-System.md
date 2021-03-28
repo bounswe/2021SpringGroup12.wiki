@@ -24,6 +24,7 @@ In a nutshell, git is a system that records changes to our files over time and l
     
 ### Git vs Github?
 ![](https://serkankaya.net/wp-content/uploads/2019/02/git-github.png)
+
 Github is a hosting service that lets you manage git repositories. Github is designed to help you manage projects that use git.[1]
 
 ### Why git?
