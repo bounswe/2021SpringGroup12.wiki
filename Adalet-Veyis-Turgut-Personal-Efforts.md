@@ -1,3 +1,5 @@
+## Week #1 (22.03.2021 - 29.03.2021)
+***
 - 1.
   - **Task:** Team meeting.
   - **Date and Time:** 26 March 2021, 21:30 - 22:10
@@ -48,3 +50,5 @@
   - **Date and Time:** 28 March 2021, 19:45 - 20:15
   - **Duration:** 30 mins
   - **Type of Work:** Organizing
+
+***
