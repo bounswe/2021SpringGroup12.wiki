@@ -15,6 +15,8 @@ Git is a Distributed type of VCS and also the most popular VCS in today's world.
 
 DVCS is a VCS that can contain multiple repositories where the users can have their own repositories. In addition to Git, Mercurial is also one of the popular DVCS. The below picture shows how the system works in general:
 
+![](https://media.geeksforgeeks.org/wp-content/uploads/20190624140226/distvcs.png)
+
 # What Is Git?
 Git is a free distributed version control system for observing changes in a project throughout time. It's launched in 2005 by Linus Torvalds -- the mastermind behind Linux.
 
