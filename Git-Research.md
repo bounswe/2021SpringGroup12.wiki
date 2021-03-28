@@ -1,0 +1,9 @@
+# What Is Git?
+* Git is a free distributed version control system for observing changes in a project throughout time. It's launched in 2005 by Linus Torvalds -- the mastermind behind Linux.
+* In a nutshell, git is a system that records changes to our files over time and lets us recall previous versions of those files, additional to let us work with other people and facilitates collaboration.
+    
+# Git vs Github?
+* Github is a hosting service that lets you manage git repositories. Github is designed to help you manage projects that use git.[1]
+
+# Why git?
+* To illustrate, think it that way: You are a game developer and deployed your first game, congrats! But after a while, you wanted to change the background music. That's simple, change the music and re-deploy. But if you regret this change and wanted to revert, this process is cumbersome if you are not using git. With git, you can revert with a few line of shell commands (** Reverting changes **). You may think like "I can copy the old version on my disk", you are right to some extent. But think that your game takes up 1Gb on your disk. At each update you make you take a copy, after a while your disk will fill up. At this point, git comes to the rescue, again. It is super-efficient, takes minimal space (** Storing old versions **). Now that your first game was a real success, you aim high. You need to work with other people like huge companies do to make great games. How will you exchange codes and keep track of others' progress? Are you going to copy the code to a thumb drive like cavemen? Of course not! You will use git to collaborate. Every person can download the codes and work on their machines, add some cool features and upload to the main (** Collaborative **). On the other hand, you can see the differences between each version of the project, this lets you observe the changes made easily (** Understand added and deleted lines **).
