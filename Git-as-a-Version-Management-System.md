@@ -54,6 +54,18 @@ commits and create Pull Requests.
 * Pull Request - Suggest some changes into the master branch.
 
 
+# How to Install?
+Installing git on different OS's are different. Generally, git comes installed by default in Linux and Mac machines. To check this you can open terminal and type:   `git version`. If it gives the version that is OK, if not you should install git.[5]
+## Install on Windows:
+* Go to [Git Installer for Windows](https://gitforwindows.org/) and follow the commands.
+## Install on Mac:
+* Go to [Git Installer for Mac](https://sourceforge.net/projects/git-osx-installer/files/git-2.23.0-intel-universal-mavericks.dmg/download?use_mirror=autoselect) and follow the commands.
+## Install on Mac from Homebrew:
+* If you have already installed Homebrew as a packet manager, you can type directly `brew install git` to install git.
+## Install on Ubuntu: 
+* To install git, you can run the following command `sudo apt-get install git-all`
+
+
 # Additional Links
 * https://www.atlassian.com/git/tutorials/what-is-git
 * https://www.youtube.com/watch?v=3RjQznt-8kE
@@ -63,3 +75,4 @@ commits and create Pull Requests.
 * [2]https://www.geeksforgeeks.org/version-control-systems/#:~:text=A%20version%20control%20system%20is,what%20change%20has%20been%20made.
 * [3]https://www.atlassian.com/git/glossary/terminology
 * [4]https://www.gfsis.org/files/library/pdf/3.pdf
+* [5]https://github.com/git-guides/install-git
