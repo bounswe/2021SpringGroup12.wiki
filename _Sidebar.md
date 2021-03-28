@@ -1,0 +1,66 @@
+# Home
+* [Home Page][home]
+
+[home]: https://github.com/bounswe/2021SpringGroup12/wiki/Home
+
+# Course Related
+* [Communication Plan][complan]
+
+[complan]: https://github.com/bounswe/2021SpringGroup12/wiki/Communication-Plan
+
+# Group Members
+* [Refika Kalyoncu][refika]
+* [Adalet Veyis Turgut][veyis]
+* [Ömer Yılmaz][omer]
+* [İhsan Gökcül][ihsan]
+* [Gökay Yıldız][gokay]
+* [Doğukan Türksoy][dogukan]
+* [Burakcan Kazım Yeşil][burakcan]
+* [Batuhan Tongurlak][batu]
+* [Kürşat Talha Berk Yamanoğlu][berk]
+
+[refika]: https://github.com/bounswe/2021SpringGroup12/wiki/Refika-Kalyoncu
+[veyis]: https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut
+[omer]: https://github.com/bounswe/2021SpringGroup12/wiki/%C3%96mer-Y%C4%B1lmaz
+[ihsan]: https://github.com/bounswe/2021SpringGroup12/wiki/%C4%B0hsan-G%C3%B6kc%C3%BCl
+[gokay]: https://github.com/bounswe/2021SpringGroup12/wiki/Mehmet-G%C3%B6kay-Y%C4%B1ld%C4%B1z
+[dogukan]: https://github.com/bounswe/2021SpringGroup12/wiki/Do%C4%9Fukan-T%C3%BCrksoy
+[burakcan]: https://github.com/bounswe/2021SpringGroup12/wiki/Home
+[batu]: https://github.com/bounswe/2021SpringGroup12/wiki/Batuhan-Tongarlak
+[berk]: https://github.com/bounswe/2021SpringGroup12/wiki/K%C3%BCr%C5%9Fat-Talha-Berk-Yamano%C4%9Flu
+
+# Meeting Notes
+* [Meeting Notes Template][meetingtemplate]
+* [Week 1][week1]
+
+[meetingtemplate]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-Template
+[week1]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%231-(26.03.2021)
+
+# Personal Efforts
+* [Refika Kalyoncu][refikaeffort]
+* [Adalet Veyis Turgut][veyiseffort]
+* [Ömer Yılmaz][omereffort]
+* [İhsan Gökcül][ihsaneffort]
+* [Gökay Yıldız][gokayeffort]
+* [Doğukan Türksoy][dogukaneffort]
+* [Burakcan Kazım Yeşil][burakcaneffort]
+* [Batuhan Tongurlak][batueffort]
+* [Kürşat Talha Berk Yamanoğlu][berkeffort]
+
+
+[refikaeffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Home
+[veyiseffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts
+[omereffort]: https://github.com/bounswe/2021SpringGroup12/wiki/%C3%96mer-Y%C4%B1lmaz-Personal-Efforts
+[ihsaneffort]: https://github.com/bounswe/2021SpringGroup12/wiki/%C4%B0hsan-G%C3%B6kc%C3%BCl-Personal-Effort
+[gokayeffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Mehmet-G%C3%B6kay-Y%C4%B1ld%C4%B1z-Personal-Efforts
+[dogukaneffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Home
+[burakcaneffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Home
+[batueffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Home
+[berkeffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Berk-Yamanoglu-Personal-Effort
+
+# Research
+* [Git as a VCS][gitasvcs]
+* [Favorite Repositories][favrepos]
+
+[gitasvcs]: https://github.com/bounswe/2021SpringGroup12/wiki/Git-as-a-Version-Management-System
+[favrepos]: https://github.com/bounswe/2021SpringGroup12/wiki/Favorite-Repositories
