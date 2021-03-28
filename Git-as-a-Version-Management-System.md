@@ -56,13 +56,13 @@ commits and create Pull Requests.
 
 # How to Install?
 Installing git on different OS's are different. Generally, git comes installed by default in Linux and Mac machines. To check this you can open terminal and type:   `git version`. If it gives the version that is OK, if not you should install git.[5]
-## Install on Windows:
+### Install on Windows:
 * Go to [Git Installer for Windows](https://gitforwindows.org/) and follow the commands.
-## Install on Mac:
+### Install on Mac:
 * Go to [Git Installer for Mac](https://sourceforge.net/projects/git-osx-installer/files/git-2.23.0-intel-universal-mavericks.dmg/download?use_mirror=autoselect) and follow the commands.
-## Install on Mac from Homebrew:
+### Install on Mac from Homebrew:
 * If you have already installed Homebrew as a packet manager, you can type directly `brew install git` to install git.
-## Install on Ubuntu: 
+### Install on Ubuntu: 
 * To install git, you can run the following command `sudo apt-get install git-all`
 
 
