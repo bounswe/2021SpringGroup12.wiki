@@ -78,7 +78,7 @@ React is a JavaScript library for creating user interfaces. Apart from the githu
 Reference: https://github.com/facebook/react   
    _Gökay Yıldız_
 
-## Python
+## CPython
 
 - At the very beginning of the "Readme.md" there are symbols that show build, tests, and Azure Pipelines status. 
 - Also, there is a symbol that shows the code coverage of tests. Moreover, it has a well-designed content section. 
