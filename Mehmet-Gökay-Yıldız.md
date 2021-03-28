@@ -1,8 +1,8 @@
 # About Me
-I am a Junior Computer Engineering student at Boğaziçi University. 
+Hi, I'm Gökay, a Junior Computer Engineering student at Boğaziçi University.
 
 # Skills
-* C++
+* C/C++
 * Python
 * Java
 
