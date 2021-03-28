@@ -18,6 +18,8 @@ DVCS is a VCS that can contain multiple repositories where the users can have th
 ![](https://media.geeksforgeeks.org/wp-content/uploads/20190624140226/distvcs.png)
 
 # What Is Git?
+![](https://webmaster.kitchen/wp-content/uploads/q7uy4yxekcljpr70p2xk.png)
+
 Git is a free distributed version control system for observing changes in a project throughout time. It's launched in 2005 by Linus Torvalds -- the mastermind behind Linux.
 
 In a nutshell, git is a system that records changes to our files over time and lets us recall previous versions of those files, in addition to letting us work with other people and facilitating collaboration.
