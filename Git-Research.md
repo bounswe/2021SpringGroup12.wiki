@@ -1,14 +1,3 @@
-# What Is Git?
-Git is a free distributed version control system for observing changes in a project throughout time. It's launched in 2005 by Linus Torvalds -- the mastermind behind Linux.
-
-In a nutshell, git is a system that records changes to our files over time and lets us recall previous versions of those files, additional to let us work with other people and facilitates collaboration.
-    
-### Git vs Github?
-Github is a hosting service that lets you manage git repositories. Github is designed to help you manage projects that use git.[1]
-
-### Why git?
-To illustrate, think it that way: You are a game developer and deployed your first game, congrats! But after a while, you wanted to change the background music. That's simple, change the music and re-deploy. But if you regret this change and wanted to revert, this process is cumbersome if you are not using git. With git, you can revert with a few line of shell commands (**Reverting changes**). You may think like "I can copy the old version on my disk", you are right to some extent. But think that your game takes up 1Gb on your disk. At each update you make you take a copy, after a while your disk will fill up. At this point, git comes to the rescue, again. It is super-efficient, takes minimal space (**Storing old versions**). Now that your first game was a real success, you aim high. You need to work with other people like huge companies do to make great games. How will you exchange codes and keep track of others' progress? Are you going to copy the code to a thumb drive like cavemen? Of course not! You will use git to collaborate. Every person can download the codes and work on their machines, add some cool features and upload to the main (**Collaborative**). On the other hand, you can see the differences between each version of the project, this lets you observe the changes made easily (**Understand added and deleted lines**).
-
 # What is Version Control System?
 
 Imagine dozens of developers are working on the same software product. How can we prevent problems when some of them want to modify the same piece or what happens if someone mistakenly :confounded: deletes the last modification :question:
@@ -26,6 +15,36 @@ Git is a Distributed type of VCS and also the most popular VCS in today's world.
 
 DVCS is a VCS that can contain multiple repositories where the users can have their own repositories. In addition to Git, Mercurial is also one of the popular DVCS. The below picture shows how the system works in general:
 
+# What Is Git?
+Git is a free distributed version control system for observing changes in a project throughout time. It's launched in 2005 by Linus Torvalds -- the mastermind behind Linux.
+
+In a nutshell, git is a system that records changes to our files over time and lets us recall previous versions of those files, additional to let us work with other people and facilitates collaboration.
+    
+### Git vs Github?
+Github is a hosting service that lets you manage git repositories. Github is designed to help you manage projects that use git.[1]
+
+### Why git?
+To illustrate, think it that way: You are a game developer and deployed your first game, congrats! But after a while, you wanted to change the background music. That's simple, change the music and re-deploy. But if you regret this change and wanted to revert, this process is cumbersome if you are not using git. With git, you can revert with a few line of shell commands (**Reverting changes**). You may think like "I can copy the old version on my disk", you are right to some extent. But think that your game takes up 1Gb on your disk. At each update you make you take a copy, after a while your disk will fill up. At this point, git comes to the rescue, again. It is super-efficient, takes minimal space (**Storing old versions**). Now that your first game was a real success, you aim high. You need to work with other people like huge companies do to make great games. How will you exchange codes and keep track of others' progress? Are you going to copy the code to a thumb drive like cavemen? Of course not! You will use git to collaborate. Every person can download the codes and work on their machines, add some cool features and upload to the main (**Collaborative**). On the other hand, you can see the differences between each version of the project, this lets you observe the changes made easily (**Understand added and deleted lines**).
+
+# Terminology
+
+* Repository - A collection of commits, and branches and tags to
+identify commits.
+* Commit - This is a single point in git history which holds the
+information about the changeset.
+* Branch - A branch is an active area of development in Git. The
+most recent commit shows the tip of branch.
+* Master -It is the default development branch in git.
+* Head - A named reference to the commit at the tip of a branch.
+* Tag - A reference typically used to mark a particular point in the commit chain. In contrast to a head, a tag is not updated by the commit command.
+* Hash - A unique SHA1 code for every commit.
+* Fetch - Fetching means to get latest changes in branch and
+local/remote repos.
+* Merge - To bring out the content of another branch in the
+current branch.
+* Fork - By forking the repository you will be able to add
+commits and create Pull Requests.
+* Pull Request - Suggest some changes into the master branch.
 
 
 # Additional Links
@@ -35,4 +54,5 @@ DVCS is a VCS that can contain multiple repositories where the users can have th
 # References
 * [1]https://blog.devmountain.com/git-vs-github-whats-the-difference/#:~:text=GitHub…-,what%27s%20the%20difference%3F,help%20you%20better%20manage%20them.
 * [2]https://www.geeksforgeeks.org/version-control-systems/#:~:text=A%20version%20control%20system%20is,what%20change%20has%20been%20made.
-
+* [3]https://www.atlassian.com/git/glossary/terminology
+* [4]https://www.gfsis.org/files/library/pdf/3.pdf
