@@ -62,7 +62,7 @@ It generates a parser that can build parse trees from a grammer. It's used to bu
 
 - It has a nice and clean README page. Explains what this tool is. It includes major contributors, links to documentation, FAQ and old versions.
 Also has useful information about getting starting to use ANTLR.
-- It has useful label for issues in issues part. We can use some of them in our repository.
+- It has useful labels for issues in issues part. We can use some of them in our repository.
 
 References: https://github.com/antlr/antlr4       https://en.wikipedia.org/wiki/ANTLR    
    _İhsan Gökcül_
