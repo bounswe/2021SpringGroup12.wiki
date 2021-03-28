@@ -20,7 +20,7 @@ DVCS is a VCS that can contain multiple repositories where the users can have th
 # What Is Git?
 Git is a free distributed version control system for observing changes in a project throughout time. It's launched in 2005 by Linus Torvalds -- the mastermind behind Linux.
 
-In a nutshell, git is a system that records changes to our files over time and lets us recall previous versions of those files, in addition to letting us work with other people and facilitates collaboration.
+In a nutshell, git is a system that records changes to our files over time and lets us recall previous versions of those files, in addition to letting us work with other people and facilitating collaboration.
     
 ### Git vs Github?
 Github is a hosting service that lets you manage git repositories. Github is designed to help you manage projects that use git.[1]
