@@ -97,7 +97,23 @@ freeCodeCamp is a code learning community and it has one of the most active repo
 - Security policy and security advisories
 - The license
 
-Reference: github.com/freeCodeCamp/freeCodeCamp    
+Reference: https://github.com/freeCodeCamp/freeCodeCamp    
  _Doğukan Türksoy_
+
+## Extenject
+
+Extenject is actually a forked and currently maintained version of Zenject which is a dependency injection framework for mainly Unity and C#.
+What I like about it is following:
+
+- The author was the primary author of the Zenject when he was working in Modest Tree and his access was removed after
+he left the company and he decided to keep maintaining it under the name Extenject. There is a lawsuit going on between him and the Modest Tree
+about the copyright of the project and he has published the filing and his defence in the repo as well.
+- The project itself is really well maintained as an open-source project so far. Issues have been tracked, new features added upon request and so on.
+- The documentation of the project is really good and can be used as a tutorial as well in my opinion.
+- It is more than just a dependency injection tool, they implemented some other handy tools for game development and added them to the framework as well.
+- Even though it doesn't have a wiki page, README contains a lot of information from the documentation to the how-to's.
+
+Reference: https://github.com/svermeulen/Extenject    
+ _Berk Yamanoğlu_
 
 
