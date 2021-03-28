@@ -31,9 +31,8 @@ DVCS is a VCS that can contain multiple repositories where the users can have th
 # Additional Links
 * https://www.atlassian.com/git/tutorials/what-is-git
 * https://www.youtube.com/watch?v=3RjQznt-8kE
-* 
 
 # References
 * [1]https://blog.devmountain.com/git-vs-github-whats-the-difference/#:~:text=GitHub…-,what%27s%20the%20difference%3F,help%20you%20better%20manage%20them.
-* https://www.geeksforgeeks.org/version-control-systems/#:~:text=A%20version%20control%20system%20is,what%20change%20has%20been%20made.
+* [2]https://www.geeksforgeeks.org/version-control-systems/#:~:text=A%20version%20control%20system%20is,what%20change%20has%20been%20made.
 
