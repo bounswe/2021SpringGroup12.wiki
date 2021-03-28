@@ -30,7 +30,7 @@
   - **Type of Work:** Wiki page preperation
 
 - 6.
-  - **Task:** Updating the README file(Issue #2)
+  - **Task:** Updating the README file(Issue #9)
   - **Date and Time:** 28 March 2021, 21:30- 22:00
   - **Duration:** 30 mins
   - **Type of Work:** README preperation
