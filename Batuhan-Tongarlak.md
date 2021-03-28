@@ -10,6 +10,6 @@ I am a junior Computer Engineering Student at Bogazici University. I am developi
 * C/C++
 
 # Contact With Me
-*[LinkedIn](https://www.linkedin.com/in/batuhan-tongarlak-181b161a0/)
-*[Github](https://github.com/batuhanovski)
-*[Mail](batuhanejma@gmail.com)
+* [LinkedIn](https://www.linkedin.com/in/batuhan-tongarlak-181b161a0/)
+* [Github](https://github.com/batuhanovski)
+* [Mail](batuhanejma@gmail.com)
