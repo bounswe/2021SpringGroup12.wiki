@@ -7,3 +7,27 @@
 
 # Why git?
 * To illustrate, think it that way: You are a game developer and deployed your first game, congrats! But after a while, you wanted to change the background music. That's simple, change the music and re-deploy. But if you regret this change and wanted to revert, this process is cumbersome if you are not using git. With git, you can revert with a few line of shell commands (**Reverting changes**). You may think like "I can copy the old version on my disk", you are right to some extent. But think that your game takes up 1Gb on your disk. At each update you make you take a copy, after a while your disk will fill up. At this point, git comes to the rescue, again. It is super-efficient, takes minimal space (**Storing old versions**). Now that your first game was a real success, you aim high. You need to work with other people like huge companies do to make great games. How will you exchange codes and keep track of others' progress? Are you going to copy the code to a thumb drive like cavemen? Of course not! You will use git to collaborate. Every person can download the codes and work on their machines, add some cool features and upload to the main (**Collaborative**). On the other hand, you can see the differences between each version of the project, this lets you observe the changes made easily (**Understand added and deleted lines**).
+
+# What is Version Control System?
+
+Imagine dozens of developers are working on the same software product. How can we prevent problems when some of them want to modify the same piece or what happens if someone mistakenly :confounded: deletes the last modification :question:
+
+Actually, the answers are hidden in Version Control Systems. :sunglasses:
+
+In order to contribute to the product team members do a lot of modifications in the source code like removing, adding code pieces. With the help of VCS, these works will be prevented from conflicting.
+In a version control system, each member can access the older versions of the product and the corresponding codes and also the information like who what, and when made been made.
+
+### So what is Version Control doing in this Git research?
+
+Git is a Distributed type of VCS and also the most popular VCS in today's world.
+
+### Then what is Distributed Version Control System then?
+
+DVCS is a VCS that can contain multiple repositories where the users can have their own repositories. In addition to Git, Mercurial is also one of the popular DVCS. The below picture shows how the system works in general:
+
+
+
+# Additional Links and References
+* https://www.atlassian.com/git/tutorials/what-is-git
+* https://www.youtube.com/watch?v=3RjQznt-8kE
+* [1]https://blog.devmountain.com/git-vs-github-whats-the-difference/#:~:text=GitHub…-,what%27s%20the%20difference%3F,help%20you%20better%20manage%20them.
