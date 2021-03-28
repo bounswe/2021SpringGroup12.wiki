@@ -42,7 +42,7 @@
 
 - 7.
   - **Task:** git research
-  - ***Date and Time:** 28 March 2021, 12:45 - 14:00
+  - **Date and Time:** 28 March 2021, 12:45 - 14:00
   - **Duration:** 75 mins
   - **Type of Work:** Research
 - 8. 
