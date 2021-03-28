@@ -56,7 +56,7 @@
 [dogukaneffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Home
 [burakcaneffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Home
 [batueffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Home
-[berkeffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Berk-Yamanoglu-Personal-Effort
+[berkeffort]: https://github.com/bounswe/2021SpringGroup12/wiki/K%C3%BCr%C5%9Fat-Talha-Berk-Yamano%C4%9Flu-Personal-Effort
 
 # Research
 * [Git as a VCS][gitasvcs]
