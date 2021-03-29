@@ -104,7 +104,7 @@ Reference: https://github.com/facebook/react
    _[Gökay Yıldız](https://github.com/bounswe/2021SpringGroup12/wiki/Mehmet-G%C3%B6kay-Y%C4%B1ld%C4%B1z)_
 
 ## [CPython](https://github.com/python/cpython)
-![](https://upload.wikimedia.org/wikipedia/en/thumb/c/ce/Cython-logo.svg/220px-Cython-logo.svg.png)
+![](https://upload.wikimedia.org/wikipedia/commons/f/f8/Python_logo_and_wordmark.svg)
 
 - At the very beginning of the "Readme.md" there are symbols that show build, tests, and Azure Pipelines status. 
 - Also, there is a symbol that shows the code coverage of tests. Moreover, it has a well-designed content section. 
