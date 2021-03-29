@@ -22,7 +22,7 @@
 
 [![gmail](https://user-images.githubusercontent.com/47869761/112853687-c85dc180-90b5-11eb-9948-074f83e5ef23.png)](mailto:vturgut68@gmail.com)
 
-[![github](https://user-images.githubusercontent.com/47869761/112853558-a5331200-90b5-11eb-95d7-c862e4e7984b.png)](https://github.com/veyisTurgut)
+[![github](https://user-images.githubusercontent.com/47869761/112854196-4621cd00-90b6-11eb-9605-a828bc0cc9fa.png)](https://github.com/veyisTurgut)
 
-[![linkedin](https://user-images.githubusercontent.com/47869761/112853756-d9a6ce00-90b5-11eb-8990-cf650c72cbd6.png)
-](https://www.linkedin.com/in/adalet-veyis-turgut-b64973190/)
+[![linkedin](https://user-images.githubusercontent.com/47869761/112853996-15419800-90b6-11eb-9448-51c3ea478476.png)]
+(https://www.linkedin.com/in/adalet-veyis-turgut-b64973190/)
