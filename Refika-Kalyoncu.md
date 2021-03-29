@@ -8,8 +8,10 @@ I am a Computer and Industrial Engineering student at Boğaziçi University who 
 * HTML/CSS
 
 # Experiences
-* 3 months internship at Cimri.com as an frontend and backend developer ,
-* YGA Volunteer (current)
+* 3 months internship at Cimri.com as an frontend and backend developer 
+
+#Social 
+* YGA Volunteer(current)
 
 # Contact With Me
 * E-mail: refikakalyoncu@gmail.com
