@@ -89,7 +89,7 @@
 
     - https://github.com/alexandresanlim/Badges4-README.md-Profile
     - https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
-    - [https://blog.devmountain.com/git-vs-github-whats-the-difference](https://blog.devmountain.com/git-vs-github-whats-the-difference/#:~:text=GitHub…-,what%27s%20the%20difference%3F,help%20you%20better%20manage%20them)
+    - https://blog.devmountain.com/git-vs-github-whats-the-difference]
     - https://www.atlassian.com/git/tutorials/what-is-git
     - https://www.youtube.com/watch?v=3RjQznt-8kE
     - https://github.com/spring-projects/spring-boot
