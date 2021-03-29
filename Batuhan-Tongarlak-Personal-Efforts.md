@@ -12,7 +12,7 @@
 >   - **Duration:** 60 mins
 >   - **Type of Work:** Research.
 
-- 3.
+> - 3.
 >  - **Task:** Watching the "Git for Ages 4 and Up" video
 >  - **Date and Time:** 27 March  2021, 21:00 - 22:30
 >  - **Duration:** 90 mins
