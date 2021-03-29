@@ -83,7 +83,7 @@
    - [Why git?](https://github.com/bounswe/2021SpringGroup12/wiki/Git-as-a-Version-Management-System#why-git)
    - [Spring Boot](https://github.com/bounswe/2021SpringGroup12/wiki/Favorite-Repositories#spring-boot)
 
-### - Summary: //TODO
+### - Summary: 
 
  First week was fun. I spent most of my time on wiki, markdown, issues, labels etc. Learned about git -- yet I don't feel comfortable with it, I need to practice. Regularly checked others' progress and revised wiki pages. I'm excited for what is yet to come!
 
