@@ -11,7 +11,7 @@ In a version control system, each member can access the older versions of the pr
 
 Git is a Distributed type of VCS and also the most popular VCS in today's world.
 
-### Then what is Distributed Version Control System then?
+### Then what is Distributed Version Control System?
 
 DVCS is a VCS that can contain multiple repositories where the users can have their own repositories. In addition to Git, Mercurial is also one of the popular DVCS. The below picture shows how the system works in general:
 
