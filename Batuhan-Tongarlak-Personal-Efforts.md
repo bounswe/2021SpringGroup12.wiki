@@ -31,7 +31,7 @@
 >   - **Type of Work:** Organizing - wiki.
 
 > - 6. 
->   - **Task:** Some new arrangements at [Git as a Version Control System](https://github.com/bounswe/2021SpringGroup12/wiki/Git-as-a-Version-Management-System) page. [Issue #9999espri](https://github.com/bounswe/2021SpringGroup12/issues/10)
+>   - **Task:** Some new arrangements at [Git as a Version Control System](https://github.com/bounswe/2021SpringGroup12/wiki/Git-as-a-Version-Management-System) page. [Issue #6](https://github.com/bounswe/2021SpringGroup12/issues/6)
 >   - **Date and Time:** 29 March 2021, 18:45 - 19:15
 >   - **Duration:** 30 mins
 >   - **Type of Work:** Organizing - wiki.
