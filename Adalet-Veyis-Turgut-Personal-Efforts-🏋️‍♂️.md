@@ -1,3 +1,5 @@
+Here is what I've done week by week.
+
 - [Week #1](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-1-22032021---29032021)
 - [Week #2](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-2-30032021---50042021)
 
