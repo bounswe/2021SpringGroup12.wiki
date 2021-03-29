@@ -18,6 +18,7 @@ My weekly efforts are given below.
 
 - 4. 
   - **Task:** Repository research: Scikit-Learn and .NET
+  You can find it in https://github.com/bounswe/2021SpringGroup12/wiki/Favorite-Repositories
   - **Duration:** 1 hour 
   - **Type of Work:** Research
 
@@ -28,6 +29,8 @@ My weekly efforts are given below.
 
 - 6.
   - **Task:** Git and Version Control Systems research
+  As a team we separated the git research into headings. I handled the "What is Version Control System?" question.
+You can find our work in https://github.com/bounswe/2021SpringGroup12/wiki/Git-as-a-Version-Management-System
   - **Duration:** 2 hours
   - **Type of Work:** Research
 - 7. 
