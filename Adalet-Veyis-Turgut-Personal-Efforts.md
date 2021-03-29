@@ -55,5 +55,5 @@
   - **Date and Time:** regularly
   - **Duration:** 30 mins
   - **Type of Work:** Organizing - wiki - enhancement.
-- Total: 7,5 hours
+- Total: 8 hours
 ***
