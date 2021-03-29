@@ -31,8 +31,6 @@ Github is a hosting service that lets you manage git repositories. Github is des
 
 ### Why git?
 
-<img src="https://pics.me.me/github-taking-a-picture-of-your-code-notch-retweeted-definitely-66390193.png">
-
 To illustrate, think it that way: You are a game developer and deployed your first game, congrats!
 - **Reverting changes**: After a while, you wanted to change the background music. That's simple, change the music and re-deploy. But if you regret this change and wanted to revert, this process is cumbersome if you are not using git. With git, you can revert with a few line of shell commands.
 - **Storing old versions**: You may think like "I can copy the old version on my disk", you are right to some extent. But think that your game takes up 1Gb on your disk. At each update you make you take a copy, after a while your disk will fill up. At this point, git comes to the rescue, again. It is super-efficient, takes minimal space.
@@ -84,3 +82,5 @@ Installing git on different OS's are different. Generally, git comes installed b
 * [4]https://www.gfsis.org/files/library/pdf/3.pdf
 * [5]https://github.com/git-guides/install-git
 * [6]https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control
+
+<img src="https://pics.me.me/github-taking-a-picture-of-your-code-notch-retweeted-definitely-66390193.png">
