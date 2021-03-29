@@ -8,60 +8,59 @@
 
 
 - 2.
-  - **Task:** Organized and created issues. [issues](https://github.com/bounswe/2021SpringGroup12/issues)
+  - **Task:** Organized issue labels then created and assigned them. [issues](https://github.com/bounswe/2021SpringGroup12/issues)
   - **Date and Time:** 27 March 2021, 14:40 - 15:15
   - **Duration:** 30 mins
   - **Type of Work:** Organizing
 
 
 - 3.
-  - **Task:** Created [personal wiki page](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut).
+  - **Task:** Created [personal wiki page](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut). [Issue #1](https://github.com/bounswe/2021SpringGroup12/issues/1)
   - **Date and Time:** 27 March 2021, 15:30 - 16:00
   - **Duration:** 30 mins
   - **Type of Work:** Organizing - wiki.
 
 
 - 4. 
-  - **Task:** Repository research - [Spring Boot](https://github.com/bounswe/2021SpringGroup12/wiki/Favorite-Repositories#spring-boot).
+  - **Task:** Repository research - [Spring Boot](https://github.com/bounswe/2021SpringGroup12/wiki/Favorite-Repositories#spring-boot). [Issue #7](https://github.com/bounswe/2021SpringGroup12/issues/7)
   - **Date and Time:** 27 March  2021, 16:30 - 17:15
   - **Duration:** 45 mins
   - **Type of Work:** Research.
 
 - 5.
-  - **Task:** watched [git for ages 4 and up](https://youtu.be/1ffBJ4sVUb4) video.
+  - **Task:** watched [git for ages 4 and up](https://youtu.be/1ffBJ4sVUb4) video. [Issue #5](https://github.com/bounswe/2021SpringGroup12/issues/5)
   - **Date and Time:** 27 March 2021, 17:45 - 19:30
   - **Duration:** 90 mins
   - **Type of Work:** Self improvement.
 
 
 - 6.
-  - **Task:** Couldn't understand the git from the video above. So, I watched [another video](https://www.youtube.com/watch?v=8JJ101D3knE) about git. 
+  - **Task:** Couldn't understand the git from the video above. So, I watched [another video](https://www.youtube.com/watch?v=8JJ101D3knE) about git. [Issue #5](https://github.com/bounswe/2021SpringGroup12/issues/5)
   - **Date and Time:** 27 March 2021, 22:00 - 23-50
   - **Duration:** 2 hours
   - **Type of Work:** Self improvement.
 
 - 7.
-  - **Task:** git as a vcs research. [What is git?](https://github.com/bounswe/2021SpringGroup12/wiki/Git-as-a-Version-Management-System#what-is-git) and [Why git?](https://github.com/bounswe/2021SpringGroup12/wiki/Git-as-a-Version-Management-System#why-git) parts.
+  - **Task:** git as a vcs research. [What is git?](https://github.com/bounswe/2021SpringGroup12/wiki/Git-as-a-Version-Management-System#what-is-git) and [Why git?](https://github.com/bounswe/2021SpringGroup12/wiki/Git-as-a-Version-Management-System#why-git) parts. [Issue #6](https://github.com/bounswe/2021SpringGroup12/issues/6)
   - **Date and Time:** 28 March 2021, 12:45 - 14:00
   - **Duration:** 75 mins
   - **Type of Work:** Research
 - 8. 
-  - **Task:** Creating [this](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts) page.
+  - **Task:** Creating [this](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts) page. [Issue #10](https://github.com/bounswe/2021SpringGroup12/issues/10)
   - **Date and Time:** 28 March 2021, 19:45 - 20:15
   - **Duration:** 30 mins
   - **Type of Work:** Organizing - wiki.
 - 9. 
-  - **Task:** Checking [our repo](https://github.com/bounswe/2021SpringGroup12) regularly and giving feedback to other members about their works.
+  - **Task:** Checking [our repo](https://github.com/bounswe/2021SpringGroup12) regularly and giving feedback to other members about their works. [Issue #13](https://github.com/bounswe/2021SpringGroup12/issues/13)
   - **Date and Time:** regularly
   - **Duration:** 30 mins
   - **Type of Work:** Organizing - wiki - enhancement.
 - 10. 
-  - **Task:** Repository research - [Flutter](https://github.com/bounswe/2021SpringGroup12/wiki/Favorite-Repositories#flutter).
+  - **Task:** Repository research - [Flutter](https://github.com/bounswe/2021SpringGroup12/wiki/Favorite-Repositories#flutter). [Issue #7](https://github.com/bounswe/2021SpringGroup12/issues/7)
   - **Date and Time:** 29 March  2021, 10:00 - 11:00
   - **Duration:** 1 hour
   - **Type of Work:** Research.
 - Total: 9 hours
 - Summary: //TODO
 - References: //TODO
-/* corresponding issulearı linkle*/
 ***
