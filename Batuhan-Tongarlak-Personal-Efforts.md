@@ -50,6 +50,3 @@
 
 
 - Total: 6-7 hours
-- References: 
-    - https://github.com/facebook/prophet
- 
