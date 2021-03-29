@@ -18,7 +18,7 @@ You can reach all the pages via sidebar.
 * [**Gökay Yıldız**][gokay] - [Personal Effort][gokayeffort]
 * [**Doğukan Türksoy**][dogukan] - [Personal Effort][dogukaneffort]
 * [**Burakcan Kazım Yeşil**][burakcan] - [Personal Effort][burakcaneffort]
-* [**Batuhan Tongurlak**][batu] - [Personal Effort][batueffort]
+* [**Batuhan Tongarlak**][batu] - [Personal Effort][batueffort]
 * [**Kürşat Talha Berk Yamanoğlu**][berk] - [Personal Effort][berkeffort]
 
 [refika]: https://github.com/bounswe/2021SpringGroup12/wiki/Refika-Kalyoncu
@@ -39,7 +39,7 @@ You can reach all the pages via sidebar.
 [gokayeffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Mehmet-G%C3%B6kay-Y%C4%B1ld%C4%B1z-Personal-Efforts
 [dogukaneffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Home
 [burakcaneffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Home
-[batueffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Home
+[batueffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Batuhan-Tongarlak-Personal-Efforts
 [berkeffort]: https://github.com/bounswe/2021SpringGroup12/wiki/K%C3%BCr%C5%9Fat-Talha-Berk-Yamano%C4%9Flu-Personal-Effort
 
 
