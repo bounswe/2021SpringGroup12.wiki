@@ -18,31 +18,31 @@
   - **Duration:** 90 mins
   - **Type of Work:** Self improvement
 
-> - 3.
+> - 4.
 >   - **Task:** Git as a VSD Research [Issue #5](https://github.com/bounswe/2021SpringGroup12/issues/5)
 >   - **Date and Time:** 28 March 2021, 19:00 - 20:00
 >   - **Duration:** 60 mins
 >   - **Type of Work:** Self improvement.
 
-> - 4.
+> - 5.
 >   - **Task:** Created [personal wiki page](https://github.com/bounswe/2021SpringGroup12/wiki/Batuhan-Tongarlak). [Issue #1](https://github.com/bounswe/2021SpringGroup12/issues/1)
 >   - **Date and Time:** 28 March 2021, 20:00 - 20:30
 >   - **Duration:** 30 mins
 >   - **Type of Work:** Organizing - wiki.
 
-> - 5. 
+> - 6. 
 >   - **Task:** Creating [Git as a Version Control System](https://github.com/bounswe/2021SpringGroup12/wiki/Git-as-a-Version-Management-System) page. [Issue #6](https://github.com/bounswe/2021SpringGroup12/issues/6)
 >   - **Date and Time:** 29 March 2021, 20:30 - 21:15
 >   - **Duration:** 60 mins
 >   - **Type of Work:** Organizing - wiki.
 
-> - 6. 
+> - 7. 
 >   - **Task:** Creating [this](https://github.com/bounswe/2021SpringGroup12/wiki/Batuhan-Tongarlak-Personal-Efforts) page. [Issue #10](https://github.com/bounswe/2021SpringGroup12/issues/10)
 >   - **Date and Time:** 29 March 2021, 18:20 - 18:50
 >   - **Duration:** 30 mins
 >   - **Type of Work:** Organizing - wiki.
 
-> - 7. 
+> - 8. 
 >   - **Task:** Some new arrangements at [Git as a Version Control System](https://github.com/bounswe/2021SpringGroup12/wiki/Git-as-a-Version-Management-System) page. [Issue #6](https://github.com/bounswe/2021SpringGroup12/issues/6)
 >   - **Date and Time:** 29 March 2021, 18:45 - 19:15
 >   - **Duration:** 30 mins
