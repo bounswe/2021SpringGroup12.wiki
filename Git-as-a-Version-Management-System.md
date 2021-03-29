@@ -80,3 +80,4 @@ Installing git on different OS's are different. Generally, git comes installed b
 * [3]https://www.atlassian.com/git/glossary/terminology
 * [4]https://www.gfsis.org/files/library/pdf/3.pdf
 * [5]https://github.com/git-guides/install-git
+* [6]https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control
