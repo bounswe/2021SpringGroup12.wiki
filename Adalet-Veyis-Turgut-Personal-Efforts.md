@@ -1,6 +1,6 @@
 ## Week #1 (22.03.2021 - 29.03.2021)
 ***
-#### - Time tracking of tasks
+### - Time tracking of tasks
 > - 1.
 >   - **Task:** Team meeting.
 >  - **Date and Time:** 26 March 2021, 21:30 - 22:10
@@ -69,13 +69,13 @@
 
 >   - Total: 9 hours
 
-#### - Issues I've created : 
+### - Issues I've created : 
 
 [#1](https://github.com/bounswe/2021SpringGroup12/issues/1), [#2](https://github.com/bounswe/2021SpringGroup12/issues/2), [#3](https://github.com/bounswe/2021SpringGroup12/issues/3), [#4](https://github.com/bounswe/2021SpringGroup12/issues/4), [#5](https://github.com/bounswe/2021SpringGroup12/issues/5), [#6](https://github.com/bounswe/2021SpringGroup12/issues/6), [#7](https://github.com/bounswe/2021SpringGroup12/issues/7), [#8](https://github.com/bounswe/2021SpringGroup12/issues/8), [#9](https://github.com/bounswe/2021SpringGroup12/issues/9), [#10](https://github.com/bounswe/2021SpringGroup12/issues/10), [#11](https://github.com/bounswe/2021SpringGroup12/issues/11), [#13](https://github.com/bounswe/2021SpringGroup12/issues/).
 
  Since issue creation & assigning and label customization duty was mine, I've created and reviewed almost all issues.
 
-#### - Url's to the researches:
+### - Url's to the researches:
 
    They can be found above but I'll add them here too for you convenience.
    - [Flutter](https://github.com/bounswe/2021SpringGroup12/wiki/Favorite-Repositories#flutter)
@@ -83,8 +83,10 @@
    - [Why git?](https://github.com/bounswe/2021SpringGroup12/wiki/Git-as-a-Version-Management-System#why-git)
    - [Spring Boot](https://github.com/bounswe/2021SpringGroup12/wiki/Favorite-Repositories#spring-boot)
 
-#### - Summary: //TODO
-#### - References: 
+### - Summary: //TODO
+
+### - References: 
+
     - https://github.com/alexandresanlim/Badges4-README.md-Profile
     - https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
     - [https://blog.devmountain.com/git-vs-github-whats-the-difference](https://blog.devmountain.com/git-vs-github-whats-the-difference/#:~:text=GitHub…-,what%27s%20the%20difference%3F,help%20you%20better%20manage%20them)
