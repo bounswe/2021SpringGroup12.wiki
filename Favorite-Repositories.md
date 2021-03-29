@@ -1,4 +1,4 @@
-## .NET Runtime
+## [.NET Runtime](https://github.com/dotnet/runtime )
 README:
 - Starts with the summary of what repo contains
 - Answers the" what" question and Gives the official page, the common questions are answered. 
@@ -12,7 +12,7 @@ ISSUE:
 Reference: https://github.com/dotnet/runtime        
  _[Refika Kalyoncu](https://github.com/bounswe/2021SpringGroup12/wiki/Refika-Kalyoncu)_
 
-## Scikit-Learn
+## [Scikit-Learn](https://github.com/scikit-learn/scikit-learn )
 ![](https://scikit-learn.org/stable/_static/scikit-learn-logo-small.png)
 README:
 - Just like in .NET, scikit-learn first gives a brief intro and answers the "what" question.
@@ -46,10 +46,12 @@ Flutter is an open-source UI software development kit (SDK) created by Google. W
 	- [Design documents](https://github.com/flutter/flutter/wiki/Chat#design-documents) page explains the communication plan.
 	- [Tree hygiene](https://github.com/flutter/flutter/wiki/Tree-hygiene) page explains which steps to be taken to contribute a new feature for an open source developer.
 	- and so on.
+
 This wiki page amazing overall and I will definitely look here when we design our wiki page.
+Reference: https://github.com/flutter/flutter
 _[Veyis Turgut](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut)_
 
-## Spring Boot
+## [Spring Boot](https://github.com/spring-projects/spring-boot)
 ![](https://oscimg.oschina.net/oscnet/93cce04f1c555d60e192326898dea01f561.jpg)
   I used this framework during my internship and instantly fell in love. It fastens development phase greatly, thus increases the productivity.
 - Readme page is so comprehensive that a beginner can install and create his/her first rest api easily.
@@ -60,7 +62,7 @@ _[Veyis Turgut](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-T
 Reference: https://github.com/spring-projects/spring-boot  
 _[Veyis Turgut](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut)_
 
-## Fbprophet
+## [Fbprophet](https://github.com/facebook/prophet)
 ![](https://i0.wp.com/www.bibekpathak.com/wp-content/uploads/2020/03/fbprophet.png?w=482&ssl=1)
 
 Prophet is a procedure for forecasting time series data, I used it while my internship and it helped me a lot with analyzing data and creating forecasts.
@@ -73,7 +75,7 @@ Prophet is a procedure for forecasting time series data, I used it while my inte
 Reference: https://github.com/facebook/prophet    
  _[Batuhan Tongarlak](https://github.com/bounswe/2021SpringGroup12/wiki/Batuhan-Tongarlak)_
 
-## ANTLR4
+## [ANTLR4](https://github.com/antlr/antlr4)
 ![](https://avatars.githubusercontent.com/u/80584?s=200&v=4)
 
 ANTLR (ANother Tool for Language Recognition) is a parser generator for reading, processing, executing, or translating structured text or binary files. 
@@ -86,7 +88,7 @@ Also has useful information about getting starting to use ANTLR.
 References: https://github.com/antlr/antlr4       https://en.wikipedia.org/wiki/ANTLR    
    _[İhsan Gökcül](https://github.com/bounswe/2021SpringGroup12/wiki/%C4%B0hsan-G%C3%B6kc%C3%BCl)_
 
-## React 
+## [React](https://github.com/facebook/react)
 ![](https://miro.medium.com/max/256/0*9TDJnsZDg-S8Pa_F.png)
 
 React is a JavaScript library for creating user interfaces. Apart from the github page, it also has a great website in which every little detail is explained.
@@ -98,7 +100,7 @@ React is a JavaScript library for creating user interfaces. Apart from the githu
 Reference: https://github.com/facebook/react   
    _[Gökay Yıldız](https://github.com/bounswe/2021SpringGroup12/wiki/Mehmet-G%C3%B6kay-Y%C4%B1ld%C4%B1z)_
 
-## CPython
+## [CPython](https://github.com/python/cpython)
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/c/ce/Cython-logo.svg/220px-Cython-logo.svg.png)
 - At the very beginning of the "Readme.md" there are symbols that show build, tests, and Azure Pipelines status. 
 - Also, there is a symbol that shows the code coverage of tests. Moreover, it has a well-designed content section. 
@@ -108,7 +110,7 @@ Reference: https://github.com/facebook/react
 Reference: https://github.com/python/cpython     
  _[Ömer Yılmaz](https://github.com/bounswe/2021SpringGroup12/wiki/%C3%96mer-Y%C4%B1lmaz)_
 
-## freeCodeCamp
+## [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)
 ![](https://ericollargiucom.files.wordpress.com/2020/11/fcc2_icon.png)
 freeCodeCamp is a code learning community and it has one of the most active repositories in GitHub. In its repository, you can find:
 
@@ -120,7 +122,7 @@ freeCodeCamp is a code learning community and it has one of the most active repo
 Reference: https://github.com/freeCodeCamp/freeCodeCamp    
  _[Doğukan Türksoy](https://github.com/bounswe/2021SpringGroup12/wiki/Do%C4%9Fukan-T%C3%BCrksoy)_
 
-## Extenject
+## [Extenject](https://github.com/svermeulen/Extenject)
 ![](https://github.com/svermeulen/Extenject/raw/master/Documentation/Images/ExtenjectMainHeader.png)
 Extenject is actually a forked and currently maintained version of Zenject which is a dependency injection framework for mainly Unity and C#.
 What I like about it is following:
