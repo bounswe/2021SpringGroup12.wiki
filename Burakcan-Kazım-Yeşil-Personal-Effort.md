@@ -12,7 +12,7 @@
 >   - **Type of Work:** Self Improvement.
 
 > - 3.
->   - **Task:** Git as VSC research and taking notes about [Git Commands](https://github.com/bounswe/2021SpringGroup12/wiki/Git-as-a-Version-Management-System#git-commands).
+>   - **Task:** Git as VCS research and taking notes about [Git Commands](https://github.com/bounswe/2021SpringGroup12/wiki/Git-as-a-Version-Management-System#git-commands).
 >   - **Date and Time:** 28 March 2021, 18:00 - 19:00
 >   - **Duration:** 60 mins
 >   - **Type of Work:** Research.
