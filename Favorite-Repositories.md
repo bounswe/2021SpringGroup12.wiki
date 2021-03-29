@@ -49,8 +49,8 @@ Flutter is an open-source UI software development kit (SDK) created by Google. W
 
 This wiki page amazing overall and I will definitely look here when we design our wiki page.
 
-Reference: https://github.com/flutter/flutter 
- _[Veyis Turgut](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut)_
+Reference: https://github.com/flutter/flutter           
+  _[Veyis Turgut](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut)_
 
 ## [Spring Boot](https://github.com/spring-projects/spring-boot)
 ![](https://oscimg.oschina.net/oscnet/93cce04f1c555d60e192326898dea01f561.jpg)
