@@ -1,5 +1,6 @@
+My weekly efforts are given below. 
 ## Week #1 (22.03.2021 - 29.03.2021)
-***
+
 - 1.
   - **Task:** Team meeting
   - **Duration:** 40 mins
@@ -38,4 +39,8 @@
   - **Duration:** 30 mins
   - **Type of Work:** Enhancement
 - Total: 7 hours 20 minutes
-***
+
+### **References :**
+- https://www.geeksforgeeks.org/version-control-systems/#:~:text=A%20version%20control%20system%20is,what%20change%20has%20been%20made.
+
+
