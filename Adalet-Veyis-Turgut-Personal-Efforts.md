@@ -8,27 +8,27 @@
 
 
 - 2.
-  - **Task:** Organized and created issues.
+  - **Task:** Organized and created issues. [ref](https://github.com/bounswe/2021SpringGroup12/issues)
   - **Date and Time:** 27 March 2021, 14:40 - 15:15
   - **Duration:** 30 mins
   - **Type of Work:** Organizing
 
 
 - 3.
-  - **Task:** Created personal wiki page.
+  - **Task:** Created [personal wiki page](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut).
   - **Date and Time:** 27 March 2021, 15:30 - 16:00
   - **Duration:** 30 mins
   - **Type of Work:** Organizing - wiki.
 
 
 - 4. 
-  - **Task:** Repository research - Spring Boot.
+  - **Task:** Repository research - [Spring Boot](https://github.com/bounswe/2021SpringGroup12/wiki/Favorite-Repositories#spring-boot).
   - **Date and Time:** 27 March  2021, 16:30 - 17:15
   - **Duration:** 45 mins
   - **Type of Work:** Research.
 
 - 5.
-  - **Task:** watched git for ages 4 and up video.
+  - **Task:** watched [git for ages 4 and up](https://youtu.be/1ffBJ4sVUb4) video.
   - **Date and Time:** 27 March 2021, 17:45 - 19:30
   - **Duration:** 90 mins
   - **Type of Work:** Self improvement.
@@ -41,12 +41,12 @@
   - **Type of Work:** Self improvement.
 
 - 7.
-  - **Task:** git research
+  - **Task:** git as a vcs research. [what is git](https://github.com/bounswe/2021SpringGroup12/wiki/Git-as-a-Version-Management-System#what-is-git) and [why git](https://github.com/bounswe/2021SpringGroup12/wiki/Git-as-a-Version-Management-System#why-git)
   - **Date and Time:** 28 March 2021, 12:45 - 14:00
   - **Duration:** 75 mins
   - **Type of Work:** Research
 - 8. 
-  - **Task:** Creating this page.
+  - **Task:** Creating [this](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts) page.
   - **Date and Time:** 28 March 2021, 19:45 - 20:15
   - **Duration:** 30 mins
   - **Type of Work:** Organizing - wiki.
@@ -56,7 +56,7 @@
   - **Duration:** 30 mins
   - **Type of Work:** Organizing - wiki - enhancement.
 - 10. 
-  - **Task:** Repository research - Flutter.
+  - **Task:** Repository research - [Flutter](https://github.com/bounswe/2021SpringGroup12/wiki/Favorite-Repositories#flutter).
   - **Date and Time:** 29 March  2021, 10:00 - 11:00
   - **Duration:** 1 hour
   - **Type of Work:** Research.
