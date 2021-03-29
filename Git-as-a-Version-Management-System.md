@@ -91,7 +91,7 @@ commits and create Pull Requests.
 * `git pull` : Fetch the latest changes from origin and merge.
 * `git push` : Push local changes to origin. 
 
-
+![](https://miro.medium.com/max/880/0*cesFJY5JFpI0Rl4v.jpg)
 
 # How to Install?
 Installing git on different OS's are different. Generally, git comes installed by default in Linux and Mac machines. To check this you can open terminal and type:   `git version`. If it gives the version that is OK, if not you should install git.[5]
