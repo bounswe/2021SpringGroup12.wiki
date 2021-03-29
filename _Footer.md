@@ -1,0 +1,1 @@
+![asd](https://www.theifactory.com/wp-content/uploads/2019/01/Data-Wisdom.jpg)
