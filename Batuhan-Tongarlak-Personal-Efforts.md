@@ -18,6 +18,14 @@
 >   - **Duration:** 30 mins
 >   - **Type of Work:** Organizing - wiki.
 
+
+
+> - 3.
+>   - **Task:** Created [personal wiki page](https://github.com/bounswe/2021SpringGroup12/wiki/Batuhan-Tongarlak). [Issue #1](https://github.com/bounswe/2021SpringGroup12/issues/1)
+>   - **Date and Time:** 28 March 2021, 20:00 - 20:30
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Organizing - wiki.
+
 > - 4. 
 >   - **Task:** Creating [Git as a Version Control System](https://github.com/bounswe/2021SpringGroup12/wiki/Git-as-a-Version-Management-System) page. [Issue #6](https://github.com/bounswe/2021SpringGroup12/issues/6)
 >   - **Date and Time:** 29 March 2021, 20:30 - 21:15
@@ -36,4 +44,6 @@
 >   - **Duration:** 30 mins
 >   - **Type of Work:** Organizing - wiki.
 
-
+- References: 
+    - https://github.com/facebook/prophet
+ 
