@@ -119,4 +119,8 @@ Installing git on different OS's are different. Generally, git comes installed b
 
 <img src="https://pics.me.me/github-taking-a-picture-of-your-code-notch-retweeted-definitely-66390193.png">
 
+Solarized dark             |  Solarized Ocean
+:-------------------------:|:-------------------------:
+![](https://pbs.twimg.com/media/EhGCa8VWkAIS8Mn.jpg)  |  ![](https://...Ocean.png)
+
 
