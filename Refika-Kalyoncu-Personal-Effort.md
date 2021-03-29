@@ -11,7 +11,7 @@
   - **Type of Work:** Organizing
 
 - 3.
-  - **Task:** Creating the personal wiki page.
+  - **Task:** Creating the Personal Wiki page.
   - **Duration:** 30 mins
   - **Type of Work:** Organizing
 
