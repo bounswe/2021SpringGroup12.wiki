@@ -1,1 +1,54 @@
-Welcome to the 2021SpringGroup12 wiki!
+# Welcome to our Wiki Page!
+
+We are the Group 12 of the 2021 Spring CmpE352 class. 
+
+Here in this Wiki Page you can all the necessary information about our group and our schedule, meeting notes etc.
+
+Also in the future you will be able to find all the information our upcoming project. 
+
+You can reach all the pages via sidebar.
+
+---
+# About Us 
+## Group Members 
+* [**Refika Kalyoncu**][refika] - [Personal Effort][refikaeffort]
+* [**Adalet Veyis Turgut**][veyis] - [Personal Effort][veyiseffort]
+* [**Ömer Yılmaz**][omer] - [Personal Effort][omereffort]
+* [**İhsan Gökcül**][ihsan] - [Personal Effort][ihsaneffort]
+* [**Gökay Yıldız**][gokay] - [Personal Effort][gokayeffort]
+* [**Doğukan Türksoy**][dogukan] - [Personal Effort][dogukaneffort]
+* [**Burakcan Kazım Yeşil**][burakcan] - [Personal Effort][burakcaneffort]
+* [**Batuhan Tongurlak**][batu] - [Personal Effort][batueffort]
+* [**Kürşat Talha Berk Yamanoğlu**][berk] - [Personal Effort][berkeffort]
+
+[refika]: https://github.com/bounswe/2021SpringGroup12/wiki/Refika-Kalyoncu
+[veyis]: https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut
+[omer]: https://github.com/bounswe/2021SpringGroup12/wiki/%C3%96mer-Y%C4%B1lmaz
+[ihsan]: https://github.com/bounswe/2021SpringGroup12/wiki/%C4%B0hsan-G%C3%B6kc%C3%BCl
+[gokay]: https://github.com/bounswe/2021SpringGroup12/wiki/Mehmet-G%C3%B6kay-Y%C4%B1ld%C4%B1z
+[dogukan]: https://github.com/bounswe/2021SpringGroup12/wiki/Do%C4%9Fukan-T%C3%BCrksoy
+[burakcan]: https://github.com/bounswe/2021SpringGroup12/wiki/Home
+[batu]: https://github.com/bounswe/2021SpringGroup12/wiki/Batuhan-Tongarlak
+[berk]: https://github.com/bounswe/2021SpringGroup12/wiki/K%C3%BCr%C5%9Fat-Talha-Berk-Yamano%C4%9Flu
+
+
+[refikaeffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Home
+[veyiseffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts
+[omereffort]: https://github.com/bounswe/2021SpringGroup12/wiki/%C3%96mer-Y%C4%B1lmaz-Personal-Efforts
+[ihsaneffort]: https://github.com/bounswe/2021SpringGroup12/wiki/%C4%B0hsan-G%C3%B6kc%C3%BCl-Personal-Effort
+[gokayeffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Mehmet-G%C3%B6kay-Y%C4%B1ld%C4%B1z-Personal-Efforts
+[dogukaneffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Home
+[burakcaneffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Home
+[batueffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Home
+[berkeffort]: https://github.com/bounswe/2021SpringGroup12/wiki/K%C3%BCr%C5%9Fat-Talha-Berk-Yamano%C4%9Flu-Personal-Effort
+
+
+## Communication Plan 📞
+* [Communication Plan][complan]
+
+[complan]: https://github.com/bounswe/2021SpringGroup12/wiki/Communication-Plan
+
+## Meeting Notes
+* [Week-1(26.03.2021)][week1]
+
+[week1]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%231-(26.03.2021)
