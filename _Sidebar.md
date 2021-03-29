@@ -44,7 +44,7 @@
 * [Gökay Yıldız][gokayeffort]
 * [Doğukan Türksoy][dogukaneffort]
 * [Burakcan Kazım Yeşil][burakcaneffort]
-* [Batuhan Tongurlak][batueffort]
+* [Batuhan Tongarlak][batueffort]
 * [Kürşat Talha Berk Yamanoğlu][berkeffort]
 
 
