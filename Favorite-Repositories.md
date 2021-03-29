@@ -72,7 +72,7 @@ References: https://github.com/antlr/antlr4       https://en.wikipedia.org/wiki/
    _[İhsan Gökcül](https://github.com/bounswe/2021SpringGroup12/wiki/%C4%B0hsan-G%C3%B6kc%C3%BCl)_
 
 ## React 
-![](https://miro.medium.com/proxy/1*vHHBwcUFUaHWXntSnqKdCA.png)
+![](https://miro.medium.com/max/256/0*9TDJnsZDg-S8Pa_F.png)
 
 React is a JavaScript library for creating user interfaces. Apart from the github page, it also has a great website in which every little detail is explained.
 - To me the best thing about the github page of React is that they kept it simple and short. 
