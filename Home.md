@@ -2,7 +2,7 @@
 
 We are the Group 12 of the 2021 Spring CmpE352 class. 
 
-Here in this Wiki Page you can all the necessary information about our group and our schedule, meeting notes etc.
+Here in this Wiki Page you can find all the necessary information about our group and our schedule, meeting notes etc.
 
 Also in the future you will be able to find all the information our upcoming project. 
 
