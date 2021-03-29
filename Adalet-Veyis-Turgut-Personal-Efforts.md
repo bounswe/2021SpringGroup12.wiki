@@ -8,7 +8,7 @@
 
 
 - 2.
-  - **Task:** Organized and created issues. [ref](https://github.com/bounswe/2021SpringGroup12/issues)
+  - **Task:** Organized and created issues. [issues](https://github.com/bounswe/2021SpringGroup12/issues)
   - **Date and Time:** 27 March 2021, 14:40 - 15:15
   - **Duration:** 30 mins
   - **Type of Work:** Organizing
@@ -41,7 +41,7 @@
   - **Type of Work:** Self improvement.
 
 - 7.
-  - **Task:** git as a vcs research. [what is git](https://github.com/bounswe/2021SpringGroup12/wiki/Git-as-a-Version-Management-System#what-is-git) and [why git](https://github.com/bounswe/2021SpringGroup12/wiki/Git-as-a-Version-Management-System#why-git)
+  - **Task:** git as a vcs research. [What is git?](https://github.com/bounswe/2021SpringGroup12/wiki/Git-as-a-Version-Management-System#what-is-git) and [Why git?](https://github.com/bounswe/2021SpringGroup12/wiki/Git-as-a-Version-Management-System#why-git) parts.
   - **Date and Time:** 28 March 2021, 12:45 - 14:00
   - **Duration:** 75 mins
   - **Type of Work:** Research
