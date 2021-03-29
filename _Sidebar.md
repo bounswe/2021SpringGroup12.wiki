@@ -16,7 +16,7 @@
 * [Gökay Yıldız][gokay]
 * [Doğukan Türksoy][dogukan]
 * [Burakcan Kazım Yeşil][burakcan]
-* [Batuhan Tongurlak][batu]
+* [Batuhan Tongarlak][batu]
 * [Kürşat Talha Berk Yamanoğlu][berk]
 
 [refika]: https://github.com/bounswe/2021SpringGroup12/wiki/Refika-Kalyoncu
@@ -55,7 +55,7 @@
 [gokayeffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Mehmet-G%C3%B6kay-Y%C4%B1ld%C4%B1z-Personal-Efforts
 [dogukaneffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Home
 [burakcaneffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Burakcan-Kaz%C4%B1m-Ye%C5%9Fil
-[batueffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Home
+[batueffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Batuhan-Tongarlak-Personal-Efforts
 [berkeffort]: https://github.com/bounswe/2021SpringGroup12/wiki/K%C3%BCr%C5%9Fat-Talha-Berk-Yamano%C4%9Flu-Personal-Effort
 
 # Research
