@@ -8,19 +8,19 @@
 
 
 - 2.
-  - **Task:** Arranged and uploaded meeting notes.
+  - **Task:** Arranged and uploaded meeting notes. [Issue #3](https://github.com/bounswe/2021SpringGroup12/issues/3)
   - **Date and Time:** 27 March 2021, 11:40 - 12:20
   - **Duration:** 40 mins
   - **Type of Work:** Arrangement
 
 - 3.
-  - **Task:** git research
+  - **Task:** [git research.](https://github.com/bounswe/2021SpringGroup12/wiki/Git-as-a-Version-Management-System)(Terminology part) [Issue #5](https://github.com/bounswe/2021SpringGroup12/issues/5)
   - **Date and Time:** 28 March 2021, 16:00 - 17:00
   - **Duration:** 60 mins
   - **Type of Work:** Research
 
 - 4.
-  - **Task:** Created personal wiki page.
+  - **Task:** Created personal wiki page. [Issue #1](https://github.com/bounswe/2021SpringGroup12/issues/1)
   - **Date and Time:** 28 March 2021, 17:00 - 17:30
   - **Duration:** 30 mins
   - **Type of Work:** Arrangement
@@ -34,14 +34,14 @@
   - **Type of Work:** Study
 
 - 6. 
-  - **Task:** Repository research.
+  - **Task:** [Repository research.](https://github.com/bounswe/2021SpringGroup12/wiki/Favorite-Repositories)(ANTLR4) [Issue #7](https://github.com/bounswe/2021SpringGroup12/issues/7)
   - **Date and Time:** 28 March  2021, 21:30 - 22:00
   - **Duration:** 30 mins
   - **Type of Work:** Research
 
 
 - 7. 
-  - **Task:** Creating this page.
+  - **Task:** Creating this page. [Issue #10](https://github.com/bounswe/2021SpringGroup12/issues/10)
   - **Date and Time:** 28 March 2021, 22:45 - 23:15
   - **Duration:** 30 mins
   - **Type of Work:** Arrangement
