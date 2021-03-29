@@ -51,7 +51,7 @@
   - **Duration:** 30 mins
   - **Type of Work:** Organizing - wiki.
 - 9. 
-  - **Task:** Checking site regularly and giving feedback to other members about their works.
+  - **Task:** Checking [our repo](https://github.com/bounswe/2021SpringGroup12) regularly and giving feedback to other members about their works.
   - **Date and Time:** regularly
   - **Duration:** 30 mins
   - **Type of Work:** Organizing - wiki - enhancement.
@@ -61,4 +61,5 @@
   - **Duration:** 1 hour
   - **Type of Work:** Research.
 - Total: 9 hours
+- Summary: //TODO
 ***
