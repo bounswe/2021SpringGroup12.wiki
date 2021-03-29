@@ -1,6 +1,6 @@
 ## [.NET Runtime](https://github.com/dotnet/runtime )
 README:
-- Starts with the summary of what repo contains
+- Starts with the summary of what repo contains.
 - Answers the" what" question and Gives the official page, the common questions are answered. 
 - Gives the crucial points as how to use, roadmap and releases via beneficial links. 
 - In general, README is quiet organized and understandable where each statement is supported by certain links.
@@ -24,7 +24,7 @@ README:
 
 WIKI:
 
-- The wiki is quite organized 
+- The wiki is quite organized. 
 - In main page there exist only the headers and the titles which makes it easy to find what you are looking for.
 
 ISSUE:
