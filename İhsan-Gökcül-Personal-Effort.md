@@ -20,7 +20,7 @@
   - **Type of Work:** Research
 
 - 4.
-  - **Task:** Created personal wiki page. [Issue #1](https://github.com/bounswe/2021SpringGroup12/issues/1)
+  - **Task:** Created [personal wiki](https://github.com/bounswe/2021SpringGroup12/wiki/%C4%B0hsan-G%C3%B6kc%C3%BCl) page. [Issue #1](https://github.com/bounswe/2021SpringGroup12/issues/1)
   - **Date and Time:** 28 March 2021, 17:00 - 17:30
   - **Duration:** 30 mins
   - **Type of Work:** Arrangement
