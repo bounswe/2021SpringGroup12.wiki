@@ -53,7 +53,7 @@
 [omereffort]: https://github.com/bounswe/2021SpringGroup12/wiki/%C3%96mer-Y%C4%B1lmaz-Personal-Efforts
 [ihsaneffort]: https://github.com/bounswe/2021SpringGroup12/wiki/%C4%B0hsan-G%C3%B6kc%C3%BCl-Personal-Effort
 [gokayeffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Mehmet-G%C3%B6kay-Y%C4%B1ld%C4%B1z-Personal-Efforts
-[dogukaneffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Home
+[dogukaneffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Do%C4%9Fukan-T%C3%BCrksoy-Personal-Efforts
 [burakcaneffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Burakcan-Kaz%C4%B1m-Ye%C5%9Fil
 [batueffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Batuhan-Tongarlak-Personal-Efforts
 [berkeffort]: https://github.com/bounswe/2021SpringGroup12/wiki/K%C3%BCr%C5%9Fat-Talha-Berk-Yamano%C4%9Flu-Personal-Effort
