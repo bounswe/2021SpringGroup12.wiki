@@ -18,7 +18,7 @@ DVCS is a VCS that can contain multiple repositories where the users can have th
 ![](https://media.geeksforgeeks.org/wp-content/uploads/20190624140226/distvcs.png)
 
 # What Is Git?
-![](https://webmaster.kitchen/wp-content/uploads/q7uy4yxekcljpr70p2xk.png)
+<img src="https://webmaster.kitchen/wp-content/uploads/q7uy4yxekcljpr70p2xk.png" width="500" height="200" />
 
 Git is a free distributed version control system for observing changes in a project throughout time. It's launched in 2005 by Linus Torvalds -- the mastermind behind Linux.
 
@@ -30,6 +30,9 @@ In a nutshell, git is a system that records changes to our files over time and l
 Github is a hosting service that lets you manage git repositories. Github is designed to help you manage projects that use git.[1]
 
 ### Why git?
+
+<img src="https://pics.me.me/github-taking-a-picture-of-your-code-notch-retweeted-definitely-66390193.png>
+
 To illustrate, think it that way: You are a game developer and deployed your first game, congrats!
 - **Reverting changes**: After a while, you wanted to change the background music. That's simple, change the music and re-deploy. But if you regret this change and wanted to revert, this process is cumbersome if you are not using git. With git, you can revert with a few line of shell commands.
 - **Storing old versions**: You may think like "I can copy the old version on my disk", you are right to some extent. But think that your game takes up 1Gb on your disk. At each update you make you take a copy, after a while your disk will fill up. At this point, git comes to the rescue, again. It is super-efficient, takes minimal space.
