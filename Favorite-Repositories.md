@@ -35,7 +35,7 @@ Reference: https://github.com/scikit-learn/scikit-learn
 _[Refika Kalyoncu](https://github.com/bounswe/2021SpringGroup12/wiki/Refika-Kalyoncu)_
 
 ## Spring Boot
-![](https://spring.io/images/spring-logo-9146a4d3298760c2e7e49595184e1975.svg)
+![](https://oscimg.oschina.net/oscnet/93cce04f1c555d60e192326898dea01f561.jpg)
   I used this framework during my internship and instantly fell in love. It fastens development phase greatly, thus increases the productivity.
 - Readme page is so comprehensive that a beginner can install and create his/her first rest api easily.
 - Readme page also has many external links that contains useful guides and tutorials.
@@ -94,7 +94,7 @@ Reference: https://github.com/python/cpython
  _[Ömer Yılmaz](https://github.com/bounswe/2021SpringGroup12/wiki/%C3%96mer-Y%C4%B1lmaz)_
 
 ## freeCodeCamp
-![](https://softwareengineeringdaily.com/wp-content/uploads/2019/12/freecodecamp-vector-logo.png)
+![](https://ericollargiucom.files.wordpress.com/2020/11/fcc2_icon.png)
 freeCodeCamp is a code learning community and it has one of the most active repositories in GitHub. In its repository, you can find:
 
 - A detailed readme file which is mainly about certifications and how to report bugs and problems.
