@@ -47,5 +47,8 @@ My weekly efforts are given below.
 
 ### **References :**
 - https://www.geeksforgeeks.org/version-control-systems/#:~:text=A%20version%20control%20system%20is,what%20change%20has%20been%20made.
+- https://github.com/dotnet/runtime
+- https://github.com/scikit-learn/scikit-learn
+- https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control
 
 
