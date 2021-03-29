@@ -22,7 +22,7 @@
 
 
 - 4. 
-  - **Task:** Repository research.
+  - **Task:** Repository research - Spring Boot.
   - **Date and Time:** 27 March  2021, 16:30 - 17:15
   - **Duration:** 45 mins
   - **Type of Work:** Research.
@@ -55,5 +55,10 @@
   - **Date and Time:** regularly
   - **Duration:** 30 mins
   - **Type of Work:** Organizing - wiki - enhancement.
-- Total: 8 hours
+- 10. 
+  - **Task:** Repository research - Flutter.
+  - **Date and Time:** 29 March  2021, 10:00 - 11:00
+  - **Duration:** 1 hour
+  - **Type of Work:** Research.
+- Total: 9 hours
 ***
