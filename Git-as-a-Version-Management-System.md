@@ -117,7 +117,5 @@ Installing git on different OS's are different. Generally, git comes installed b
 * [5]https://github.com/git-guides/install-git
 * [6]https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control
 
-<p float="left">
   <img src="https://pics.me.me/github-taking-a-picture-of-your-code-notch-retweeted-definitely-66390193.png" width="400" />
   <img src="https://camo.githubusercontent.com/2d8cd4794dc367bacc6b586567b93a7277273e459c4c237a284406fc30b40bda/687474703a2f2f732e717569636b6d656d652e636f6d2f696d672f37352f373530396636383832333338396534616633373737636136643337343463363332636333326162333534376263353665333139313236616132396162313439612e6a7067" width="400" /> 
-</p>
