@@ -85,14 +85,17 @@
 
 ### - Summary: //TODO
 
-### - References: 
+ First week was fun. I spent most of my time on wiki, markdown, issues, labels etc. Learned about git -- yet I don't feel comfortable with it, I need to practice. Regularly checked others' progress and revised wiki pages. I'm excited for what is yet to come!
 
-        - [https://github.com/alexandresanlim/Badges4-README.md-Profile](https://github.com/alexandresanlim/Badges4-README.md-Profile)
-        - [https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
-        - [https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
-        - [https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
-        - [https://www.youtube.com/watch?v=3RjQznt-8kE](https://www.youtube.com/watch?v=3RjQznt-8kE)
-        - [https://github.com/spring-projects/spring-boot](https://github.com/spring-projects/spring-boot)
-        - [https://github.com/flutter/flutter](https://github.com/flutter/flutter)
+### - References:
+
+* https://github.com/alexandresanlim/Badges4-README.md-Profile
+* https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
+* https://blog.devmountain.com/git-vs-github-whats-the-difference
+* https://www.atlassian.com/git/tutorials/what-is-git
+* https://github.com/flutter/flutter
+* https://github.com/spring-projects/spring-boot
+* https://www.youtube.com/watch?v=3RjQznt-8kE
+
 
 ***
