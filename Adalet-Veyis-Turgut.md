@@ -20,4 +20,4 @@
 
 ![image](https://img.shields.io/badge/Veyis&nbsp;Turgut-100000?style=for-the-badge&logo=github&logoColor=white)
 
-![image](https://img.shields.io/badge/"Veyis&nbsp;Turgut-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)
+![image](https://img.shields.io/badge/Veyis&nbsp;Turgut-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)
