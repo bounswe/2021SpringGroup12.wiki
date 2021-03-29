@@ -144,3 +144,18 @@ Reference: https://github.com/svermeulen/Extenject
  _[Berk Yamanoğlu](https://github.com/bounswe/2021SpringGroup12/wiki/K%C3%BCr%C5%9Fat-Talha-Berk-Yamano%C4%9Flu)_
 
 
+## [Visual Studio Code - Open Source](https://github.com/microsoft/vscode)
+![](https://miro.medium.com/max/2400/1*4pcAVkaZOTLrcUV9dio3oA.png)
+
+Visual Studio Code is a text editor made by Microsoft. It is currently one of the most popular source-code editors in the world. 
+Its open-source code-base is developed by Microsoft and community together in this repo. Its README file and wiki are very well maintained and useful.
+
+- In its README you can find all the necessary information about how to contribute. It shows how to submit bug reports and fixes and other changes step by step. You can also find about bundled extension with the repo.
+- Its wiki is very detailed and well maintained. Microsoft shares the current Roadmap in regular intervals. You can also find the iteration plans as issues in the wiki. 
+- Wiki also includes how the team utilizes iteration plans and how they are doing the planning. It is very helpful for a development team.
+- Wiki includes extensive resources for contribution and maintaining. All the necessary tools and information is available in the wiki. Anyone who wants to contribute can easily navigate through the wiki to submit bug reports, open issues, suggest something. Coding conventions and guidelines are also present there.
+- And lastly although it is not in the wiki VSCode has a great documentation repository which you can reach from the wiki side bar.
+
+[Burakcan Kazım Yeşil](https://github.com/bounswe/2021SpringGroup12/wiki)
+
+Reference:https://github.com/microsoft/vscode
