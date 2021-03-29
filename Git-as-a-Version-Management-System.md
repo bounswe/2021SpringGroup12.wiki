@@ -58,6 +58,40 @@ current branch.
 commits and create Pull Requests.
 * Pull Request - Suggest some changes into the master branch.
 
+# Git Commands
+
+### HELP
+* `git command --help` : Manual for the command.
+### Create Repo
+* `git init <directory>` : Create an empty Git repo in directory. If no arguments are given current directory is selected.
+* `git clone <repo>`: Download from an existing repo.
+
+### Check Repo
+* `git status` : List which files are staged, undstaged or untracked.
+* `git diff` : Show unstaged changes between index and working directory.
+* `git log` : Show all change history.
+
+### Branching
+* `git branch` : List all local branches.
+* `git branch -av` : List all local and remote branches.
+* `git branch <new_branch>` : Create a new branch named new_branch.
+* `git checkout <branch>` : Switch branch and update the working directory.
+* `git merge <branch>` : Merge the branch with current branch. 
+
+### Make Changes
+* `git add [file]` : Stage the file and make it ready for commit.
+* `git add .` : Stage all changed files.
+* `git stash` : Saves the current changes and reverts to HEAD commit. Changes may be reached later.
+* `git commit` : Commit all staged files to versioned history.
+* `git revert <commit-ish>` : Revert the changes in the given commit and reverted state will be committed again.
+* `git reset <file>` : Unstages the files. But changes persists.
+* `git reset --hard` : Reverts everything to last commit.
+### Synchronization
+* `git fetch` : Get the latest changes from origin. (No merging)
+* `git pull` : Fetch the latest changes from origin and merge.
+* `git push` : Push local changes to origin. 
+
+
 
 # How to Install?
 Installing git on different OS's are different. Generally, git comes installed by default in Linux and Mac machines. To check this you can open terminal and type:   `git version`. If it gives the version that is OK, if not you should install git.[5]
