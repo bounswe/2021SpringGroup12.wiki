@@ -13,10 +13,10 @@
 >   - **Type of Work:** Research.
 
 - 3.
-  - **Task:** Watching the "Git for Ages 4 and Up" video
->   - **Date and Time:** 27 March  2021, 21:00 - 22:30
-  - **Duration:** 90 mins
-  - **Type of Work:** Self improvement
+>  - **Task:** Watching the "Git for Ages 4 and Up" video
+>  - **Date and Time:** 27 March  2021, 21:00 - 22:30
+>  - **Duration:** 90 mins
+>  - **Type of Work:** Self improvement
 
 > - 4.
 >   - **Task:** Git as a VSD Research [Issue #5](https://github.com/bounswe/2021SpringGroup12/issues/5)
