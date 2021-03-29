@@ -15,9 +15,9 @@
 
 
 # Contact
-[Mail me!](mailto:vturgut68@gmail.com) 
 
-[My GitHub Profile](https://github.com/veyisTurgut) 
+![image](https://img.shields.io/badge/Veyis&nbsp;Turgut-D14836?style=for-the-badge&logo=gmail&logoColor=white)
 
-[My LinkedIn Profile](https://www.linkedin.com/in/adalet-veyis-turgut-b64973190/) 
- 
+![image](https://img.shields.io/badge/Veyis&nbsp;Turgut-100000?style=for-the-badge&logo=github&logoColor=white)
+
+![image](https://img.shields.io/badge/"Veyis&nbsp;Turgut-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)
