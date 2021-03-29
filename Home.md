@@ -10,7 +10,7 @@ You can reach all the pages via sidebar.
 
 ---
 # About Us 
-## Group Members 
+## Group Members 🏃 🏃  
 * [**Refika Kalyoncu**][refika] - [Personal Effort][refikaeffort]
 * [**Adalet Veyis Turgut**][veyis] - [Personal Effort][veyiseffort]
 * [**Ömer Yılmaz**][omer] - [Personal Effort][omereffort]
