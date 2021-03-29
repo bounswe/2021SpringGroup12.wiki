@@ -1,4 +1,4 @@
-# Home
+# 🏠 Home
 * [Home Page][home]
 
 [home]: https://github.com/bounswe/2021SpringGroup12/wiki/Home
@@ -29,7 +29,7 @@
 [batu]: https://github.com/bounswe/2021SpringGroup12/wiki/Batuhan-Tongarlak
 [berk]: https://github.com/bounswe/2021SpringGroup12/wiki/K%C3%BCr%C5%9Fat-Talha-Berk-Yamano%C4%9Flu
 
-# Meeting Notes
+# 📝 Meeting Notes
 * [Meeting Notes Template][meetingtemplate]
 * [Week 1][week1]
 
@@ -58,7 +58,7 @@
 [batueffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Batuhan-Tongarlak-Personal-Efforts
 [berkeffort]: https://github.com/bounswe/2021SpringGroup12/wiki/K%C3%BCr%C5%9Fat-Talha-Berk-Yamano%C4%9Flu-Personal-Effort
 
-# Research
+# 🔬 Research
 * [Git as a VCS][gitasvcs]
 * [Favorite Repositories][favrepos]
 
