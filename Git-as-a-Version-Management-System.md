@@ -31,7 +31,7 @@ Github is a hosting service that lets you manage git repositories. Github is des
 
 ### Why git?
 
-<img src="https://pics.me.me/github-taking-a-picture-of-your-code-notch-retweeted-definitely-66390193.png>
+<img src="https://pics.me.me/github-taking-a-picture-of-your-code-notch-retweeted-definitely-66390193.png">
 
 To illustrate, think it that way: You are a game developer and deployed your first game, congrats!
 - **Reverting changes**: After a while, you wanted to change the background music. That's simple, change the music and re-deploy. But if you regret this change and wanted to revert, this process is cumbersome if you are not using git. With git, you can revert with a few line of shell commands.
