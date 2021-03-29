@@ -34,6 +34,21 @@ ISSUE:
 Reference: https://github.com/scikit-learn/scikit-learn      
 _[Refika Kalyoncu](https://github.com/bounswe/2021SpringGroup12/wiki/Refika-Kalyoncu)_
 
+
+## [Flutter](https://github.com/flutter/flutter)
+![](https://miro.medium.com/max/256/1*20zBKPKIjnIR1yiE27oLsQ.png)
+
+Flutter is an open-source UI software development kit (SDK) created by Google. With Flutter you can develop applications for Android, iOS, desktop and web from a single codebase. I used this SDK during my internship and I liked it because it was easy to learn and we can create an app for both Android and iPhone with same source code. We can say that Flutter is a child since it's deployed in 2017 and it's growing day by day thanks to Google.
+- Readme page is colorful and alluring. Page starts with what is Flutter and continues with documentation. Documentation consists of installing, documentation, development wiki and contribution to Flutter. Also they have made a mailing list which they announce about the updates and releases. Read me page continues with why someone should use Flutter and it's advantages with supported with images.
+- There are more than 8000 open issues, therefore we will see improvements an new features over time for sure. 
+- Unlike the readme page, wiki page has no images except logo. I really liked their wiki page. 
+	- [Issue prioritization](https://github.com/flutter/flutter/wiki/Issue-hygiene#priorities) page explains clearly what to do to open-source contributors when they want to create an issue.
+	- [Design documents](https://github.com/flutter/flutter/wiki/Chat#design-documents) page explains the communication plan.
+	- [Tree hygiene](https://github.com/flutter/flutter/wiki/Tree-hygiene) page explains which steps to be taken to contribute a new feature for an open source developer.
+	- and so on.
+This wiki page amazing overall and I will definitely look here when we design our wiki page.
+_[Veyis Turgut](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut)_
+
 ## Spring Boot
 ![](https://oscimg.oschina.net/oscnet/93cce04f1c555d60e192326898dea01f561.jpg)
   I used this framework during my internship and instantly fell in love. It fastens development phase greatly, thus increases the productivity.
