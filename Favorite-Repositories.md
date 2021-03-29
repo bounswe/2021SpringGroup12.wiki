@@ -14,6 +14,7 @@ Reference: https://github.com/dotnet/runtime
 
 ## [Scikit-Learn](https://github.com/scikit-learn/scikit-learn )
 ![](https://scikit-learn.org/stable/_static/scikit-learn-logo-small.png)
+
 README:
 - Just like in .NET, scikit-learn first gives a brief intro and answers the "what" question.
 - Skicit-learn has also included images to the repo which makes it look much more attractive.
@@ -54,6 +55,7 @@ Reference: https://github.com/flutter/flutter
 
 ## [Spring Boot](https://github.com/spring-projects/spring-boot)
 ![](https://oscimg.oschina.net/oscnet/93cce04f1c555d60e192326898dea01f561.jpg)
+
   I used this framework during my internship and instantly fell in love. It fastens development phase greatly, thus increases the productivity.
 - Readme page is so comprehensive that a beginner can install and create his/her first rest api easily.
 - Readme page also has many external links that contains useful guides and tutorials.
@@ -103,6 +105,7 @@ Reference: https://github.com/facebook/react
 
 ## [CPython](https://github.com/python/cpython)
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/c/ce/Cython-logo.svg/220px-Cython-logo.svg.png)
+
 - At the very beginning of the "Readme.md" there are symbols that show build, tests, and Azure Pipelines status. 
 - Also, there is a symbol that shows the code coverage of tests. Moreover, it has a well-designed content section. 
 - There is a section that shows what is new in this version which seems very useful for the clients. 
@@ -113,6 +116,7 @@ Reference: https://github.com/python/cpython
 
 ## [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)
 ![](https://ericollargiucom.files.wordpress.com/2020/11/fcc2_icon.png)
+
 freeCodeCamp is a code learning community and it has one of the most active repositories in GitHub. In its repository, you can find:
 
 - A detailed readme file which is mainly about certifications and how to report bugs and problems.
