@@ -13,6 +13,7 @@ Reference: https://github.com/dotnet/runtime
  _Refika Kalyoncu_
 
 ## Scikit-Learn
+![](https://scikit-learn.org/stable/_static/scikit-learn-logo-small.png)
 README:
 - Just like in .NET, scikit-learn first gives a brief intro and answers the "what" question.
 - Skicit-learn has also included images to the repo which makes it look much more attractive.
@@ -45,7 +46,7 @@ Reference: https://github.com/spring-projects/spring-boot
 _Veyis Turgut_
 
 ## Fbprophet
-
+![](https://i0.wp.com/www.bibekpathak.com/wp-content/uploads/2020/03/fbprophet.png?w=482&ssl=1)
 Prophet is a procedure for forecasting time series data, I used it while my internship and it helped me a lot with analyzing data and creating forecasts.
 
 - In its README file, there are adequately informative explanations regarding the cases where this package can fit, and its use is beneficial. There is a little information about the ones who developed this package too.
@@ -57,6 +58,7 @@ Reference: https://github.com/facebook/prophet
  _Batuhan Tongarlak_
 
 ## ANTLR4
+![](https://avatars.githubusercontent.com/u/80584?s=200&v=4)
 ANTLR (ANother Tool for Language Recognition) is a parser generator for reading, processing, executing, or translating structured text or binary files. 
 It generates a parser that can build parse trees from a grammer. It's used to build languages and frameworks. I like it because it can be used in a compiler design.
 
@@ -68,7 +70,7 @@ References: https://github.com/antlr/antlr4       https://en.wikipedia.org/wiki/
    _İhsan Gökcül_
 
 ## React 
-
+![](https://miro.medium.com/proxy/1*vHHBwcUFUaHWXntSnqKdCA.png)
 React is a JavaScript library for creating user interfaces. Apart from the github page, it also has a great website in which every little detail is explained.
 - To me the best thing about the github page of React is that they kept it simple and short. 
 - It only has some general subject headings that lists the related subfields by referral links always. 
@@ -79,7 +81,7 @@ Reference: https://github.com/facebook/react
    _Gökay Yıldız_
 
 ## CPython
-
+![](https://upload.wikimedia.org/wikipedia/en/thumb/c/ce/Cython-logo.svg/220px-Cython-logo.svg.png)
 - At the very beginning of the "Readme.md" there are symbols that show build, tests, and Azure Pipelines status. 
 - Also, there is a symbol that shows the code coverage of tests. Moreover, it has a well-designed content section. 
 - There is a section that shows what is new in this version which seems very useful for the clients. 
@@ -89,7 +91,7 @@ Reference: https://github.com/python/cpython
  _Ömer Yılmaz_
 
 ## freeCodeCamp
-
+![](https://softwareengineeringdaily.com/wp-content/uploads/2019/12/freecodecamp-vector-logo.png)
 freeCodeCamp is a code learning community and it has one of the most active repositories in GitHub. In its repository, you can find:
 
 - A detailed readme file which is mainly about certifications and how to report bugs and problems.
@@ -101,7 +103,7 @@ Reference: https://github.com/freeCodeCamp/freeCodeCamp
  _Doğukan Türksoy_
 
 ## Extenject
-
+![](https://github.com/svermeulen/Extenject/raw/master/Documentation/Images/ExtenjectMainHeader.png)
 Extenject is actually a forked and currently maintained version of Zenject which is a dependency injection framework for mainly Unity and C#.
 What I like about it is following:
 
