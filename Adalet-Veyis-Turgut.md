@@ -1,3 +1,6 @@
+*Photo coming soon, after our second meeting.*
+
+
 # About
   Hi, I'm Veyis. I'm a junior computer engineering student at [Boğaziçi University](http://www.boun.edu.tr). I'm one of the [student peers of our department](https://www.cmpe.boun.edu.tr/tr/content/student-peers) and student TA of Cmpe362 this semester. I'm interested in Machine Learning, Data Science, Blockchain and Cyber-security. I've been learning electro guitar on my own during quarantine when I'm not on PC.
 
