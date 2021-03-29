@@ -70,6 +70,7 @@
 >   - Total: 9 hours
 
 - Issues I've created : [#1](https://github.com/bounswe/2021SpringGroup12/issues/1), [#2](https://github.com/bounswe/2021SpringGroup12/issues/2), [#3](https://github.com/bounswe/2021SpringGroup12/issues/3), [#4](https://github.com/bounswe/2021SpringGroup12/issues/4), [#5](https://github.com/bounswe/2021SpringGroup12/issues/5), [#6](https://github.com/bounswe/2021SpringGroup12/issues/6), [#7](https://github.com/bounswe/2021SpringGroup12/issues/7), [#8](https://github.com/bounswe/2021SpringGroup12/issues/8), [#9](https://github.com/bounswe/2021SpringGroup12/issues/9), [#10](https://github.com/bounswe/2021SpringGroup12/issues/10), [#11](https://github.com/bounswe/2021SpringGroup12/issues/11), [#13](https://github.com/bounswe/2021SpringGroup12/issues/)
+Since issue creation & assigning and label customization duty was mine, I've created and reviewed almost all issues.
 - Summary: //TODO
 - References: 
     - https://github.com/alexandresanlim/Badges4-README.md-Profile
