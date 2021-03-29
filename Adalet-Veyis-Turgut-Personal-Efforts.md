@@ -3,7 +3,7 @@
 ### - Time tracking of tasks
 > - 1.
 >   - **Task:** Team meeting.
->  - **Date and Time:** 26 March 2021, 21:30 - 22:10
+>   - **Date and Time:** 26 March 2021, 21:30 - 22:10
 >   - **Duration:** 40 mins
 >   - **Type of Work:** Discussion and job splitting.
 
