@@ -1,5 +1,6 @@
 ## Week #1 (22.03.2021 - 29.03.2021)
 ***
+- Time tracking of tasks
 > - 1.
 >   - **Task:** Team meeting.
 >   - **Date and Time:** 26 March 2021, 21:30 - 22:10
@@ -66,7 +67,9 @@
 >   - **Duration:** 1 hour
 >   - **Type of Work:** Research.
 
-- Total: 9 hours
+>   - Total: 9 hours
+
+- Issues I've created : [#1](https://github.com/bounswe/2021SpringGroup12/issues/1), [#2](https://github.com/bounswe/2021SpringGroup12/issues/2), [#3](https://github.com/bounswe/2021SpringGroup12/issues/3), [#4](https://github.com/bounswe/2021SpringGroup12/issues/4), [#5](https://github.com/bounswe/2021SpringGroup12/issues/5), [#6](https://github.com/bounswe/2021SpringGroup12/issues/6), [#7](https://github.com/bounswe/2021SpringGroup12/issues/7), [#8](https://github.com/bounswe/2021SpringGroup12/issues/8), [#9](https://github.com/bounswe/2021SpringGroup12/issues/9), [#10](https://github.com/bounswe/2021SpringGroup12/issues/10), [#11](https://github.com/bounswe/2021SpringGroup12/issues/11), [#13](https://github.com/bounswe/2021SpringGroup12/issues/)
 - Summary: //TODO
 - References: 
     - https://github.com/alexandresanlim/Badges4-README.md-Profile
