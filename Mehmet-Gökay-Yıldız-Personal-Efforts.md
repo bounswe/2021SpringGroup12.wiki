@@ -18,7 +18,7 @@
   - **Duration:** 60 mins
   - **Type of Work:** Research
 - 4. 
-  - **Task:** Repository research.
+  - **Task:** Repository research. Decide on [React](https://github.com/bounswe/2021SpringGroup12/wiki/Favorite-Repositories#react) and write comments on it.
   - **Date and Time:** 28 March  2021, 20:00- 21:00
   - **Duration:** 60 mins
   - **Type of Work:** Research
@@ -30,7 +30,7 @@
   - **Type of Work:** Wiki page preperation
 
 - 6.
-  - **Task:** Updating the README file(Issue #9)
+  - **Task:** Updating the README file [Issue #9](https://github.com/bounswe/2021SpringGroup12/issues/9)
   - **Date and Time:** 28 March 2021, 21:30- 22:00
   - **Duration:** 30 mins
   - **Type of Work:** README preperation
