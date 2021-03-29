@@ -19,8 +19,10 @@
 
 # Contact
 
-[![image](https://img.shields.io/badge/vturgut68@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vturgut68@gmail.com)
 
-[![image](https://img.shields.io/badge/veyisTurgut-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/veyisTurgut)
+[![gmail](https://user-images.githubusercontent.com/47869761/112853687-c85dc180-90b5-11eb-9948-074f83e5ef23.png)](mailto:vturgut68@gmail.com)
 
-[![image](https://img.shields.io/badge/Adalet&nbsp;Veyis&nbsp;Turgut-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adalet-veyis-turgut-b64973190/)
+[![github](https://user-images.githubusercontent.com/47869761/112853558-a5331200-90b5-11eb-95d7-c862e4e7984b.png)](https://github.com/veyisTurgut)
+
+[![linkedin](https://user-images.githubusercontent.com/47869761/112853756-d9a6ce00-90b5-11eb-8990-cf650c72cbd6.png)
+](https://www.linkedin.com/in/adalet-veyis-turgut-b64973190/)
