@@ -10,7 +10,7 @@
 </thead>
 <tbody>
 <tr>
-<td>All Team Members</td>
+<td>All Team Members are expected</td>
 <td>Zoom,Discord, Google Meet</td>
 <td>Discussion about tasks and distributing them.</td>
 <td>Wednesday at 21.30</td>
@@ -22,7 +22,7 @@
 <td>When necessary</td>
 </tr>
 <tr>
-<td>All Team Members</td>
+<td>All Team Members are expected</td>
 <td>Slack</td>
 <td>Weekly progress review</td>
 <td>Sundays</td>
