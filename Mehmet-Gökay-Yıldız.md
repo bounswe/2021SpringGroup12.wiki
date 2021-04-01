@@ -1,3 +1,5 @@
+<img src="https://user-images.githubusercontent.com/42673110/113277658-a3519480-92e9-11eb-8525-92c50b1f118c.JPG" width="480">
+
 # About Me
 Hi, I'm Gökay, a Junior Computer Engineering student at Boğaziçi University.
 
