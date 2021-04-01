@@ -1,7 +1,7 @@
 # Details
 * Location: Discord
 * Date: 30.03.2021
-* Time: 21.30-22.00
+* Time: 22.30-23.15
 #### Attendees 
 * Batuhan Tongarlak
 * Gökay Yıldız
