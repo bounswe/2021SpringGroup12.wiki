@@ -14,12 +14,16 @@
 * Doğukan Türksoy
 # Agenda
 * Discussing about projects.
-* Discussing about project selection [poll results](https://docs.google.com/spreadsheets/d/1L_eWQypfZhaS8ydWJcA_qRKeAvbniGFY6HOZHyRNvxE/edit#gid=781918238).
+* Discussing about project selection [poll results]
+(https://docs.google.com/spreadsheets/d/1L_eWQypfZhaS8ydWJcA_qRKeAvbniGFY6HOZHyRNvxE/edit#gid=781918238).
+* The concept and subjects we are interested in should be compared. t
+* The complexity and the intelligibility of the projects should be discussed. 
+* The additions we can do in the future to each single projects should also be considered.
 * Decide on project ranking 
 
-# Meeting Notes
-* Project ranking preference is 5-3-1-4-2.
-* Refika Kalyoncu is selected to send a mail to instructor about project preference.
+# Meeting Note
+* The final project ranking preference is as follows: 5-3-1-4-2.
+* Communicator will send an e-mail to instructor about project preference.
 * İhsan Gökcül is selected to upload meeting notes.
 
 # Actions
