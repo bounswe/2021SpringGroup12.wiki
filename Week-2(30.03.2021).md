@@ -14,8 +14,7 @@
 * Doğukan Türksoy
 # Agenda
 * Discussing about projects.
-* Discussing about project selection [poll results]
-(https://docs.google.com/spreadsheets/d/1L_eWQypfZhaS8ydWJcA_qRKeAvbniGFY6HOZHyRNvxE/edit#gid=781918238).
+* Discussing about project selection [poll results]:(https://docs.google.com/spreadsheets/d/1L_eWQypfZhaS8ydWJcA_qRKeAvbniGFY6HOZHyRNvxE/edit#gid=781918238).
 * The concept and subjects we are interested in should be compared. t
 * The complexity and the intelligibility of the projects should be discussed. 
 * The additions we can do in the future to each single projects should also be considered.
