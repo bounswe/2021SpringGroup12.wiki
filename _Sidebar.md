@@ -36,7 +36,7 @@
 
 [meetingtemplate]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-Template
 [week1]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%231-(26.03.2021)
-[projectSelection]: https://github.com/bounswe/2021SpringGroup12/wiki/Project-Selection-Meeting-(30.03.2021)
+[projectSelection]: https://github.com/bounswe/2021SpringGroup12/wiki/Week-2(30.03.2021)
 
 # Personal Efforts
 * [Refika Kalyoncu][refikaeffort]
