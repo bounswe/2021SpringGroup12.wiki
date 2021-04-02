@@ -3,9 +3,15 @@
 * Date: 
 * Time: 
 #### Attendees 
-- [x] Person 1
-- [x] Person 2
--  [ ] Person 3
+- [ ] Veyis
+- [ ] Berk
+- [ ] Refika
+- [ ] Doğukan 
+- [ ] Batuhan
+- [ ] Burakcan
+- [ ]  İhsan 
+- [ ]  Gökay
+- [ ] Ömer
 # Agenda
 *
 *
