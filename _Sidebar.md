@@ -32,11 +32,11 @@
 # 📝 Meeting Notes
 * [Meeting Notes Template][meetingtemplate]
 * [Week 1][week1]
-* [Project Selection Meeting][projectSelection]
+* [Week 2][week2]
 
 [meetingtemplate]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-Template
 [week1]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%231-(26.03.2021)
-[projectSelection]: https://github.com/bounswe/2021SpringGroup12/wiki/Week-2(30.03.2021)
+[week2]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%232(30.03.2021)
 
 # Personal Efforts
 * [Refika Kalyoncu][refikaeffort]
