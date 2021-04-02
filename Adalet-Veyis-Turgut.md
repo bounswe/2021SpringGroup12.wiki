@@ -14,7 +14,6 @@
 # Experience 💼 
   I did my internship at Tübitak Bilgem for a month. I developed a full stack website from scratch using Spring Boot, React and PostgreSql. I also built a mobile app for this website with Flutter.
   
-*I'm currently hunting positions, I'll be glad if you let me know when you see a company hiring.*
 
 
 # Contact ✉️  
