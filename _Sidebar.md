@@ -31,8 +31,8 @@
 
 # 📝 Meeting Notes
 * [Meeting Notes Template][meetingtemplate]
-* [Week 1][week1]
-* [Week 2][week2]
+* [Meeting #1][week1]
+* [Meeting #2][week2]
 
 [meetingtemplate]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-Template
 [week1]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%231-(26.03.2021)
