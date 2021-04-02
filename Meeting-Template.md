@@ -3,15 +3,9 @@
 * Date: 
 * Time: 
 #### Attendees 
-*
-*
-*
-*
-*
-*
-*
-*
-*
+- [x] Person 1
+- [x] Person 2
+-  [ ] Person 3
 # Agenda
 *
 *
