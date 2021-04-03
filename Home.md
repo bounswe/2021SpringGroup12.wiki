@@ -49,13 +49,13 @@ You can reach all the pages via sidebar.
 [complan]: https://github.com/bounswe/2021SpringGroup12/wiki/Communication-Plan
 
 ## Meeting Notes 📋 
-* [Week-1(26.03.2021)][week1]
-* [Week-2(30.03.2021)][week2]
-* [Week-3(02.04.2021)][week3]
+* [Meeting #1 (26.03.2021)][Meeting1]
+* [Meeting #2 (30.03.2021)][Meeting2]
+* [Meeting #3 (02.04.2021)][Meeting3]
 ## Research 🔎 
 * [Git as a VCS](https://github.com/bounswe/2021SpringGroup12/wiki/Git-as-a-Version-Management-System)
 * [Favorite Repositories](https://github.com/bounswe/2021SpringGroup12/wiki/Favorite-Repositories)⭐ 
 
-[week1]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%231-(26.03.2021)
-[week2]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%232(30.03.2021)
-[week3]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%233-(02.04.2021)
+[Meeting1]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%231-(26.03.2021)
+[Meeting2]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%232(30.03.2021)
+[Meeting3]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%233-(02.04.2021)
