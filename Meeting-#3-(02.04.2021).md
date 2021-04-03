@@ -26,7 +26,7 @@
 # Actions
 | Person | Action | Deadline |
 |--------|--------|----------|
-Adalet Veyis Turgut|opening an excel file for the futures|03.04.2021<br />@12.00
+Adalet Veyis Turgut|opening an excel file for the requirements analysis|03.04.2021<br />@12.00
 Each team member|Selecting a similar purpose project and filling the excel table according to the analysis of the selected project|03.04.2021<br />@23.59
 Each team member|Searching for the requirements|04.04.2021<br />@23.59
 Berk Yamanoğlu|Informing Ömer Yılmaz|03.04.2021<br />@12.00
