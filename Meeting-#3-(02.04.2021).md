@@ -3,15 +3,15 @@
 * Date: 02.04.2021
 * Time: 22.00
 #### Attendees 
-* Batuhan Tongarlak
-* Gökay Yıldız
-* Veyis Turgut
-* Ömer Yılmaz
-* İhsan Gökcül
-* Burakcan Kazım Yeşil
-* Refika Kalyoncu
-* Kürşat Talha Berk Yamanoğlu 
-* Doğukan Türksoy
+- [x] Veyis
+- [x] Berk
+- [x] Refika
+- [x] Doğukan 
+- [x] Batuhan
+- [x] Burakcan
+- [x]  İhsan 
+- [x]  Gökay
+- [ ] Ömer
 # Agenda
 * Deciding the tasks
 * Sharing the determined tasks 
