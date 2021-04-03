@@ -3,18 +3,18 @@
 * Date: 30.03.2021
 * Time: 22.30-23.15
 #### Attendees 
-* Batuhan Tongarlak
-* Gökay Yıldız
-* Veyis Turgut
-* Ömer Yılmaz
-* İhsan Gökcül
-* Burakcan Kazım Yeşil
-* Refika Kalyoncu
-* Kürşat Talha Berk Yamanoğlu 
-* Doğukan Türksoy
+- [x] Veyis
+- [x] Berk
+- [x] Refika
+- [x] Doğukan 
+- [x] Batuhan
+- [x] Burakcan
+- [x]  İhsan 
+- [x]  Gökay
+- [x] Ömer
 # Agenda
 * Discussing about projects.
-* Discussing about project selection [poll results]:(https://docs.google.com/spreadsheets/d/1L_eWQypfZhaS8ydWJcA_qRKeAvbniGFY6HOZHyRNvxE/edit#gid=781918238).
+* Discussing about project selection [poll results](https://docs.google.com/spreadsheets/d/1L_eWQypfZhaS8ydWJcA_qRKeAvbniGFY6HOZHyRNvxE/edit#gid=781918238).
 * The concept and subjects we are interested in should be compared. t
 * The complexity and the intelligibility of the projects should be discussed. 
 * The additions we can do in the future to each single projects should also be considered.
