@@ -50,7 +50,7 @@ You can reach all the pages via sidebar.
 
 ## Meeting Notes 📋 
 * [Week-1(26.03.2021)][week1]
-* [Week-2(30.03.2021)[week2]
+* [Week-2(30.03.2021)][week2]
 ## Research 🔎 
 * [Git as a VCS](https://github.com/bounswe/2021SpringGroup12/wiki/Git-as-a-Version-Management-System)
 * [Favorite Repositories](https://github.com/bounswe/2021SpringGroup12/wiki/Favorite-Repositories)⭐ 
