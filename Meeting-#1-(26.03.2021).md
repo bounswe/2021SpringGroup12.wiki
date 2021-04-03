@@ -3,15 +3,15 @@
 * Date: 26.03.2021
 * Time: 21.30-22.10
 #### Attendees 
-* Batuhan Tongarlak
-* Gökay Yıldız
-* Veyis Turgut
-* Ömer Yılmaz
-* İhsan Gökcül
-* Burakcan Kazım Yeşil
-* Refika Kalyoncu
-* Kürşat Talha Berk Yamanoğlu 
-* Doğukan Türksoy
+- [x] Veyis
+- [x] Berk
+- [x] Refika
+- [x] Doğukan 
+- [x] Batuhan
+- [x] Burakcan
+- [x]  İhsan 
+- [x]  Gökay
+- [x] Ömer
 # Agenda
 * Meeting with the group.
 * Orientation to repository.
