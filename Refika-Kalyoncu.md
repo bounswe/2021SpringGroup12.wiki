@@ -10,7 +10,7 @@ I am a Computer and Industrial Engineering student at Boğaziçi University who 
 # Experiences
 * 3 months internship at Cimri.com as an frontend and backend developer 
 
-#Social 
+# Social 
 * YGA Volunteer(current)
 
 # Contact With Me
