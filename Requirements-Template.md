@@ -43,7 +43,7 @@
 
   </details>  
   <details>
-    <summary> 2.4 Portabiliy </summary>
+    <summary> 2.3 Portabiliy </summary>
 
    * 2.3.1 os versions
    * 2.3.2
@@ -52,7 +52,7 @@
 
   </details>  
   <details>
-    <summary> 2.5 Privacy </summary>
+    <summary> 2.4 Privacy </summary>
 
    * 2.4.1 kvkk
    * 2.4.2 privacy policy
