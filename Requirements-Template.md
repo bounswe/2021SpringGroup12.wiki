@@ -46,8 +46,8 @@
     <summary> 2.3 Performance </summary>
 
    * 2.3.1 response time
-   * 2.3.2 etc..
-   * 2.3.3
+   * 2.3.2 up time...
+   * 2.3.3 Storage reqs
    * 2.3.4 ...
 
   </details>  
