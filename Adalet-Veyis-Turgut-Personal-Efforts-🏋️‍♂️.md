@@ -161,7 +161,7 @@ Here is what I've done week by week.
 >   - **Type of Work:** Discussion - status review - task sharing.
 
 > - 9.
->   - **Task:** Documented non-functional requirements to [wiki page](https://github.com/bounswe/2021SpringGroup12/wiki/Requirements-Template#2-non-functional-requirements). [Issue #50] (https://github.com/bounswe/2021SpringGroup12/issues/50)
+>   - **Task:** Documented non-functional requirements to [wiki page](https://github.com/bounswe/2021SpringGroup12/wiki/Requirements-Template#2-non-functional-requirements). [Issue #50](https://github.com/bounswe/2021SpringGroup12/issues/50)
 >   - **Date and Time:** 05.04.2021, 20:30 - 22:15
 >   - **Duration:** 15 mins
 >   - **Type of Work:** Wiki - Documentation.
