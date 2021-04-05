@@ -55,3 +55,51 @@
   - **Type of Work:** Wiki page preperation
 - Total: ~6.5 hours
 ***
+
+## Week #2 (30.03.2021 - 05.04.2021)
+
+***
+- 1.
+  - **Task:** Reading about project options
+  - **Date and Time:** 30 March 2021, 17:30 - 18:00
+  - **Duration:** 30 mins
+  - **Type of Work:** Reading & Analyzing
+
+- 2.
+  - **Task:** Project Selection Meeting.
+  - **Date and Time:** 30 March 2021, 22:30 - 23:15
+  - **Duration:** 45 mins
+  - **Type of Work:** Group discussion
+
+- 3.
+  - **Task:** Discussion on our assigned project
+  - ***Date and Time:** 02 April 2021, 22:00 - 22:30
+  - **Duration:** 30 mins
+  - **Type of Work:** Deciding on our plan on extracting the requirements on project
+- 4. 
+  - **Task:** Research about similar projects
+  - **Date and Time:** 03 April 2021, 15:00- 16:00
+  - **Duration:** 60 mins
+  - **Type of Work:** Research
+
+- 5.
+  - **Task:** Research on Requirements Engineering, read some articles [link1](https://medium.com/omarelgabrys-blog/requirements-engineering-introduction-part-1-6d49001526d3) [link2](https://medium.com/omarelgabrys-blog/requirements-engineering-elicitation-analysis-part-2-a02db801f135)
+  - **Date and Time:** 03 April 2021, 16:00 - 17:00
+  - **Duration:** 60 mins
+  - **Type of Work:** Research
+
+- 6.
+  - **Task:** Meeting in a subgroup to talk about System Requirements (w/Batuhan Tongarlak & Ömer Yılmaz)
+  - **Date and Time:** 03 April 2021, 21:30- 22:30
+  - **Duration:** 60 mins
+  - **Type of Work:** Meeting, discussion and preparing a report for the other group members
+
+
+- 7.
+  - **Task:** Team Meeting for Arranging the Requirements Page
+  - ***Date and Time:**  5 April 2021, 20.30 - 22.00
+  - **Duration:** 90 mins
+  - **Type of Work:** Meeting and discussion, Requirements elicitation
+
+- Total: ~6.5 hours
+***
