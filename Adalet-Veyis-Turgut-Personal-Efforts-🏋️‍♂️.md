@@ -1,7 +1,7 @@
 Here is what I've done week by week.
 
-- [Week #1](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-1-22032021---29032021)
-- [Week #2](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-2-30032021---05042021)
+- [Week #1](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts-🏋%EF%B8%8F%E2%80%8D♂%EF%B8%8F#week-1-22032021---29032021)
+- [Week #2](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts-🏋%EF%B8%8F%E2%80%8D♂%EF%B8%8F#week-2-30032021---05042021)
 
 
 
@@ -10,7 +10,7 @@ Here is what I've done week by week.
 ***
 ### - Time tracking of tasks
 > - 1.
->   - **Task:** Team meeting.
+>   - **Task:** Attended [team meeting][Meeting1].
 >   - **Date and Time:** 26 March 2021, 21:30 - 22:10
 >   - **Duration:** 40 mins
 >   - **Type of Work:** Discussion and job splitting.
@@ -58,7 +58,7 @@ Here is what I've done week by week.
 >   - **Type of Work:** Research
 
 > - 8. 
->   - **Task:** Creating [this](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts) page. [Issue #10](https://github.com/bounswe/2021SpringGroup12/issues/10)
+>   - **Task:** Creating [this](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts-🏋%EF%B8%8F%E2%80%8D♂%EF%B8%8F#week-1-22032021---29032021) page. [Issue #10](https://github.com/bounswe/2021SpringGroup12/issues/10)
 >   - **Date and Time:** 28 March 2021, 19:45 - 20:15
 >   - **Duration:** 30 mins
 >   - **Type of Work:** Organizing - wiki.
@@ -109,3 +109,94 @@ Here is what I've done week by week.
 ***
 ## Week #2 (30.03.2021 - 05.04.2021)
 ***
+### - Time tracking of tasks
+
+> - 1.
+>   - **Task:** Reviewed optional projects and made order of preference.
+>   - **Date and Time:** 30.03.2021, 14:00 - 14:30
+>   - **Duration:**  30 mins
+>   - **Type of Work:** 
+
+> - 2.
+>   - **Task:** Attended [group meeting][Meeting2] about the project selection.
+>   - **Date and Time:** 30.03.2021, 
+>   - **Duration:** 40 mins
+>   - **Type of Work:** Discussion.
+
+> - 3.
+>   - **Task:** Preparation for the meeting.
+        - Examined related software systems: [lifetick](https://lifetick.com)
+        - Extracted common and missing features.
+        - Made template features table template for other members.
+>   - **Date and Time:** 02.04.2021, 12:30 - 14:00
+>   - **Duration:** 90 mins
+>   - **Type of Work:** Analysis - documentation
+
+> - 4.
+>   - **Task:** Attended [group meeting][Meeting3].
+>   - **Date and Time:** 02.04.2021, 22:00 - 23:00
+>   - **Duration:** 60 mins
+>   - **Type of Work:** Discussion.
+
+> - 5.
+>   - **Task:** Software system analysis: [productive app](https://productiveapp.io).
+>   - **Date and Time:** 04.04.2021, 12:00 - 13:00
+>   - **Duration:** 60 mins
+>   - **Type of Work:**  Analysis - research.
+
+> - 6.
+>   - **Task:** Created [requirements page template](https://github.com/bounswe/2021SpringGroup12/wiki/Requirements-Template).
+>   - **Date and Time:** 04.04.2021, 13:00 - 13:30
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Wiki - Documentation.
+
+> - 7.
+>   - **Task:** Identified non-functional requirements.
+>   - **Date and Time:** 04.04.2021, 21:00 - 22:00
+>   - **Duration:**  60 mins
+>   - **Type of Work:** Analysis - research.
+
+> - 8.
+>   - **Task:** Attended [group meeting][Meeting4]
+>   - **Date and Time:** 05.04.2021, 20:30 - 22:00
+>   - **Duration:** 90 mins
+>   - **Type of Work:** Discussion.
+
+> - 9.
+>   - **Task:** Documented non-functional requirements to [wiki page](https://github.com/bounswe/2021SpringGroup12/wiki/Requirements-Template#2-non-functional-requirements).
+>   - **Date and Time:** 05.04.2021, 20:30 - 22:15
+>   - **Duration:** 15 mins
+>   - **Type of Work:** Wiki - Documentation.
+
+> - 10.
+>   - **Task:** Created [this](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts-🏋%EF%B8%8F%E2%80%8D♂%EF%B8%8F#week-2-30032021---05042021) page.
+>   - **Date and Time:** 22:30 - 23:00
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Wiki - Documentation.
+ 
+>   - Total: 8 hours
+
+### - Related Issues : 
+    -
+    -
+
+ Since issue creation & assigning and label customization duty was mine, I've created and reviewed almost all issues.
+
+### - Url's to the researches:
+
+   They can be found above but I'll add them here too for you convenience.
+   - [Flutter](https://github.com/bounswe/2021SpringGroup12/wiki/Favorite-Repositories#flutter)
+   - [What is git?](https://github.com/bounswe/2021SpringGroup12/wiki/Git-as-a-Version-Management-System#what-is-git)
+   - [Why git?](https://github.com/bounswe/2021SpringGroup12/wiki/Git-as-a-Version-Management-System#why-git)
+   - [Spring Boot](https://github.com/bounswe/2021SpringGroup12/wiki/Favorite-Repositories#spring-boot)
+
+### - Summary: 
+
+ First week was fun. I spent most of my time on wiki, markdown, issues, labels etc. Learned about git -- yet I don't feel comfortable with it, I need to practice. Regularly checked others' progress and revised wiki pages. I'm excited for what is yet to come!
+
+### - References:
+
+[Meeting1]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%231-(26.03.2021)
+[Meeting2]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%232(30.03.2021)
+[Meeting3]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%233-(02.04.2021)
+[Meeting4]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%234-(05.04.2021)
