@@ -51,3 +51,30 @@
 
 - Total: 6-7 hours
 
+***
+## Week #2 (30.03.2021 - 05.04.2021)
+***
+
+> - 1.
+>   - **Task:** 
+>   - **Date and Time:** 
+>   - **Duration:** 
+>   - **Type of Work:** 
+
+> - 2.
+>   - **Task:** 
+>   - **Date and Time:** 
+>   - **Duration:** 
+>   - **Type of Work:** 
+
+> - 3.
+>   - **Task:** 
+>   - **Date and Time:** 
+>   - **Duration:** 
+>   - **Type of Work:** 
+
+> - 4.
+>   - **Task:** 
+>   - **Date and Time:** 
+>   - **Duration:** 
+>   - **Type of Work:** 
