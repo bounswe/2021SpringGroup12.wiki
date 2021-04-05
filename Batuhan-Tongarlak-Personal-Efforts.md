@@ -57,15 +57,15 @@
 
 > - 1.
 >   - **Task:** Research about similar projects
->   - **Date and Time:** 1 April, 20.00 - 21.00
->   - **Duration:** 60 mins
+>   - **Date and Time:** 1 April, 20.00 - 20.30
+>   - **Duration:** 30 mins
 >   - **Type of Work:** Research.
 
 > - 2.
->   - **Task:** 
->   - **Date and Time:** 
->   - **Duration:** 
->   - **Type of Work:** 
+>   - **Task:** Analyzing HabitBull app [HabitBull](https://apps.apple.com/us/app/habit-bull-daily-goal-planner/id1041482672)
+>   - **Date and Time:** 1 April, 20.30-21.00
+>   - **Duration:** 30 min
+>   - **Type of Work:** Research
 
 > - 3.
 >   - **Task:** Analyzing Project and Specifying System Requirements
