@@ -1,14 +1,13 @@
-*Photo coming soon, after our second meeting.*
-
+<img src="https://user-images.githubusercontent.com/47869761/113623457-0f742580-9667-11eb-80ea-529722c55d31.jpg" width="560" height="490" />
 
 # About ☁️ 
   Hi, I'm Veyis. I'm a junior computer engineering student at [Boğaziçi University](http://www.boun.edu.tr). I'm one of the [student peers of our department](https://www.cmpe.boun.edu.tr/tr/content/student-peers) and student TA of Cmpe362 this semester. I'm interested in Machine Learning, Data Science, Blockchain and Cyber-security. I've been learning electro guitar on my own during quarantine when I'm not on PC.
 
 
 # Languages 💻 
-- ![image](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-- ![image](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-- ![image](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white) ![image](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+- Python
+- C++
+- Java - Spring
 
 
 # Experience 💼 
