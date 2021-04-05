@@ -4,8 +4,6 @@ Here is what I've done week by week.
 - [Week #2](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts-🏋%EF%B8%8F%E2%80%8D♂%EF%B8%8F#week-2-30032021---05042021)
 
 
-
-
 ## Week #1 (22.03.2021 - 29.03.2021)
 ***
 ### - Time tracking of tasks
@@ -177,7 +175,8 @@ Here is what I've done week by week.
 >   - Total: 8 hours
 
 ### - Related Issues : 
-    [#29](https://github.com/bounswe/2021SpringGroup12/issues/29), [#37](https://github.com/bounswe/2021SpringGroup12/issues/27), [#44](https://github.com/bounswe/2021SpringGroup12/issues/44), [#48](https://github.com/bounswe/2021SpringGroup12/issues/48), [#50](https://github.com/bounswe/2021SpringGroup12/issues/50),
+
+[#29](https://github.com/bounswe/2021SpringGroup12/issues/29), [#37](https://github.com/bounswe/2021SpringGroup12/issues/27), [#44](https://github.com/bounswe/2021SpringGroup12/issues/44), [#48](https://github.com/bounswe/2021SpringGroup12/issues/48), [#50](https://github.com/bounswe/2021SpringGroup12/issues/50)
    
 
 ### - Url's to the researches:
