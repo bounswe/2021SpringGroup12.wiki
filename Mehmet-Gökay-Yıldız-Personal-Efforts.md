@@ -90,8 +90,8 @@
 
 - 6.
   - **Task:** Meeting in a subgroup to talk about System Requirements (w/Batuhan Tongarlak & Ömer Yılmaz)
-  - **Date and Time:** 03 April 2021, 21:30- 22:30
-  - **Duration:** 60 mins
+  - **Date and Time:** 03 April 2021, 21:30- 23:00
+  - **Duration:** 90 mins
   - **Type of Work:** Meeting, discussion and preparing a report for the other group members
 
 
@@ -101,5 +101,5 @@
   - **Duration:** 90 mins
   - **Type of Work:** Meeting and discussion, Requirements elicitation
 
-- Total: ~6.5 hours
+- Total: ~7 hours
 ***
