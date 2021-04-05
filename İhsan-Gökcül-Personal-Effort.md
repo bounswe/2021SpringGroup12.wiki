@@ -68,7 +68,7 @@
   - **Type of Work:** Task Sharing
 ​
 - 5.
-  - **Task:** similar project analysing [Goalify](https://goalifyapp.com/en/reach-your-goals/) [Issue #41](https://github.com/bounswe/2021SpringGroup12/issues/41)
+  - **Task:** Similar project [(Goalify)](https://goalifyapp.com/en/reach-your-goals/) analysing  [Issue #41](https://github.com/bounswe/2021SpringGroup12/issues/41)
   - **Duration:** 40 mins
   - **Type of Work:** Analysis
 - 6.
