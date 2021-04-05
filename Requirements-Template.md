@@ -15,10 +15,26 @@
   <details>
     <summary> 1.2 System Requirements </summary>
 
-   * 1.2.1
-   * 1.2.2
-   * 1.2.3
-   * 1.2.4 ...
+* 1.2.1 Goals
+   * 1.2.1.1 The system shall provide sub-goals or tasks for goals
+   * 1.2.1.2 The system shall provide description segment for goals
+   * 1.2.1.3 The system shall make other people be able to join goals
+   * 1.2.1.4 The system shall take feedback from users about goals
+ 
+ 
+* 1.2.2 Searching
+   * 1.2.2.1 System shall allow users to search for the other users
+   * 1.2.2.2 System shall let the users search for a goal or similar goals with tags
+   * 1.2.2.3 System shall support semantic search, which provides users to find semantically similar goals
+
+* 1.2.3 Notification
+   * 1.2.3.1 System shall send notifications
+  
+* 1.2.4 Analytics
+   * 1.2.4.1 System shall provide analytics
+
+* 1.2.5 User Interaction
+   * 1.2.5.1 System shall provide user interaction since the users shall be able to set group goals
 
   </details> 
 
