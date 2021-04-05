@@ -45,3 +45,53 @@
   - **Type of Work:** Wiki page preperation
 - Total: 5,5 hours
 ***
+
+
+## Week #2 (30.03.2021 - 05.04.2021)
+
+***
+- 1.
+  - **Task:** Reading about project options
+  - **Date and Time:** 30 March 2021, 14:30 - 15:00
+  - **Duration:** 30 mins
+  - **Type of Work:** Reading & Analyzing
+
+- 2.
+  - **Task:** Project Selection Meeting.
+  - **Date and Time:** 30 March 2021, 22:30 - 23:15
+  - **Duration:** 45 mins
+  - **Type of Work:** Group discussion
+
+- 3. 
+  - **Task:** Research about similar projects
+  - **Date and Time:** 03 April 2021, 15:00- 16:00
+  - **Duration:** 60 mins
+  - **Type of Work:** Research
+
+- 4.
+  - **Task:** Meeting in a subgroup to talk about System Requirements (w/Batuhan Tongarlak & Ömer Yılmaz)
+  - **Date and Time:** 03 April 2021, 21:30- 23:00
+  - **Duration:** 90 mins
+  - **Type of Work:** Meeting, discussion and preparing a report for the other group members
+
+
+- 5.
+  - **Task:** Team Meeting for Arranging the Requirements Page
+  - ***Date and Time:**  5 April 2021, 20.30 - 22.00
+  - **Duration:** 90 mins
+  - **Type of Work:** Meeting and discussion, Requirements elicitation
+
+- 6.
+  - **Task:** Reviewing the System Requirements Page
+  - ***Date and Time:**  5 April 2021, 23.30 - 24.00
+  - **Duration:** 30 mins
+  - **Type of Work:** Wiki page
+
+- 7.
+  - **Task:** Creating Related Softwares Tables page
+  - ***Date and Time:**  6 April 2021, 01.00 - 2.00
+  - **Duration:** 60 mins
+  - **Type of Work:** Wiki page
+
+- Total: ~6 hours 45 minutes
+***
