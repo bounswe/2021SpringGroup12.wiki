@@ -119,8 +119,8 @@ Here is what I've done week by week.
 
 > - 2.
 >   - **Task:** Attended [group meeting][Meeting2] about the project selection.
->   - **Date and Time:** 30.03.2021, 
->   - **Duration:** 40 mins
+>   - **Date and Time:** 30.03.2021, 22:30 - 23:15
+>   - **Duration:** 45 mins
 >   - **Type of Work:** Discussion.
 
 > - 3.
@@ -133,10 +133,10 @@ Here is what I've done week by week.
 >   - **Type of Work:** Analysis - documentation
 
 > - 4.
->   - **Task:** Attended [group meeting][Meeting3].
+>   - **Task:** Attended [group meeting][Meeting3] about task sharing.
 >   - **Date and Time:** 02.04.2021, 22:00 - 23:00
 >   - **Duration:** 60 mins
->   - **Type of Work:** Discussion.
+>   - **Type of Work:** Discussion - task sharing.
 
 > - 5.
 >   - **Task:** Software system analysis: [productive app](https://productiveapp.io).
@@ -157,10 +157,10 @@ Here is what I've done week by week.
 >   - **Type of Work:** Analysis - research.
 
 > - 8.
->   - **Task:** Attended [group meeting][Meeting4]
+>   - **Task:** Attended [group meeting][Meeting4] about status review and further task sharing.
 >   - **Date and Time:** 05.04.2021, 20:30 - 22:00
 >   - **Duration:** 90 mins
->   - **Type of Work:** Discussion.
+>   - **Type of Work:** Discussion - status review - task sharing.
 
 > - 9.
 >   - **Task:** Documented non-functional requirements to [wiki page](https://github.com/bounswe/2021SpringGroup12/wiki/Requirements-Template#2-non-functional-requirements).
@@ -177,24 +177,19 @@ Here is what I've done week by week.
 >   - Total: 8 hours
 
 ### - Related Issues : 
-    -
-    -
-
- Since issue creation & assigning and label customization duty was mine, I've created and reviewed almost all issues.
+    [#29](https://github.com/bounswe/2021SpringGroup12/issues/29), [#37](https://github.com/bounswe/2021SpringGroup12/issues/27), [#44](https://github.com/bounswe/2021SpringGroup12/issues/44), [#48](https://github.com/bounswe/2021SpringGroup12/issues/48), [#50](https://github.com/bounswe/2021SpringGroup12/issues/50),
+   
 
 ### - Url's to the researches:
 
    They can be found above but I'll add them here too for you convenience.
-   - [Flutter](https://github.com/bounswe/2021SpringGroup12/wiki/Favorite-Repositories#flutter)
-   - [What is git?](https://github.com/bounswe/2021SpringGroup12/wiki/Git-as-a-Version-Management-System#what-is-git)
-   - [Why git?](https://github.com/bounswe/2021SpringGroup12/wiki/Git-as-a-Version-Management-System#why-git)
-   - [Spring Boot](https://github.com/bounswe/2021SpringGroup12/wiki/Favorite-Repositories#spring-boot)
+   - [lifetick](https://lifetick.com)
+   - [productive app](https://productiveapp.io)
 
 ### - Summary: 
 
- First week was fun. I spent most of my time on wiki, markdown, issues, labels etc. Learned about git -- yet I don't feel comfortable with it, I need to practice. Regularly checked others' progress and revised wiki pages. I'm excited for what is yet to come!
+  This week was full of mysteries. First half passed by selecting preferred project. We held **three** meetings 😮, there were much job to do. Requirements analysis is like a black box. When we come up with an idea, we always ask that will customer like this, or is this what we are asked for? Also, how can we determine such criteria like performance, supported OS versions when there is no implementation? There are many things to clarify. Although this week was tiring, I feel like upcoming weeks will not be any easier. May the force be with us!
 
-### - References:
 
 [Meeting1]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%231-(26.03.2021)
 [Meeting2]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%232(30.03.2021)
