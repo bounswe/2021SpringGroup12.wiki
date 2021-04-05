@@ -51,7 +51,7 @@ My weekly efforts are given below.
 - https://github.com/scikit-learn/scikit-learn
 - https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control
 
-## Week #2 (29.03.2021 - 05s.04.2021)
+## Week #2 (29.03.2021 - 05.04.2021)
 
 - 1.
   - **Task:** Creating Poll and Slack group for the project selection 
