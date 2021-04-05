@@ -25,57 +25,36 @@
 ## 2 Non-Functional Requirements
 
   <details>
-    <summary> 2.1 Deployment </summary>
+    <summary> 2.1 Standarts </summary>
 
-   * 2.1.1 docker
-   * 2.1.2 aws
-   * 2.1.3 heroku
-   * 2.1.4 etc... 
+   * 2.1.1 The system shall use the W3C Activity Stream Standart 2.0 for subscriptions and notifications.
+   * 2.1.2 The system shall support semantic tags and these semantic tags should be supported with wikidata.org
 
-  </details>  
+  </details> 
+ 
   <details>
-    <summary> 2.2 Performance </summary>
+    <summary> 2.2 Security </summary>
 
-   * 2.2.1 response time
-   * 2.2.2 up time...
-   * 2.2.3 Storage reqs
-   * 2.2.4 ...
+   * 2.2.1 User passwords shall be encrypted. // with SHA256 or better hash algorithm.
+   * 2.2.2 Personal information should be respected. 
+   * 2.2.3 The system should use confirmation mail. 
+   * 2.2.4 The System shall use HTTPS.
 
-  </details>  
+  </details> 
+
   <details>
-    <summary> 2.3 Portabiliy </summary>
+    <summary> 2.3 Portability </summary>
 
-   * 2.3.1 os versions
-   * 2.3.2
-   * 2.3.3
-   * 2.3.4 ...
+   * 2.3.1 The system should support these web browsers: Chrome, Opera, MS Edge, Firefox, Safari.
 
-  </details>  
+  </details>
+  
   <details>
     <summary> 2.4 Privacy </summary>
 
-   * 2.4.1 kvkk
-   * 2.4.2 privacy policy
-   * 2.4.3 etc..
-   * 2.4.4 ...
+   * 2.4.1 Users should accept Privacy Policy and Terms Of Use when they sign up.
+   * 2.4.2 The System shall protect the user data under [KVKK](https://kvkk.gov.tr/) and [GDPR](https://gdpr-info.eu/) rules. 
 
   </details>  
-  <details>
-    <summary> 2.5 Security </summary>
-
-   * 2.5.1 password hash
-   * 2.5.2 
-   * 2.5.3
-   * 2.5.4 ...
-
-  </details>  
-  <details>
-    <summary> 2.6 Standarts </summary>
-
-   * 2.6.1 w3c 2.0
-   * 2.6.2 etc...
-   * 2.6.3
-   * 2.6.4 ...
-
-  </details>  
-  
+   
+  `Additional requirements will be added after customer meeting.`
