@@ -110,20 +110,20 @@ Here is what I've done week by week.
 ### - Time tracking of tasks
 
 > - 1.
->   - **Task:** Reviewed optional projects and made order of preference.
+>   - **Task:** Reviewed optional projects and made order of preference. 
 >   - **Date and Time:** 30.03.2021, 14:00 - 14:30
 >   - **Duration:**  30 mins
 >   - **Type of Work:** 
 
 > - 2.
->   - **Task:** Attended [group meeting][Meeting2] about the project selection.
+>   - **Task:** Attended [group meeting][Meeting2] about the project selection. [Issue #26] (https://github.com/bounswe/2021SpringGroup12/issues/26)
 >   - **Date and Time:** 30.03.2021, 22:30 - 23:15
 >   - **Duration:** 45 mins
 >   - **Type of Work:** Discussion.
 
 > - 3.
 >   - **Task:** Preparation for the meeting.
-        - Examined related software systems: [lifetick](https://lifetick.com)
+        - Examined related software systems: [lifetick](https://lifetick.com) [Issue #44](https://github.com/bounswe/2021SpringGroup12/issues/44)
         - Extracted common and missing features.
         - Made template features table template for other members.
 >   - **Date and Time:** 02.04.2021, 12:30 - 14:00
@@ -131,25 +131,25 @@ Here is what I've done week by week.
 >   - **Type of Work:** Analysis - documentation
 
 > - 4.
->   - **Task:** Attended [group meeting][Meeting3] about task sharing.
+>   - **Task:** Attended [group meeting][Meeting3] about task sharing. [Issue #27](https://github.com/bounswe/2021SpringGroup12/issues/27)
 >   - **Date and Time:** 02.04.2021, 22:00 - 23:00
 >   - **Duration:** 60 mins
 >   - **Type of Work:** Discussion - task sharing.
 
 > - 5.
->   - **Task:** Software system analysis: [productive app](https://productiveapp.io).
+>   - **Task:** Software system analysis: [productive app](https://productiveapp.io). [Issue #44](https://github.com/bounswe/2021SpringGroup12/issues/44)
 >   - **Date and Time:** 04.04.2021, 12:00 - 13:00
 >   - **Duration:** 60 mins
 >   - **Type of Work:**  Analysis - research.
 
 > - 6.
->   - **Task:** Created [requirements page template](https://github.com/bounswe/2021SpringGroup12/wiki/Requirements-Template).
+>   - **Task:** Created [requirements page template](https://github.com/bounswe/2021SpringGroup12/wiki/Requirements-Template). [Issue #48](https://github.com/bounswe/2021SpringGroup12/issues/48)
 >   - **Date and Time:** 04.04.2021, 13:00 - 13:30
 >   - **Duration:** 30 mins
 >   - **Type of Work:** Wiki - Documentation.
 
 > - 7.
->   - **Task:** Identified non-functional requirements.
+>   - **Task:** Identified non-functional requirements. [Issue #37](https://github.com/bounswe/2021SpringGroup12/issues/37)
 >   - **Date and Time:** 04.04.2021, 21:00 - 22:00
 >   - **Duration:**  60 mins
 >   - **Type of Work:** Analysis - research.
@@ -161,7 +161,7 @@ Here is what I've done week by week.
 >   - **Type of Work:** Discussion - status review - task sharing.
 
 > - 9.
->   - **Task:** Documented non-functional requirements to [wiki page](https://github.com/bounswe/2021SpringGroup12/wiki/Requirements-Template#2-non-functional-requirements).
+>   - **Task:** Documented non-functional requirements to [wiki page](https://github.com/bounswe/2021SpringGroup12/wiki/Requirements-Template#2-non-functional-requirements). [Issue #50] (https://github.com/bounswe/2021SpringGroup12/issues/50)
 >   - **Date and Time:** 05.04.2021, 20:30 - 22:15
 >   - **Duration:** 15 mins
 >   - **Type of Work:** Wiki - Documentation.
