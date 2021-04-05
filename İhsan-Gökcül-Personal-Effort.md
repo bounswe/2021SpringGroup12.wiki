@@ -47,3 +47,41 @@
   - **Type of Work:** Arrangement
 - Total: 7 hours
 ***
+## Week #2 (30.03.2021 - 05.03.2021)
+***
+- 1.
+  - **Task:** Reading project options and filling preference poll. 
+  - **Duration:** 45 mins
+  - **Type of Work:** Reading and analyzing
+- 2.
+  - **Task:** Discord [meeting](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%232(30.03.2021)) for project selection [Issue #26](https://github.com/bounswe/2021SpringGroup12/issues/26)
+  - **Duration:** 45 mins
+  - **Type of Work:** Organization
+- 3.
+  - **Task:** Upload meeting notes
+  - **Duration:** 20 mins
+  - **Type of Work:** Arrangement
+
+- 4.
+  - **Task:** [Meeting](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%233-(02.04.2021)) for the assignment 2 task sharing [Issue #27](https://github.com/bounswe/2021SpringGroup12/issues/27)
+  - **Duration:** 30 mins
+  - **Type of Work:** Task Sharing
+​
+- 5.
+  - **Task:** similar project analysing [Goalify](https://goalifyapp.com/en/reach-your-goals/) [Issue #41](https://github.com/bounswe/2021SpringGroup12/issues/41)
+  - **Duration:** 40 mins
+  - **Type of Work:** Analysis
+- 6.
+  - **Task:** Identified non-functional requirements.[Issue #34](https://github.com/bounswe/2021SpringGroup12/issues/34)
+  - **Duration:** 60 mins
+  - **Type of Work:** Organization and Task Sharing
+​
+- 7.
+  - **Task:** [Meeting](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%234-(05.04.2021)) for the requirement review
+  - **Duration:** 90 mins
+  - **Type of Work:** Organization and Task Sharing
+- 8.
+  - **Task:** Updating [personal effort](https://github.com/bounswe/2021SpringGroup12/wiki/%C4%B0hsan-G%C3%B6kc%C3%BCl-Personal-Effort) page.
+  - **Duration:** 30 mins
+  - **Type of Work:** Arrangement
+- Total: 6 hours
