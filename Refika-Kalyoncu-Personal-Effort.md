@@ -51,4 +51,110 @@ My weekly efforts are given below.
 - https://github.com/scikit-learn/scikit-learn
 - https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control
 
+## Week #2 (29.03.2021 - 05s.04.2021)
+
+- 1.
+  - **Task:** Creating Poll and Slack group for the project selection 
+  - **Duration:** 10 mins
+  - **Type of Work:** Organize
+
+- 2.
+
+  - **Task:** Creating Poll to determine when to meet  
+  - **Duration:** 10 mins
+  - **Type of Work:** Organize 
+
+- 3.
+  - **Task:** Creating issues for the poll and avaliable time for each single team member 
+  - **Duration:** 10 mins
+  - **Type of Work:** Task Sharing
+
+- 4.
+  - **Task:** Creating a discord channel 
+  - **Duration:** 5 mins
+  - **Type of Work:** Organization 
+
+- 5.
+  - **Task:** Discord meeting for project selection
+  - **Duration:** 45 mins
+  - **Type of Work:** Organization 
+
+- 6.
+  - **Task:** Creating issue for project meeting 
+  - **Duration:** 10 mins
+  - **Type of Work:** Organization 
+
+
+- 7.
+  - **Task:** Opening issue for the meeting #3 
+  - **Duration:** 5 mins
+  - **Type of Work:** Organization 
+
+- 8.
+  - **Task:** meeting for the assignment 2 task sharing 
+  - **Duration:** 30 mins
+  - **Type of Work:** Task Sharing 
+
+- 9.
+  - **Task:** Taking and uploading the meeting notes
+  - **Duration:** 20 mins
+  - **Type of Work:** Summarizing
+
+- 10.
+  - **Task:** Creating issue for feature analysis
+  - **Duration:** 10 mins
+  - **Type of Work:** Organization 
+
+- 11.
+  - **Task:** Creating issue for requirement search
+  - **Duration:** 10 mins
+  - **Type of Work:** Organization 
+
+- 12.
+  - **Task:** Creating an issue for informing ömer and opening an excel file 
+  - **Duration:** 5 mins
+  - **Type of Work:** Organization 
+
+- 13.
+  - **Task:** Opening an when2meet event to decide on next meeting's time and sharing the link 
+  - **Duration:** 5 mins
+  - **Type of Work:** Organization 
+
+- 14.
+  - **Task:** Analysing GoalSpace 
+  - **Duration:** 20 mins
+  - **Type of Work:** Analysis
+
+
+- 15.
+  - **Task:** Please contact TA and request authorization to customize our issues page.
+  - **Duration:** 2 mins
+  - **Type of Work:** Request
+
+- 16.
+  - **Task:** Analysing pomofocus and coach.me
+  - **Duration:** 20 mins
+  - **Type of Work:** Analysis
+
+- 17.
+  - **Task:** Meeting for the requirement review
+  - **Duration:** 90 mins
+  - **Type of Work:** Organization and Task Sharing 
+
+- 18.
+  - **Task:** Opening the issues for listing the questions 
+  - **Duration:** 2 mins
+  - **Type of Work:** Organization 
+
+- 19.
+  - **Task:** Preparing the meeting notes of Meeting#4 
+  - **Duration:** 20 mins
+  - **Type of Work:** Organization 
+
+
+
+
+
+  
+
 
