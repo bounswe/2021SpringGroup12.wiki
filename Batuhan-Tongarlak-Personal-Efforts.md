@@ -56,10 +56,10 @@
 ***
 
 > - 1.
->   - **Task:** 
->   - **Date and Time:** 
->   - **Duration:** 
->   - **Type of Work:** 
+>   - **Task:** Research about similar projects
+>   - **Date and Time:** 1 April, 20.00 - 21.00
+>   - **Duration:** 60 mins
+>   - **Type of Work:** Research.
 
 > - 2.
 >   - **Task:** 
@@ -68,13 +68,13 @@
 >   - **Type of Work:** 
 
 > - 3.
->   - **Task:** 
->   - **Date and Time:** 
->   - **Duration:** 
->   - **Type of Work:** 
+>   - **Task:** Analyzing Project and Specifying System Requirements
+>   - **Date and Time:** 4 April, 22.00 - 23.00
+>   - **Duration:** 60 mins
+>   - **Type of Work:** Research
 
 > - 4.
->   - **Task:** 
->   - **Date and Time:** 
->   - **Duration:** 
->   - **Type of Work:** 
+>   - **Task:** Team Meeting for Arranging the Requirements Page
+>   - **Date and Time:** 5 April, 20.30 - 22.00
+>   - **Duration:** 90 mins
+>   - **Type of Work:** Research 
