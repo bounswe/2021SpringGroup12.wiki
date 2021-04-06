@@ -37,3 +37,38 @@
   - **Type of Work:** Arrangement
 - Total: 4 hours 10 mins
 ***
+
+## Week #2 (29.03 — 05.04)
+***
+- 1.
+  - **Task:** Inspecting the project options to get prepared for team meeting
+  - **Duration:** 30 mins
+  - **Type of Work:** Analysis
+
+- 2.​
+  - **Task:** Discord meeting for project selection
+  - **Duration:** 45 mins
+  - **Type of Work:** Organization
+​
+- 3.
+  - **Task:** Meeting for the assignment 2 Task sharing an time management
+  - **Duration:** 30 mins
+  - **Type of Work:** Task Sharing, Organization
+​
+- 4.
+  - **Task:** Analysing improvee.io
+  - **Duration:** 20 mins
+  - **Type of Work:** Analysis
+
+- 5.
+  - **Task:** Preparing draft questions for requirements, to discuss further with team
+  - **Duration:** 30 mins
+  - **Type of Work:** Analysis
+​​
+- 6.
+  - **Task:** Meeting for the requirement review
+  - **Duration:** 90 mins
+  - **Type of Work:** Organization and Task Sharing
+
+- Total time 4 hours 5 mins
+***
