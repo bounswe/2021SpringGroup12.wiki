@@ -52,7 +52,7 @@ You can reach all the pages via sidebar.
 * [Meeting #1 (26.03.2021)][Meeting1]
 * [Meeting #2 (30.03.2021)][Meeting2]
 * [Meeting #3 (02.04.2021)][Meeting3]
-* [Meeting #4 (04.04.2021)][Meeting4]
+* [Meeting #4 (05.04.2021)][Meeting4]
 ## Research 🔎 
 * [Git as a VCS](https://github.com/bounswe/2021SpringGroup12/wiki/Git-as-a-Version-Management-System)
 * [Favorite Repositories](https://github.com/bounswe/2021SpringGroup12/wiki/Favorite-Repositories)⭐ 
