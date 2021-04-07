@@ -73,4 +73,18 @@
 
   </details>  
    
+##3 User Requirements
+
+  <details>
+    <summary> 3.1 Guests and Registration</summary>
+
+   * 3.1.1 Guests shall accept the Terms of Use and Privacy Policy in order to register.
+
+<details>
+    <summary> 3.2 Search</summary>
+
+   * 3.2.1 Guests shall be able to search public plans and accounts.
+
+
+  </details> 
   `Additional requirements will be added after customer meeting.`
