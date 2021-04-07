@@ -116,7 +116,7 @@ Here is what I've done week by week.
 >   - **Type of Work:** 
 
 > - 2.
->   - **Task:** Attended [group meeting][Meeting2] about the project selection. [Issue #26] (https://github.com/bounswe/2021SpringGroup12/issues/26)
+>   - **Task:** Attended [group meeting][Meeting2] about the project selection. [Issue #26](https://github.com/bounswe/2021SpringGroup12/issues/26)
 >   - **Date and Time:** 30.03.2021, 22:30 - 23:15
 >   - **Duration:** 45 mins
 >   - **Type of Work:** Discussion.
