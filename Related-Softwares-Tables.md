@@ -1,3 +1,4 @@
+# Common and Missing Features of Related Softwares
 |             |Lifetick |ProductiveApp|GoalsOnTrack|StridesApp|Vervo|
 | ----------- | :-----------: |:-:|:-:|:-:|:-:|
 | Describe goals                             |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
@@ -40,7 +41,7 @@
 |Provide notifications                       |:heavy_check_mark:|:heavy_check_mark:|:x:               |
 |Reminder                                    |:heavy_check_mark:|:heavy_check_mark:|:x:               |
 
-# Extra Features of Some Programs
+# Extra Features of Some Related Software
 ### Goalify
 * Group chat
 * Challenge other people
