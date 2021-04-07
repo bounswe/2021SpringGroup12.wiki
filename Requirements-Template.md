@@ -33,6 +33,12 @@
 * 1.1.2 User Interface 
    * 1.1.2.1 Users should be able to view their progress over time.
    * 1.1.2.2 Users should be able to see the relations among the activities.
+
+* 1.1.3 Interaction
+   * 1.1.3.1 Users shall be able to interact with other people using group goals.
+
+* 1.1.4 Notifications
+   * 1.1.4.1 Users shall be able to get notifcations of their goals.
    
   </details> 
 
