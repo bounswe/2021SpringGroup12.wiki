@@ -51,7 +51,6 @@
    * 1.2.1.3 The system shall make other people be able to join goals
    * 1.2.1.4 The system shall take feedback from users about goals
  
- 
 * 1.2.2 Searching
    * 1.2.2.1 System shall allow users to search for the other users
    * 1.2.2.2 System shall let the users search for a goal or similar goals with tags
