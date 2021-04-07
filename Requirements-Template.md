@@ -15,6 +15,7 @@
 
  - **User Interface**: The point of human-computer interaction and communication on a device or app.
 
+ - **Guest**: A user that hasn’t registered yet.
 
 ## 1 Functional Requirements
 
