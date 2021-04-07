@@ -26,7 +26,7 @@
    * 1.1.1.1 Guests shall accept the Terms of Use and Privacy Policy in order to register.
 
 * 1.1.2 Search
-   * 1.1.2.1 Guests shall be able to search public plans and accounts.
+   * 1.1.2.1 Users shall be able to search goals and accounts.
     
 * 1.1.3 Goals 
    * 1.1.3.1 Users shall be able to add goals.
