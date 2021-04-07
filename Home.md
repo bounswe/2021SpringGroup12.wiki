@@ -58,7 +58,7 @@ You can reach all the pages via sidebar.
 * [Favorite Repositories](https://github.com/bounswe/2021SpringGroup12/wiki/Favorite-Repositories)⭐ 
 ## Requirements 
 * [Project Requirements](https://github.com/bounswe/2021SpringGroup12/wiki/Requirements-Template) 
-* [Related System Analysis Table](https://github.com/bounswe/2021SpringGroup12/wiki/Related-Softwares-Tables)
+* [Related Software Systems Analysis Table](https://github.com/bounswe/2021SpringGroup12/wiki/Related-Softwares-Tables)
 
 [Meeting1]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%231-(26.03.2021)
 [Meeting2]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%232(30.03.2021)
