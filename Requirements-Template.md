@@ -22,12 +22,26 @@
   <details>
     <summary> 1.1 User Requirements </summary>
 
-   * 1.1.1
-   * 1.1.2
-   * 1.1.3
-   * 1.1.4 ...
+* 1.1.1 Guests and Registration
+   * 1.1.1.1 Guests shall accept the Terms of Use and Privacy Policy in order to register.
 
+* 1.1.2 Search
+   * 1.1.2.1 Guests shall be able to search public plans and accounts.
+    
+* 1.1.3 Goals 
+   * 1.1.3.1 Users shall be able to add goals.
+   * 1.1.3.2 Users shall be able to add subgoals to the goals.
+   * 1.1.3.3 Users should be able to modify (delete or edit) their goals and subgoals.
+   * 1.1.3.4 Users should be able to edit description and resources of a goal and subgoal. 
+   * 1.1.3.5 Users should be able to add a tag to a goal or a subgoal.
+   * 1.1.3.6 Users should be able to add additional resources into the description of their goals.
+
+* 1.1.4 User Interface 
+   * 1.1.4.1 Users should be able to view their progress over time.
+   * 1.1.4.2 Users should be able to view their group mate's progress on the common goal.
+   
   </details> 
+
   <details>
     <summary> 1.2 System Requirements </summary>
 
@@ -89,35 +103,7 @@
 
   </details>  
    
-## 3 User Requirements
 
-  <details>
-    <summary> 3.1 Guests and Registration</summary>
-
-   * 3.1.1 Guests shall accept the Terms of Use and Privacy Policy in order to register.
-    </details>
-  <details>
-    <summary> 3.2 Search</summary>
-
-   * 3.2.1 Guests shall be able to search public plans and accounts.
-     </details>
-  <details>
-     <summary> 3.3 Goals</summary>
- 
-   * 3.3.1 Users shall be able to add goals.
-   * 3.3.2 Users shall be able to add subgoals to the goals.
-   * 3.3.3 Users should be able to modify (delete or edit) their goals and subgoals.
-   * 3.3.4 Users should be able to edit description and resources of a goal and subgoal. 
-   * 3.3.5 Users should be able to add a tag to a goal or a subgoal.
-   * 3.3.6 Users should be able to add additional resources into the description of their goals.
-    </details>
-  <details>
-      <summary> 3.4 User Interface </summary>
-
-   * 3.4.1 Users should be able to view their progress over time.
-   * 3.4.2 Users should be able to view their group mate's progress on the common goal.
-   
-  </details> 
 
 
   `Additional requirements will be added after customer meeting.`
