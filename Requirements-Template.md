@@ -74,7 +74,7 @@
   <details>
     <summary> 2.2 Security </summary>
 
-   * 2.2.1 User passwords shall be encrypted. // with SHA256 or better hash algorithm.
+   * 2.2.1 User passwords shall be encrypted.
    * 2.2.2 Personal information should be respected. 
    * 2.2.3 The system should use confirmation mail. 
    * 2.2.4 The System shall use HTTPS.
@@ -84,7 +84,8 @@
   <details>
     <summary> 2.3 Portability </summary>
 
-   * 2.3.1 The system should support these web browsers: Chrome, Opera, MS Edge, Firefox, Safari.
+   * 2.3.1 The system should support modern web browsers.
+   * 2.3.2 Android application should support mid-tier mobile phones.
 
   </details>
   
