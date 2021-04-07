@@ -1,5 +1,22 @@
 
 ## Glossary
+ - **User**: A person who uses the application to reach their goals.
+      - **Group**: Multiple users who are working on a common goal.
+ - **Goal**: Task or tasks that users can set and track their progress on the application.
+      - **Subgoal**: A task that is a smaller part of a goal.
+      - **Description**: A brief explanation of a particular goal.
+      - **Resource**: Materials that can help users complete their goal.
+ - **Feedback**: A user’s evaluations on their progress on a particular goal.
+
+ - **Search**: A tool that helps a user to find similar goals according to their input keywords. 
+       -**Semantic Search**: A search method that uses context to use the meaning of the search      instead of the literal words.
+
+ - **Encryption**: The method by which information is converted into secret code that hides the information's true meaning.
+
+ - **User Interface**: The point of human-computer interaction and communication on a device or app.
+
+ - **Guest**: A user that hasn’t registered yet.
+
 
 ## 1 Functional Requirements
 
