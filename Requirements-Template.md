@@ -9,7 +9,7 @@
  - **Feedback**: A user’s evaluations on their progress on a particular goal.
 
  - **Search**: A tool that helps a user to find similar goals according to their input keywords. 
-       -**Semantic Search**: A search method that uses context to use the meaning of the search      instead of the literal words.
+       - **Semantic Search**: A search method that uses context to use the meaning of the search      instead of the literal words.
 
  - **Encryption**: The method by which information is converted into secret code that hides the information's true meaning.
 
