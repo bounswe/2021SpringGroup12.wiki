@@ -1,6 +1,6 @@
 ### Main
 
-* “Reflection and questions related to their endeavours”, what is the well determined expectation from the application here? 
+* “Reflection and questions related to their endeavors”, what is the well determined expectation from the application here? 
 
 ### User 
 
@@ -33,7 +33,7 @@
 ### Notifications
 
 * What are the notifications for? 
-* When do we notificate the user?
+* When do we notify the user?
 
 ### Analytics
 
@@ -66,7 +66,7 @@
 
 * Can we mute notifications?
 * “The application should provide notification regarding development with respect to plan and others in case of collaborative contexts”, What kind of notifications are expected? 
-* What are the expected notifications and subscriptions? -Berk
+* What are the expected notifications and subscriptions? 
 
 ### Search
 
@@ -77,12 +77,11 @@
 
 * How will the software be deployed? (Cloud?)
 * Will any confirmation mail be sent?
-* Ne derece güvenli olması isteniyor?
 
 ### Relations
 
 * “They will be able to see the relations among the activities inherent or synchronous”, Can you open up relations, what do you mean by inherent or synchronous, what determines those? 
-* What is the relationship between efforts, practises and goals, can you give examples to efforts and practises? 
+* What is the relationship between efforts, practices and goals, can you give examples to efforts and practices? 
 
 ### Performance 
 
