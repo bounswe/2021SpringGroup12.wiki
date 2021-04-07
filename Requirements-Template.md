@@ -29,10 +29,12 @@
    * 1.1.1.4 Users should be able to edit description and resources of a goal and subgoal. 
    * 1.1.1.5 Users should be able to add a tag to a goal or a subgoal.
    * 1.1.1.6 Users should be able to add additional resources into the description of their goals.
+   * 1.1.1.7 Users shall be able to view and assess their goals.
 
 * 1.1.2 User Interface 
-   * 1.1.2.1 Users should be able to view their progress over time.
+   * 1.1.2.1 Users should be able to track their progress over time.
    * 1.1.2.2 Users should be able to see the relations among the activities.
+   * 1.1.2.3 Users shall be able to see their analytics.
 
 * 1.1.3 Interaction
    * 1.1.3.1 Users shall be able to interact with other people using group goals.
