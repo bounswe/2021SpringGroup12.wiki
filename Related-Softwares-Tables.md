@@ -40,3 +40,10 @@
 |Provide notifications                       |:heavy_check_mark:|:heavy_check_mark:|:x:               |
 |Reminder                                    |:heavy_check_mark:|:heavy_check_mark:|:x:               |
 
+# Extra Features of Some Programs
+### Goalify
+* Group chat
+* Challenge other people
+
+### 
+
