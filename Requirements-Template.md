@@ -32,6 +32,7 @@
 
 * 1.1.2 User Interface 
    * 1.1.2.1 Users should be able to view their progress over time.
+   * 1.1.2.2 Users should be able to see the relations among the activities.
    
   </details> 
 
