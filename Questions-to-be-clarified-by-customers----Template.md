@@ -51,7 +51,6 @@
     <summary> 5. Goals </summary>
 
 * 5.1 What is the relationship between efforts, practises and goals, can you give examples to efforts and practises?
- </details> 
 * 5.2 What kind of resources can a user add?(like.pdf images etc.)
    * 5.2.1 Where does a user add the resources of a goal?
 * 5.3 “They will be able to add their ideas, reflection and questions related to their endeavours”, what is the well determined expectation from the application here? Does it mean that there is a text field that the user can enter some text which can be interpreted as comment/reflection/question related to the context? 
