@@ -3,13 +3,13 @@
 
 * 1.1 What is the relation among the users in the system? 
 * 1.2 Can a user see the other users and interact with them?
-* 1.3 Which information they will be able to see about other users? 
-* 1.4 How can one interact with other users?
-   * 1.4.1 Can they be only group mates or can they be friends or followers, etc?
-* 1.5 Can the users have public or private accounts?
-* 1.6 Can users have public and private goals?
-* 1.7 Can one copy others goals directly?
-* 1.8 Can we join to others’ goals?
+  * 1.2.1 Which information they will be able to see about other users? 
+  * 1.2.2 How can one interact with other users?
+  * 1.2.3 Can they be only group mates or can they be friends or followers, etc?
+  * 1.2.4 Can the users have public or private accounts?
+  * 1.2.5 Can users have public and private goals?
+  * 1.2.6 Can one copy others goals directly?
+  * 1.2.7 Can we join to others’ goals?
  </details> 
 
 <details>
@@ -26,15 +26,15 @@
 * 2.6 Is there any admin in the group?
    * 2.6.1 Is there a hierarchical order so will some have more authority than some?
 * 2.7 Can users create a goal for other group members ?
-* 2.8 How to support group members, is there something specific on your mind?
+* 2.8 How to support group members?
 
  </details> 
 <details>
     <summary> 3. Notifications </summary>
 
 * 3.1 What are the notifications for? 
-* 3.2 When do we notificate the user?
-* 3.3 How do we notificate users?
+* 3.2 When do we notify the user?
+* 3.3 How do we notify users?
  </details> 
 
 <details>
@@ -62,23 +62,19 @@
     <summary> 6. Login & Signup </summary>
 
 * 6.1 How will they login ? 
-* 6.2 What kind of information will we obtain from user other than email, phone number, name, age?
+* 6.2 What kind of information will we obtain from user?
  </details> 
 
 <details>
     <summary> 7. Guest </summary>
 
-* 7.1 Shall the system be open to guests?
-* 7.2 What are the abilities of a guest?
-* 7.3 How much of the software he or she can view?
+* 7.1 How much of the software a guest can view?
  </details> 
 
 <details>
     <summary> 8. Notifications </summary>
-
-* 8.1 Can users mute notifications?
-* 8.2 “The application should provide notification regarding development with respect to plan and others in case of collaborative contexts”, What kind of notifications are expected? 
-* 8.3 What are the expected notifications and subscriptions?
+* 8.1 “The application should provide notification regarding development with respect to plan and others in case of collaborative contexts”, What kind of notifications are expected? 
+* 8.2 Can users mute notifications?
  </details> 
 
 <details>
