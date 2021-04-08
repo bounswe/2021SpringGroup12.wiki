@@ -72,3 +72,12 @@
 
 - Total time 4 hours 5 mins
 ***
+
+## Week #3 (05.04 - 12.04)
+***
+- 1.
+  - **Task:** Reviewing requirement questions
+  - **Duration:** 60 mins
+  - **Type of Work:** Analysis
+
+***
