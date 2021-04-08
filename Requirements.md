@@ -21,6 +21,7 @@
 
   <details>
     <summary> 1.1 User Requirements </summary>
+
 * 1.1.1 Guests	
   * 1.1.1.1 Guests shall accept the Terms of Use and Privacy Policy in order to register.
 
