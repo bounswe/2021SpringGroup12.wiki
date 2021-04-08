@@ -57,10 +57,10 @@
     <summary> 6. Resources </summary>
 
 * 6.1 What kind of resources can a user add?(like.pdf images etc.)
-* 6.2 Where does a user add the resources of a goal?
-* 6.3 “They will be able to add their ideas, reflection and questions related to their endeavours”, what is the well determined expectation from the application here? Does it mean that there is a text field that the user can enter some text which can be interpreted as comment/reflection/question related to the context? 
-* 6.4 “They will be able to see the relations among the activities inherent or synchronous”, Can you open up relations, what do you mean by inherent or synchronous, what determines those?
-* 6.5 Will the user be able to add tags?
+   * 6.1.1 Where does a user add the resources of a goal?
+* 6.2 “They will be able to add their ideas, reflection and questions related to their endeavours”, what is the well determined expectation from the application here? Does it mean that there is a text field that the user can enter some text which can be interpreted as comment/reflection/question related to the context? 
+* 6.3 “They will be able to see the relations among the activities inherent or synchronous”, Can you open up relations, what do you mean by inherent or synchronous, what determines those?
+* 6.4 Will the user be able to add tags?
  </details> 
 
 <details>
