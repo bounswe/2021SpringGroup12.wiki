@@ -52,66 +52,62 @@
 
 * 5.1 What is the relationship between efforts, practises and goals, can you give examples to efforts and practises?
  </details> 
-
-<details>
-    <summary> 6. Resources </summary>
-
-* 6.1 What kind of resources can a user add?(like.pdf images etc.)
-   * 6.1.1 Where does a user add the resources of a goal?
-* 6.2 “They will be able to add their ideas, reflection and questions related to their endeavours”, what is the well determined expectation from the application here? Does it mean that there is a text field that the user can enter some text which can be interpreted as comment/reflection/question related to the context? 
-* 6.3 “They will be able to see the relations among the activities inherent or synchronous”, Can you open up relations, what do you mean by inherent or synchronous, what determines those?
-* 6.4 Will the user be able to add tags?
+* 5.2 What kind of resources can a user add?(like.pdf images etc.)
+   * 5.2.1 Where does a user add the resources of a goal?
+* 5.3 “They will be able to add their ideas, reflection and questions related to their endeavours”, what is the well determined expectation from the application here? Does it mean that there is a text field that the user can enter some text which can be interpreted as comment/reflection/question related to the context? 
+* 5.4 “They will be able to see the relations among the activities inherent or synchronous”, Can you open up relations, what do you mean by inherent or synchronous, what determines those?
+* 5.5 Where will the user be able to add tags?
  </details> 
 
 <details>
-    <summary> 7. Login & Signup </summary>
+    <summary> 6. Login & Signup </summary>
 
-* 7.1 How will they login ? 
-* 7.2 What kind of information will we obtain from user other than email, phone number, name, age?
+* 6.1 How will they login ? 
+* 6.2 What kind of information will we obtain from user other than email, phone number, name, age?
  </details> 
 
 <details>
-    <summary> 8. Guest </summary>
+    <summary> 7. Guest </summary>
 
-* 8.1 Shall the system be open to guests?
-* 8.2 What are the abilities of a guest?
-* 8.3 How much of the software he or she can view?
+* 7.1 Shall the system be open to guests?
+* 7.2 What are the abilities of a guest?
+* 7.3 How much of the software he or she can view?
  </details> 
 
 <details>
-    <summary> 9. Notifications </summary>
+    <summary> 8. Notifications </summary>
 
-* 9.1 Can users mute notifications?
-* 9.2 “The application should provide notification regarding development with respect to plan and others in case of collaborative contexts”, What kind of notifications are expected? 
-* 9.3 What are the expected notifications and subscriptions?
+* 8.1 Can users mute notifications?
+* 8.2 “The application should provide notification regarding development with respect to plan and others in case of collaborative contexts”, What kind of notifications are expected? 
+* 8.3 What are the expected notifications and subscriptions?
  </details> 
 
 <details>
-    <summary> 10. Search </summary>
+    <summary> 9. Search </summary>
 
-* 10.1 What can a user search for?	
-* 10.2 What are the semantic searches going to be used for?
+* 9.1 What can a user search for?	
+* 9.2 What are the semantic searches going to be used for?
  </details> 
 
 <details>
-    <summary> 11. Nonfunctional </summary>
+    <summary> 10. Nonfunctional </summary>
 
-* 11.1 How will the software be deployed? Cloud based maybe?
-* 11.2 Will any confirmation mail be sent?
-* 11.3 What level of security is expected from the app/server?
+* 10.1 How will the software be deployed? Cloud based maybe?
+* 10.2 Will any confirmation mail be sent?
+* 10.3 What level of security is expected from the app/server?
  </details> 
 
 <details>
-    <summary> 12. Performance </summary>
+    <summary> 11. Performance </summary>
 
-* 12.1 What do you expect in terms of performance?
-* 12.2 What is the maximum bearable response time?
+* 11.1 What do you expect in terms of performance?
+* 11.2 What is the maximum bearable response time?
  </details> 
 
 <details>
-    <summary> 13. Keyboard input  </summary>
+    <summary> 12. Keyboard input  </summary>
 
-* 13.1 Which characters should be supported, or which standard like Ascii, unicode, etc?
-* 13.2 Do you want to use emojis?
+* 12.1 Which characters should be supported, or which standard like Ascii, unicode, etc?
+* 12.2 Do you want to use emojis?
 
  </details> 
