@@ -69,7 +69,7 @@
 * [Favorite Repositories][favrepos]
 
 # Requirements
-* [Requirements](https://github.com/bounswe/2021SpringGroup12/wiki/Requirements-Template) 
+* [Requirements](https://github.com/bounswe/2021SpringGroup12/wiki/Requirements) 
 * [Related Software Systems Analysis Table](https://github.com/bounswe/2021SpringGroup12/wiki/Related-Softwares-Tables)
 
 [gitasvcs]: https://github.com/bounswe/2021SpringGroup12/wiki/Git-as-a-Version-Management-System
