@@ -5,11 +5,11 @@
 * 1.2 Can a user see the other users and interact with them?
 * 1.3 Which information they will be able to see about other users? 
 * 1.4 How can one interact with other users?
-* 1.5 Can they be only group mates or can they be friends or followers, etc?
-* 1.6 Can the users have public or private accounts?
-* 1.7 Can users have public and private goals?
-* 1.8 Can one copy others goals directly?
-* 1.9 Can we join to others’ goals?
+   * 1.4.1 Can they be only group mates or can they be friends or followers, etc?
+* 1.5 Can the users have public or private accounts?
+* 1.6 Can users have public and private goals?
+* 1.7 Can one copy others goals directly?
+* 1.8 Can we join to others’ goals?
  </details> 
 
 <details>
