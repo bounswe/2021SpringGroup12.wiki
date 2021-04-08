@@ -73,6 +73,7 @@
 
 <details>
     <summary> 8. Notifications </summary>
+
 * 8.1 “The application should provide notification regarding development with respect to plan and others in case of collaborative contexts”, What kind of notifications are expected? 
 * 8.2 Can users mute notifications?
  </details> 
