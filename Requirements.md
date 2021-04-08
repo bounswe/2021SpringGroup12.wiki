@@ -21,26 +21,41 @@
 
   <details>
     <summary> 1.1 User Requirements </summary>
-    
-* 1.1.1 Goals 
-   * 1.1.1.1 Users shall be able to add goals.
-   * 1.1.1.2 Users shall be able to add subgoals to the goals.
-   * 1.1.1.3 Users should be able to modify (delete or edit) their goals and subgoals.
-   * 1.1.1.4 Users should be able to edit description and resources of a goal and subgoal. 
-   * 1.1.1.5 Users should be able to add a tag to a goal or a subgoal.
-   * 1.1.1.6 Users should be able to add additional resources into the description of their goals.
-   * 1.1.1.7 Users shall be able to view and assess their goals.
+* 1.1.1 Guests	
+  * 1.1.1.1 Guests shall accept the Terms of Use and Privacy Policy in order to register.
 
-* 1.1.2 User Interface 
-   * 1.1.2.1 Users should be able to track their progress over time.
-   * 1.1.2.2 Users should be able to see the relations among the activities.
-   * 1.1.2.3 Users shall be able to see their analytics.
+* 1.1.2 Login 
+  * 1.1.2.1 Users shall be able to login by using their credentials. 
+  * 1.1.2.2 Users shall be able to reset their passwords in case of forgetting.
 
-* 1.1.3 Interaction
-   * 1.1.3.1 Users shall be able to interact with other people using group goals.
+* 1.1.3 Users
+  * 1.1.3.1 Users shall be able to describe their goals
+  * 1.1.3.2 Users shall be able to describe their effort towards their goals
+  * 1.1.3.3 Users shall be able to describe the practices that support these goals
+  * 1.1.3.4 Users shall be able to view and assess their work
+  * 1.1.3.5 Users shall be able to declare the related resources to their goals.
+  * 1.1.3.6 Users shall be able to track how well they are complying with their plans
+  * 1.1.3.7 Users shall be able to modify their goals
+  * 1.1.3.8 Users shall be able to see the relations among the activities
+  * 1.1.3.9 Users shall be able to tag items with semantic tags
+  * 1.1.3.10 Users should be able to communicate with their group
+* 1.1.4 Groups
+  * 1.1.4.1 Groups shall be able to describe their goals
+  * 1.1.4.2 Groups shall be able to describe their effort towards their goals
+  * 1.1.4.3 Groups shall be able to describe the practices that support these goals
+  * 1.1.4.4 Groups shall be able to view and assess their work
+  * 1.1.4.5 Groups shall be able to declare the related resources to their goals
+  * 1.1.4.6 Groups shall be able to track how well they are complying with their plans
+  * 1.1.4.7 Groups shall be able to modify their goals
+  * 1.1.4.8 Groups shall be able to see the relations among the activities
+  * 1.1.4.9 Groups shall be able to tag items with semantic tags
 
-* 1.1.4 Notifications
-   * 1.1.4.1 Users shall be able to get notifcations of their goals.
+* 1.1.5 User Interface
+  * 1.1.5.1 Users should be able to track their progress over time.
+  * 1.1.5.2 Users should be able to see the relations among the activities.
+  * 1.1.5.3 Users shall be able to see their analytics related to their goals and effort expended on these goals.
+* 1.1.6 Notifications
+  * 1.1.6.1 Users shall be able to get notification regarding development with respect to a plan pr others in case of collaborative contexts. 
    
   </details> 
 
