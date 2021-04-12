@@ -2,6 +2,7 @@ Here is what I've done week by week.
 
 - [Week #1](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts-🏋%EF%B8%8F%E2%80%8D♂%EF%B8%8F#week-1-22032021---29032021)
 - [Week #2](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts-🏋%EF%B8%8F%E2%80%8D♂%EF%B8%8F#week-2-30032021---05042021)
+- [Week #3](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts-🏋%EF%B8%8F%E2%80%8D♂%EF%B8%8F#week-3-06042021---12042021)
 
 
 ## Week #1 (22.03.2021 - 29.03.2021)
@@ -188,6 +189,53 @@ Here is what I've done week by week.
 ### - Summary: 
 
   This week was full of mysteries. First half passed by selecting preferred project. We held **three** meetings 😮, there were much job to do. Requirements analysis is like a black box. When we come up with an idea, we always ask that will customer like this, or is this what we are asked for? Also, how can we determine such criteria like performance, supported OS versions when there is no implementation? There are many things to clarify. Although this week was tiring, I feel like upcoming weeks will not be any easier. May the force be with us!
+
+
+
+***
+## Week #3 (06.04.2021 - 12.04.2021)
+***
+### - Time tracking of tasks
+
+> - 1.
+>   - **Task:** Reviewed customer questions template, fixing several typos at requirements page
+>   - **Date and Time:** 07.04.2021, 22:20 - 23:00
+>   - **Duration:**  40 mins
+>   - **Type of Work:** Review, documentation.
+
+> - 2.
+>   - **Task:** Committed [CONTRIBUTING.md](CONTRIBUTING.md) file which contains rules about issues.
+>   - **Date and Time:**  07.04.2021, 23:10 - 23:00
+>   - **Duration:** 20 mins
+>   - **Type of Work:** Documentation.
+
+> - 3.
+>   - **Task:** Quick meeting with Refika to revise user requirements & creating [customer questions page](https://github.com/bounswe/2021SpringGroup12/wiki/Questions-to-be-clarified-by-customer).
+>   - **Date and Time:** 08.04.2021, 14:00 - 14.30
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Meeting - documentation
+
+> - 4.
+>   - **Task:** Revised ["existing software analysis" table](https://github.com/bounswe/2021SpringGroup12/wiki/Related-Softwares-Tables#extra-features-of-some-related-software) --"plusses" part was missing.
+>   - **Date and Time:** 08.04.2021, 15:45 - 16:00
+>   - **Duration:** 15 mins
+>   - **Type of Work:** Discussion - task sharing.
+
+> - 5.
+>   - **Task:** Created [this](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts-🏋%EF%B8%8F%E2%80%8D♂%EF%B8%8F#week-3-06042021---12042021) page.
+>   - **Date and Time:** 22:30 - 23:00
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Wiki - Documentation.
+ 
+>   - Total: 2.25 hours
+
+### - Related Issues : 
+[#57](https://github.com/bounswe/2021SpringGroup12/issues/57), [#59](https://github.com/bounswe/2021SpringGroup12/issues/59)
+
+### - Summary: 
+
+I was expecting much work this week to be honest. Fortunately that was not the case since homework was due Thursday. So, we completed what we are asked in assignment and uploaded them here before deadline which made us free after that point... If you ask my role, my answer would be "I played as a backup". Haven't done anything from scratch but reviewed others' work, fixed minor mistakes here and there, etc. One should not underestimate the importance of backup players, though! After all, they observe everything from outside the box which makes it easier for them to pinpoint weak spots, THIS makes a team invincible.
+
 
 
 [Meeting1]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%231-(26.03.2021)
