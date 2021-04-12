@@ -47,7 +47,7 @@
   - **Date and Time:** 28 March 2021, 22:45 - 23:15
   - **Duration:** 30 mins
   - **Type of Work:** Arrangement
-- Total: 7 hours
+- Total: ~7 hours
 ***
 </details>
 <details>
@@ -89,7 +89,7 @@
   - **Task:** Updating [personal effort](https://github.com/bounswe/2021SpringGroup12/wiki/%C4%B0hsan-G%C3%B6kc%C3%BCl-Personal-Effort) page.
   - **Duration:** 30 mins
   - **Type of Work:** Arrangement
-- Total: 6 hours
+- Total: ~6 hours
 </details>
 <details>
 <summary> Week #3 (06.04.2021 - 12.04.2021) </summary>
@@ -111,5 +111,5 @@
   - **Task:** Updating [personal effort](https://github.com/bounswe/2021SpringGroup12/wiki/%C4%B0hsan-G%C3%B6kc%C3%BCl-Personal-Effort) page.
   - **Duration:** 20 mins
   - **Type of Work:** Arrangement
-- Total: 2 hours
+- Total: ~2 hours
 </details>
