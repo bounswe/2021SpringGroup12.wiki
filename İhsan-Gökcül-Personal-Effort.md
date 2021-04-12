@@ -1,4 +1,6 @@
-## Week #1 (22.03.2021 - 29.03.2021)
+<details>
+<summary>  Week #1 (22.03.2021 - 29.03.2021) </summary>
+
 ***
 - 1.
   - **Task:** Team meeting.
@@ -47,7 +49,10 @@
   - **Type of Work:** Arrangement
 - Total: 7 hours
 ***
-## Week #2 (30.03.2021 - 05.03.2021)
+</details>
+<details>
+<summary> Week #2 (30.03.2021 - 05.03.2021) </summary>
+
 ***
 - 1.
   - **Task:** Reading project options and filling preference poll. 
@@ -85,3 +90,24 @@
   - **Duration:** 30 mins
   - **Type of Work:** Arrangement
 - Total: 6 hours
+</details>
+<details>
+<summary> Week #3 (06.04.2021 - 12.04.2021) </summary>
+
+***
+- 1.
+  - **Task:** Reviewing and contributing to user requirements.[Issue #54](https://github.com/bounswe/2021SpringGroup12/issues/54) 
+  - **Duration:** 40 mins
+  - **Type of Work:** Review
+- 2.
+  - **Task:** Creating [tables](https://github.com/bounswe/2021SpringGroup12/wiki/Related-Softwares-Tables) for similar project analysis results.[Issue #52](https://github.com/bounswe/2021SpringGroup12/issues/52) 
+  - **Duration:** 60 mins
+  - **Type of Work:** Documentation
+- 3.
+  - **Task:** Creating 3 issues.
+  - **Duration:** 10 mins
+  - **Type of Work:** Organization
+- 4.
+  - **Task:** Updating [personal effort](https://github.com/bounswe/2021SpringGroup12/wiki/%C4%B0hsan-G%C3%B6kc%C3%BCl-Personal-Effort) page.
+  - **Duration:** 20 mins
+  - **Type of Work:** Arrangement
