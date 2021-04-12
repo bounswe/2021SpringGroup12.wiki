@@ -151,6 +151,33 @@ My weekly efforts are given below.
   - **Duration:** 20 mins
   - **Type of Work:** Organization 
 
+## Week #3 (06.04.2021 - 13.04.2021)
+
+- 1.
+  - **Task:** Reviewing Requirements and commenting about the mistakes
+  - **Duration:** 15 mins
+  - **Type of Work:** Task Sharing
+
+- 2.
+  - **Task:** Short meeting about User Requirements with Veyis 
+  - **Duration:** 15 mins
+  - **Type of Work:** Organization
+
+- 3.
+  - **Task:** Meeting with Berk about the Client Questions
+  - **Duration:** 30 mins
+  - **Type of Work:** Review
+
+- 4.
+  - **Task:** Editing user requirements
+  - **Duration:** 30 mins
+  - **Type of Work:** Task Sharing
+
+- 5.
+  - **Task:** Reviewing Questions to the client
+  - **Duration:** 20 mins
+  - **Type of Work:** Task Sharing
+
 
 
 
