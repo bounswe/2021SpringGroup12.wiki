@@ -111,3 +111,5 @@
   - **Task:** Updating [personal effort](https://github.com/bounswe/2021SpringGroup12/wiki/%C4%B0hsan-G%C3%B6kc%C3%BCl-Personal-Effort) page.
   - **Duration:** 20 mins
   - **Type of Work:** Arrangement
+- Total: 2 hours
+</details>
