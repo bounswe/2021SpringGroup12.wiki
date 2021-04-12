@@ -234,7 +234,7 @@ Here is what I've done week by week.
 
 ### - Summary: 
 
-I was expecting much work this week to be honest. Fortunately that was not the case since homework was due Thursday. So, we completed what we are asked in assignment and uploaded them here before deadline which made us free after that point... If you ask my role, my answer would be "I played as a backup". Haven't done anything from scratch but reviewed others' work, fixed minor mistakes here and there, etc. One should not underestimate the importance of backup players, though! After all, they observe everything from outside the box which makes it easier for them to pinpoint weak spots, THIS makes a team invincible.
+I was expecting much work this week to be honest. Fortunately that was not the case since homework was due Thursday. So, we completed what we are asked in assignment and uploaded them here before deadline which made us free after that point... If you ask my role, my answer would be "I played as a backup". Haven't done anything from scratch but reviewed others' work, fixed minor mistakes here and there, etc.. One should not underestimate the importance of backup players, though! After all, they observe everything from outside the box which makes it easier for them to pinpoint weak spots, and THIS makes a team invincible.
 
 
 
