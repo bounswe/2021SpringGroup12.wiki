@@ -78,3 +78,17 @@
 >   - **Date and Time:** 5 April, 20.30 - 22.00
 >   - **Duration:** 90 mins
 >   - **Type of Work:** Research 
+
+***
+## Week #3 (06.04.2021 - 13.04.2021)
+***
+
+> - 2.
+>   - **Task:** Creating Glossary for [Requirements](https://github.com/bounswe/2021SpringGroup12/wiki/Requirements) page
+>   - **Duration:** 60 mins
+>   - **Type of Work:** Documenting.
+
+> - 2.
+>   - **Task:** Reviewing Requirements Page
+>   - **Duration:** 30 min
+>   - **Type of Work:** Review
