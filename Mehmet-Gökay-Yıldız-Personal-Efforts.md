@@ -103,3 +103,14 @@
 
 - Total: ~7 hours
 ***
+
+## Week #2 (05.04.2021 - 12.04.2021)
+
+***
+- 1.
+  - **Task:** Reviewing requirements
+  - **Date and Time:** 08 April 2021, 17:30 - 18:00
+  - **Duration:** 30 mins
+  - **Type of Work:** Reading & Analyzing
+
+***
