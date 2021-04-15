@@ -17,8 +17,12 @@ DVCS is a VCS that can contain multiple repositories where the users can have th
 
 ![](https://media.geeksforgeeks.org/wp-content/uploads/20190624140226/distvcs.png)
 
+src : https://media.geeksforgeeks.org/wp-content/uploads/20190624140226/distvcs.png
+
 # What Is Git?
 <img src="https://webmaster.kitchen/wp-content/uploads/q7uy4yxekcljpr70p2xk.png" width="500" height="200" />
+
+src: https://webmaster.kitchen/wp-content/uploads/q7uy4yxekcljpr70p2xk.png
 
 Git is a free distributed version control system for observing changes in a project throughout time. It's launched in 2005 by Linus Torvalds -- the mastermind behind Linux.
 
@@ -27,7 +31,9 @@ In a nutshell, git is a system that records changes to our files over time and l
 ### Git vs Github?
 ![](https://serkankaya.net/wp-content/uploads/2019/02/git-github.png)
 
-Github is a hosting service that lets you manage git repositories. Github is designed to help you manage projects that use git.[1]
+src: https://serkankaya.net/wp-content/uploads/2019/02/git-github.png
+
+"Github is a hosting service that lets you manage git repositories. Github is designed to help you manage projects that use git".[1]
 
 ### Why git?
 
@@ -93,6 +99,8 @@ commits and create Pull Requests.
 
 ![](https://miro.medium.com/max/880/0*cesFJY5JFpI0Rl4v.jpg)
 
+src: https://miro.medium.com/max/880/0*cesFJY5JFpI0Rl4v.jpg
+
 # How to Install?
 Installing git on different OS's are different. Generally, git comes installed by default in Linux and Mac machines. To check this you can open terminal and type:   `git version`. If it gives the version that is OK, if not you should install git.[5]
 ### Install on Windows:
@@ -118,3 +126,5 @@ Installing git on different OS's are different. Generally, git comes installed b
 * [6]https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control
 
 ![](https://pics.me.me/github-taking-a-picture-of-your-code-notch-retweeted-definitely-66390193.png)
+
+src: https://pics.me.me/github-taking-a-picture-of-your-code-notch-retweeted-definitely-66390193.png
