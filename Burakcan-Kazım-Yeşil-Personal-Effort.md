@@ -67,5 +67,14 @@
 >   - **Duration:** 90 mins
 >   - **Type of Work:** Meeting, Requirement Elicitation.
 
+# Week #3 (06.04.2021 - 13.04.2021)
 
+> - 1.
+>   - **Task:** Creating Glossary for Requirements Page.
+>   - **Duration:** 60 mins
+>   - **Type of Work:** Wiki Organization.
 
+> - 2.
+>   - **Task:** Reviewing Requirements and Questions Page.
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Organization.
