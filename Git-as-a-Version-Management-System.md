@@ -64,7 +64,7 @@ current branch.
 commits and create Pull Requests.
 * Pull Request - Suggest some changes into the master branch.
 
-# Git Commands
+# Git Commands [7]
 
 ### HELP
 * `git command --help` : Manual for the command.
@@ -124,7 +124,7 @@ Installing git on different OS's are different. Generally, git comes installed b
 * [4]https://www.gfsis.org/files/library/pdf/3.pdf
 * [5]https://github.com/git-guides/install-git
 * [6]https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control
-
+* [7]https://git-scm.com/docs
 ![](https://pics.me.me/github-taking-a-picture-of-your-code-notch-retweeted-definitely-66390193.png)
 
 src: https://pics.me.me/github-taking-a-picture-of-your-code-notch-retweeted-definitely-66390193.png
