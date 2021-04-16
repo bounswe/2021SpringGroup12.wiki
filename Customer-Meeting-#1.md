@@ -23,13 +23,13 @@
 * No, since It is not a platform for people to socialize.
 
 **Can users have public and private goals?**
-* Yes, the users can have public goals where other users can reach and download the goal template to use. 
+* Yes, the users can have public goals where other users can reach and copy the goal to themselves. 
 
 **Can one copy others goals directly?**
-* Yes, this is what a "goal template" is for. One can directly download, use and also edit it. 
+* Yes. One can directly copy a public goal to oneself, use it and also edit it. 
 
 **Can we join to others’ goals?**
-* No, since It is not a platform for people to socialize. 
+* No. Since this is not a platform for people to socialize, one can join others using an invite code or link. 
 
 **Will they have the same goal for every user and their completion status is independent from one another or do they share goals and one’s completion affects others’ status on that goal?**
 * Both will exist in the platform for group tasks. 
@@ -41,7 +41,7 @@
 * Yes, there can a be text and file fields below the goals.
 
 **What are the notifications for?**
-* The users will be notified before and activity and according to their task plan. 
+* The users will be notified before an activity. 
 
 # Actions
 | Person | Action | Deadline |
