@@ -3,15 +3,15 @@
 * Date: 15.04.2021
 * Time: 21.00 - 22.00
 #### Attendees 
-- [+] Veyis
-- [+] Berk
-- [+] Refika
-- [+] Doğukan 
-- [+] Batuhan
-- [+] Burakcan
-- [+] İhsan 
-- [+] Gökay
-- [+] Ömer
+- [x] Veyis
+- [x] Berk
+- [x] Refika
+- [x] Doğukan 
+- [x] Batuhan
+- [x] Burakcan
+- [x] İhsan 
+- [x] Gökay
+- [x] Ömer
 # Agenda
 * Overview of Customer Meeting
 * Clarifying the design and requirements 
