@@ -19,9 +19,9 @@
 
  - **Guest**: A user that hasn’t registered yet.
 
- - **Credentials**: 
+ - **Credentials**: Users' identifiable informations and details to log in. 
 
- - **Semantic tag**: 
+ - **Semantic tag**: Tag that defines the content of a goal clearly, used in semantic search. 
 
 
 ## 1 Functional Requirements
