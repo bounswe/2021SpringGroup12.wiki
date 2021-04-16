@@ -37,6 +37,4 @@
 # Actions
 | Person | Action | Deadline |
 |--------|--------|----------|
-null|null|-.-.2021<br />@23.59
-null|null|-.-.2021<br />@23.59
-null|null|-.-.2021<br />@23.59
+Ones who weren't on meeting| Watching the Recording of the meeting|17.04.2021<br />@20.59
