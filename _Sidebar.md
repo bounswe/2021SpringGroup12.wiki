@@ -35,6 +35,7 @@
 * [Meeting #2][meeting2]
 * [Meeting #3][meeting3]
 * [Meeting #4][meeting4]
+* [Customer Meeting #1][customer#1]
 * [Meeting #5][meeting5]
 
 [meetingtemplate]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-Template
@@ -42,6 +43,7 @@
 [meeting2]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%232(30.03.2021)
 [meeting3]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%233-(02.04.2021)
 [meeting4]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%234-(05.04.2021)
+[customer#1]: https://github.com/bounswe/2021SpringGroup12/wiki/Customer-Meeting-%231
 [meeting5]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%235-(15.04.2021)
 
 # Personal Efforts
