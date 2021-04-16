@@ -28,6 +28,8 @@
 | Person | Action | Deadline |
 |--------|--------|----------|
 Veyis |Rearranging the requirements according to the Customer Meeting|17.04.2021<br />@20.59
+Refika |Uploading Customer Meeting notes |16.04.2021<br />@20.59
+Refika |Uploading Meeting 5 notes |16.04.2021<br />@20.59
 Gökay, Batuhan and Refika|Creating a scenario for a person who is trying to be more intellectual|17.04.2021<br />@20.59
 İhsan, Veyis, and Doğukan| Creating a scenario for a person who follows an influencers plan for getting fit |17.04.2021<br />@20.59
 Berk,Ömer and Burakcan|Creating a scenario for a cmpe352 group in 2022|17.04.2021<br />@20.59
