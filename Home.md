@@ -54,7 +54,7 @@ You can reach all the pages via sidebar.
 * [Meeting #3 (02.04.2021)][Meeting3]
 * [Meeting #4 (05.04.2021)][Meeting4]
 * [Customer Meeting #1 (15.04.2021)][customer#1]
-* [Meeting #4 (15.04.2021)][Meeting5]
+* [Meeting #5 (15.04.2021)][Meeting5]
 
 ## Research 🔎 
 * [Git as a VCS](https://github.com/bounswe/2021SpringGroup12/wiki/Git-as-a-Version-Management-System)
