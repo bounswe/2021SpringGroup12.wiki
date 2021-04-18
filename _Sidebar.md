@@ -37,6 +37,7 @@
 * [Meeting #4][meeting4]
 * [Customer Meeting #1][customer#1]
 * [Meeting #5][meeting5]
+* [Meeting #6][meeting6]
 
 [meetingtemplate]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-Template
 [meeting1]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%231-(26.03.2021)
@@ -45,6 +46,7 @@
 [meeting4]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%234-(05.04.2021)
 [customer#1]: https://github.com/bounswe/2021SpringGroup12/wiki/Customer-Meeting-%231
 [meeting5]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%235-(15.04.2021)
+[meeting6]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%236-(17.04.21)
 
 # Personal Efforts
 * [Refika Kalyoncu][refikaeffort]
