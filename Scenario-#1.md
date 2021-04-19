@@ -14,8 +14,11 @@ https://mtv.mtvnimages.com/uri/mgid:ao:image:mtv.com:78955?height=1337&width=237
 
 ## Story
 * Andy Dwyer is a bootblack at government building.
-* One day, he realizes that everyone makes fool of him. 
-* 
+* When he realized that everyone makes fool of him, he decided to act. 
+* One day, he asked his clients how can he be more intellectual.
+* He got a lot of advices and he needed to follow them in an organized platform.
+* He wanted to create goals for himself and searched an application. 
+* He searched a proper app and he found this application.
 
 ## Preconditions for Android Scenario
 * Andy has an up-to-date android device which is able to enter the application
