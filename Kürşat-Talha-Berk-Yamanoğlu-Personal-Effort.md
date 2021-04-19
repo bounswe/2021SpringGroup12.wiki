@@ -80,4 +80,35 @@
   - **Duration:** 60 mins
   - **Type of Work:** Analysis
 
+- 2.
+  - **Task:** Meeting with Refika about the Client Questions
+  - **Duration:** 30 mins
+  - **Type of Work:** Review
+
+- 3.
+  - **Task:** Finalizing Questions to the client
+  - **Duration:** 20 mins
+  - **Type of Work:** Review
+
+- Total time: 1 hour 50 min
+***
+
+## Week #4 (12.04 - 19.04)
+***
+- 1.
+  - **Task:** Meeting with client
+  - **Duration:** 
+  - **Type of Work:** Meeting
+
+- 2.
+  - **Task:** Group Meeting about the Client Meeting
+  - **Duration:**  
+  - **Type of Work:** Meeting
+
+- 3.
+  - **Task:** Preparing Scenarios For Mockup
+  - **Duration:**
+  - **Type of Work:** Analysis
+
+- Total time: 
 ***
