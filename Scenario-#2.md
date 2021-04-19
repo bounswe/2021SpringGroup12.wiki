@@ -40,9 +40,18 @@
 
 
 ##  Scenario:
+* Ali searched for the title of influencer’s goal, “Fit Del Rey”.
+* The goal appeared at the top of the search result. Moreover, there were other goals which were not included in the text that was searched, but related to the title.
+   *  Ali clicked the goal of the influencer to see details.
+* Ali copied it to himself.
+* However, some parts of this routine did not fit his program. 
+   * He changed the workout days. Monday Routine -> Tuesday Routine  
+   * Furthermore, he added #health tag.
+* He added photos of his meal under diet page.
+
 ## Mock-up for Web
 
-* Ali is on marketplace page.
+* Ali is on the marketplace page.
 ![marketplace](https://user-images.githubusercontent.com/47869761/115284087-e23e7180-a154-11eb-8679-c390e848412c.png)
 
 * Ali searched for the title of influencer’s goal, “Fit Del Rey”.
