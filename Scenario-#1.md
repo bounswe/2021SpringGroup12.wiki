@@ -39,7 +39,7 @@
 
 ## Mockup for Android
 
-* Home
+* Andy opens the application, then faces with the blank goal page.Then presses "+".
 
 <img src="https://user-images.githubusercontent.com/63856065/115270035-971c6280-a144-11eb-9327-9e3aabcf9ecb.png" width="200">
 
