@@ -36,7 +36,7 @@
 **![image](https://user-images.githubusercontent.com/38630218/115268407-e6fa2a00-a142-11eb-8903-d60186d779cd.png)**
 **2. On this page he enters his token into "Join group goal with token" area and hits enter and a pop-up appears for joining group goal.**
 **![image](https://user-images.githubusercontent.com/38630218/115273206-ee700200-a147-11eb-8464-e85a7fb73c65.png)**
-**3. He clicks join button and joins to group and goes to homepage of group. **
+** 3. He clicks join button and joins to group and goes to homepage of group. **
 **![image](https://user-images.githubusercontent.com/38630218/115273400-2aa36280-a148-11eb-80f8-27f72d98a522.png)**
 **4. He clicks "Create new task/routine" button and a pop-up appears.**
 **![image](https://user-images.githubusercontent.com/38630218/115273557-5f171e80-a148-11eb-8e3f-0cae177ee6aa.png)**
