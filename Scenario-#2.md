@@ -1,6 +1,3 @@
-# Scenario 1
-
-
 ## User and Persona
 
 - Ali Sağlam
