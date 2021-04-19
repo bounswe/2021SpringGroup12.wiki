@@ -12,7 +12,7 @@
 
 ## Story
 * Andy Dwyer is a bootblack at government building.
-* When he realized that everyone makes fool of him, he decided to act. 
+* When he realized that he is lack of an intellectual life, he decided to act. 
 * One day, he asked his clients how can he be more intellectual.
 * He got a lot of advices and he needed to follow them in an organized platform.
 * He wanted to create goals for himself and searched an application. 
