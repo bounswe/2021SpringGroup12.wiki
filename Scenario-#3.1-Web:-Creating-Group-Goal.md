@@ -26,7 +26,7 @@
 1. Ömer clicks to "Group Goals" page button and goes to that page.
 2. On this page he clicks to "Create new group goal!" button and a pop-up appears for creating new group goal.
 3. He enters group name, description, tags and creates new group goal and goes to homepage for Cmpe352 group goal. 
-4. He copies the sharable token for this group and shares it with his friend Berk. You can access the Berk's part here.
+4. He copies the sharable token for this group and shares it with his friend Berk. You can access the Berk's part [https://github.com/bounswe/2021SpringGroup12/wiki/Scenario-%233.2-Web:-Joining-Group-Goal](here).
 
 # Mockup
 **1. Ömer clicks to "Group Goals" page button and goes to that page.**
