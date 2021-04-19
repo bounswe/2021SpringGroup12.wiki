@@ -21,7 +21,7 @@
 * 1.2.1.3 The system shall make other people be able to join goals via invite link.
 * 1.2.5.1 The system shall let users to invite their friends using a code.
 
-###
+### Scenario
 1. Ömer clicks to "Group Goals" page button and goes to that page.
 2. On this page he clicks to "Create new group goal!" button and a pop-up appears for creating new group goal.
 3. He enters group name, description, tags and creates new group goal and goes to homepage for Cmpe352 group goal. 
