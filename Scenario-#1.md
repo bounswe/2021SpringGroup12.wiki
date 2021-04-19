@@ -32,6 +32,18 @@
 * Andy wants to become a more orginized person 
 * Andy wants to become more intellectual 
 
+
+
+## Acceptance Criteria
+* 1.1.3.1 Users shall be able to add their goals which contains a title, a description and sub goal(s).
+* 1.1.3.5 Users shall be able to add the related resources to their goals.
+* 1.1.3.7 Users shall be able to modify their goals.
+* 1.1.3.9 Users shall be able to tag goals, sub goals, tasks with semantic tags.
+* 1.1.3.12 Users shall be able to delete goals.
+* 1.2.1.1 The system shall provide sub-goals for goals and tasks for sub-goals.
+* 1.2.1.2 The system shall provide description segment for goals.
+
+
 ## Mock-up for Web
 
 * Andy Dwyer enters our website to become a more intellectual person. He wants to create a goal and clicks "+".
