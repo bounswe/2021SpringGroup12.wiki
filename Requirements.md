@@ -48,7 +48,7 @@
   * 1.1.3.8 Users shall be able to see the relations among the activities.
   * 1.1.3.9 Users shall be able to tag goals, sub goals, tasks with semantic tags.
   * 1.1.3.10 Users shall be able to search goals using tags.
-  * 1.1.3.11 Users shall be able to add goals that came out of the search to themselves. Also, they shall be able to modify before adding.
+  * 1.1.3.11 Users shall be able to add goals that came out of the search to themselves.
   * 1.1.3.12 Users shall be able to delete goals.
   * 1.1.3.13 Users shall be able to mute and enable notifications.
 
