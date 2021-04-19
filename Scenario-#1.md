@@ -1,13 +1,12 @@
 # Scenario 1
 
-<img src="https://user-images.githubusercontent.com/63856065/115262498-46edd200-a13d-11eb-972a-b26199bfd6f0.jpg" width="400">
+<img src="https://user-images.githubusercontent.com/63856065/115275143-1e200980-a14a-11eb-85e8-52437dd131d6.jpeg" width="400">
 
 ## User and Persona
 
-* Black Francis
+* Andy Dwyer
 * Vocalist and Guitarist
 * 56 years old
-* Best known with the band Pixies
 
 ## Mock-up for Web
 
