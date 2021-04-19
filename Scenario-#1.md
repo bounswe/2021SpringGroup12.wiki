@@ -39,43 +39,42 @@
 
 ## Mockup for Android
 
-* Andy opens the application, then faces with the blank home page.Then presses "+".
+* Andy opens the application, then faces with the blank home page.Then presses "+" to create a new goal.
 
 <img src="https://user-images.githubusercontent.com/63856065/115270035-971c6280-a144-11eb-9327-9e3aabcf9ecb.png" width="200">
 
-* pop-up
+* The "Create a New Goal" screen pops up.
 
 <img src="https://user-images.githubusercontent.com/63856065/115270348-e4003900-a144-11eb-86f2-fb56744192dc.png" width="200">
 
-* pop-up 1
+* Andy writes the goal name "Being more intellectual" and clicks "Create".
 
 <img src="https://user-images.githubusercontent.com/63856065/115270347-e4003900-a144-11eb-9701-d23396b3d661.png" width="200">
 
-* Goal
+* The goal page will open, Andy adds a description which is "You can do it!!" and tags which are "Culture, Research,Critical thinking and Reflection".
 
 <img src="https://user-images.githubusercontent.com/63856065/115270338-e2367580-a144-11eb-8f3c-d71d5ade82bc.png" width="200">
 
-* Described Goal
+* Then user clicks the  "+" button which is besides the "SUBGOAL" text.
 
 <img src="https://user-images.githubusercontent.com/63856065/115270335-e19ddf00-a144-11eb-9220-6d145718d244.png" width="200">
 
-* sub1
+* Then the Subgoal Screen pops up.
 
 <img src="https://user-images.githubusercontent.com/63856065/115270353-e5316600-a144-11eb-9af4-cb97b99a8709.png" width="200">
 
-*sub2
+* User fills the subgoal name, description and adds a book image, then clicks "Create".
 
 <img src="https://user-images.githubusercontent.com/63856065/115270351-e498cf80-a144-11eb-986d-ab37029abf6a.png" width="200">
 
-* Goal with sub
-
+* User clicks to the "3 dots" on the Reading subgoal.
 <img src="https://user-images.githubusercontent.com/63856065/115270344-e367a280-a144-11eb-99cc-c66547fa2518.png" width="200">
 
-* Goal with sub1
+* Then clicks to the "New task/Routine" button.
 
 <img src="https://user-images.githubusercontent.com/63856065/115270341-e2cf0c00-a144-11eb-8aab-0135de9d56ff.png" width="200">
 
-* task
+* Fills the name and description.
 
 <img src="https://user-images.githubusercontent.com/63856065/115270362-e5c9fc80-a144-11eb-950f-80dd75aea6ca.png" width="200">
 
