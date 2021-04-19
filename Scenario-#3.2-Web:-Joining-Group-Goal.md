@@ -70,11 +70,11 @@
 
 **![group_goals_home](https://user-images.githubusercontent.com/42873202/115298228-0fb5fb80-a112-11eb-81df-2557dc56ad85.png)**
 
-** 3. On this pop-up he enters his token into "Token" area and the group info will be displayed. **
+**3. On this pop-up he enters his token into "Token" area and the group info will be displayed.**
 
 **![join_group_goal_mobile](https://user-images.githubusercontent.com/42873202/115298349-37a55f00-a112-11eb-98f7-71b72d552544.png)**
 
-**4. He clicks join button and joins to group and goes to homepage of group. **
+**4. He clicks join button and joins to group and goes to homepage of group.**
 
 **5. He clicks "Create new task/routine" button and a pop-up appears.**
 
