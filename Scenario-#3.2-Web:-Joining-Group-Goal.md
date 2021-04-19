@@ -10,6 +10,7 @@
 * Berk is a computer engineering student who takes Cmpe352 course.
 * During this course he has to achieve many goals with his friends.
 * He uses this app to join Ömer's goal.
+* **Goal: Joining the group goal and creating a task with multiple assignees**
 
 ### Preconditions
 * Berk is already logged in and on homepage
