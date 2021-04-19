@@ -67,7 +67,7 @@
 ![resource](https://user-images.githubusercontent.com/47869761/115285443-8a086f00-a156-11eb-91f1-fa1ae5c89979.png)
 ![las](https://user-images.githubusercontent.com/47869761/115285707-d9e73600-a156-11eb-894e-678b4d5b8ccf.png)
 
-src: https://www.goodhousekeeping.com/health/diet-nutrition/g4351/1200-calorie-diet-plan/
+src of the meal photo: https://www.goodhousekeeping.com/health/diet-nutrition/g4351/1200-calorie-diet-plan/
 
 
 ## Mockup for Android
