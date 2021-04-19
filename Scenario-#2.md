@@ -36,6 +36,7 @@
 * 1.2.1.1 The system shall provide sub-goals for goals and tasks for sub-goals.
 * 1.2.1.2 The system shall provide description segment for goals.
 * 1.2.2.1 The system shall let the users search for a goal or similar goals with tags.
+* 1.2.2.2 The system shall support semantic search, which provides users to find semantically similar goals.
 
 
 ##  Scenario:
