@@ -2,7 +2,7 @@
 
 <img src="https://user-images.githubusercontent.com/63856065/115275143-1e200980-a14a-11eb-85e8-52437dd131d6.jpeg" width="400">
 
-https://mtv.mtvnimages.com/uri/mgid:ao:image:mtv.com:78955?height=1337&width=2376&format=jpg&quality=.7
+[go to the picture](https://mtv.mtvnimages.com/uri/mgid:ao:image:mtv.com:78955?height=1337&width=2376&format=jpg&quality=.7)
 
 ## User and Persona
 
