@@ -44,6 +44,37 @@
 * 1.2.1.2 The system shall provide description segment for goals.
 
 
+## Scenario for Web 
+* User enters the home page 
+* Then clicks the "+" button to create a new goal
+* The "Create a New Goal" screen pops up and the user writes the goal name "Being more intellectual" and clicks "Create"
+* The goal page will open
+* User adds a description which is "You can do it!!" and tags which are "Culture, Research,Critical thinking and Reflection"
+* User clicks to the "Create new Subgoal" button 
+* The "Create New Subgoal" screen pops up 
+* The user will fill the SubgoalName and description and clicks to the "Create" button
+* Then user clicks the "Add Task/Routine" button 
+* The user fills the name, description and adds the deadline from the calendar
+
+
+## Scenario for Android
+* user enters the home page 
+* Then clicks the "+" button below the page to create a new goal
+* The "Create a New Goal" screen pops up and 
+* user writes the goal name "Being more intellectual" and clicks "Create"
+* The goal page will open
+* User adds a description which is "You can do it!!" and tags which are "Culture, Research,Critical thinking and Reflection"
+* Then user clicks the  "+" button which is besides the "SUBGOAL" text
+* Then the Subgoal Screen pops up
+* User fills the subgoal name, description and adds an book image then clicks "Create" 
+* User clicks to the "3 dots" on the Reading subgoal
+* Then clicks to the "New task/Routine" button
+* Fills the name and description
+* Clicks to the "3 dots" button
+* Clicks to the "Deadline" button
+* Adds deadline
+
+
 ## Mock-up for Web
 
 * Andy Dwyer enters our website to become a more intellectual person. He wants to create a goal and clicks "+".
