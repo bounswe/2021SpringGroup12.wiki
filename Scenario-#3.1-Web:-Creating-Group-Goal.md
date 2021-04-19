@@ -10,6 +10,7 @@
 * Ömer is a computer engineering student who takes Cmpe352 course.
 * During this course he has to achieve many goals with his friends.
 * He uses this app to create new goal and share it to his friends.
+* **Goal: Creating a group goal and inviting a friend.**
 
 ### Preconditions
 * Ömer is already logged in and on homepage
