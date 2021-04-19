@@ -132,6 +132,7 @@
 <img src="https://user-images.githubusercontent.com/63856065/115270351-e498cf80-a144-11eb-986d-ab37029abf6a.png" width="200">
 
 **8-** User clicks to the "3 dots" on the Reading subgoal.
+
 <img src="https://user-images.githubusercontent.com/63856065/115270344-e367a280-a144-11eb-99cc-c66547fa2518.png" width="200">
 
 **9-** Then clicks to the "New task/Routine" button.
