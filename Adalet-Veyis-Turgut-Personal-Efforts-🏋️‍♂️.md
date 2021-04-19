@@ -3,8 +3,202 @@ Here is what I've done week by week.
 - [Week #1](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts-🏋%EF%B8%8F%E2%80%8D♂%EF%B8%8F#week-1-22032021---29032021)
 - [Week #2](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts-🏋%EF%B8%8F%E2%80%8D♂%EF%B8%8F#week-2-30032021---05042021)
 - [Week #3](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts-🏋%EF%B8%8F%E2%80%8D♂%EF%B8%8F#week-3-06042021---12042021)
+- [Week #4](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts-🏋%EF%B8%8F%E2%80%8D♂%EF%B8%8F#week-4-13042021---19042021)
+
+## Week #4 (13.04.2021 - 19.04.2021)
+> - 1.
+>   - **Task:** Attended [customer meeting][Customer1]
+>   - **Date and Time:** 15.04.2021, 17.00 - 18:40
+>   - **Duration:**  90 mins
+>   - **Type of Work:** Meeting
+
+> - 2.
+>   - **Task:** Attended [meeting #5][Meeting5]
+>   - **Date and Time:** 15.04.2021, 21:00 - 22:00
+>   - **Duration:**  60 mins
+>   - **Type of Work:** Meeting
+
+> - 3.
+>   - **Task:** Revised [Requirements page](https://github.com/bounswe/2021SpringGroup12/wiki/Requirements) in the light of customer meeting. [issue](https://github.com/bounswe/2021SpringGroup12/issues/61)
+>   - **Date and Time:** 15.04.2021, 22:15 - 23:45
+>   - **Duration:**  90 mins
+>   - **Type of Work:** Documentation - Wiki
+
+> - 4.
+>   - **Task:** Meeting with İhsan and Doğukan to create a scenario. [issue](https://github.com/bounswe/2021SpringGroup12/issues/64)
+>   - **Date and Time:** 16.04.2021, 21:00 - 21:30
+>   - **Duration:**  30 mins
+>   - **Type of Work:** Meeting - Scenario
+
+> - 5.
+>   - **Task:** Attended [meeting #6][Meeting6]
+>   - **Date and Time:** 17.04.2021, 21:00 - 23:30
+>   - **Duration:**  2.5 hours
+>   - **Type of Work:** Meeting - design decisions
+
+> - 6.
+>   - **Task:** Worked on web mockup using [pencil project](https://pencil.evolus.vn) for scenario#2 with İhsan. [issue](https://github.com/bounswe/2021SpringGroup12/issues/68)
+>   - **Date and Time:** 18.04.2021, 15:00 - 17:00
+>   - **Duration:**  2 hours
+>   - **Type of Work:** design - scenario - mockup
+
+> - 7.
+>   - **Task:** Continued to work on web mockup using [pencil project](https://pencil.evolus.vn) for scenario#2 with İhsan. [issue](https://github.com/bounswe/2021SpringGroup12/issues/68)
+>   - **Date and Time:** 19.04.2021, 17:00 - 18:30
+>   - **Duration:**  90 mins
+>   - **Type of Work:** design - scenario - mockup
+
+> - 8.
+>   - **Task:** Created [wiki page for scenario#2](https://github.com/bounswe/2021SpringGroup12/wiki/Scenario-%232). [issue](https://github.com/bounswe/2021SpringGroup12/issues/75)
+>   - **Date and Time:** 19.04.2021, 21:00 - 22:30
+>   - **Duration:**  90 mins
+>   - **Type of Work:** Documentation - wiki
+
+> - 9.
+>   - **Task:** Created [this](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts-🏋%EF%B8%8F%E2%80%8D♂%EF%B8%8F#week-4-13042021---19042021) page.
+>   - **Date and Time:** 23:00 - 23:30
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Wiki - Documentation
+
+>   - Total: 12.5 hours
+
+### - Related Issues : 
+[#62](https://github.com/bounswe/2021SpringGroup12/issues/61), [#64](https://github.com/bounswe/2021SpringGroup12/issues/64), [#68](https://github.com/bounswe/2021SpringGroup12/issues/68), [#75](https://github.com/bounswe/2021SpringGroup12/issues/75)
+
+### - Summary: 
 
 
+***
+## Week #3 (06.04.2021 - 12.04.2021)
+***
+### - Time tracking of tasks
+
+> - 1.
+>   - **Task:** Reviewed customer questions template, fixing several typos at requirements page
+>   - **Date and Time:** 07.04.2021, 22:20 - 23:00
+>   - **Duration:**  40 mins
+>   - **Type of Work:** Review, documentation.
+
+> - 2.
+>   - **Task:** Committed [CONTRIBUTING.md](CONTRIBUTING.md) file which contains rules about issues.
+>   - **Date and Time:**  07.04.2021, 23:10 - 23:00
+>   - **Duration:** 20 mins
+>   - **Type of Work:** Documentation.
+
+> - 3.
+>   - **Task:** Quick meeting with Refika to revise user requirements & creating [customer questions page](https://github.com/bounswe/2021SpringGroup12/wiki/Questions-to-be-clarified-by-customer).
+>   - **Date and Time:** 08.04.2021, 14:00 - 14.30
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Meeting - documentation
+
+> - 4.
+>   - **Task:** Revised ["existing software analysis" table](https://github.com/bounswe/2021SpringGroup12/wiki/Related-Softwares-Tables#extra-features-of-some-related-software) --"plusses" part was missing.
+>   - **Date and Time:** 08.04.2021, 15:45 - 16:00
+>   - **Duration:** 15 mins
+>   - **Type of Work:** Discussion - task sharing.
+
+> - 5.
+>   - **Task:** Created [this](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts-🏋%EF%B8%8F%E2%80%8D♂%EF%B8%8F#week-3-06042021---12042021) page.
+>   - **Date and Time:** 22:30 - 23:00
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Wiki - Documentation.
+ 
+>   - Total: 2.25 hours
+
+### - Related Issues : 
+[#57](https://github.com/bounswe/2021SpringGroup12/issues/57), [#59](https://github.com/bounswe/2021SpringGroup12/issues/59)
+
+### - Summary: 
+
+I was expecting much work this week to be honest. Fortunately that was not the case since homework was due Thursday. So, we completed what we are asked in assignment and uploaded them here before deadline which made us free after that point... If you ask my role, my answer would be "I played as a backup". Haven't done anything from scratch but reviewed others' work, fixed minor mistakes here and there, etc.. One should not underestimate the importance of backup players, though! After all, they observe everything from outside the box which makes it easier for them to pinpoint weak spots, and THIS makes a team invincible.
+
+***
+## Week #2 (30.03.2021 - 05.04.2021)
+***
+### - Time tracking of tasks
+
+> - 1.
+>   - **Task:** Reviewed optional projects and made order of preference. 
+>   - **Date and Time:** 30.03.2021, 14:00 - 14:30
+>   - **Duration:**  30 mins
+>   - **Type of Work:** 
+
+> - 2.
+>   - **Task:** Attended [group meeting][Meeting2] about the project selection. [Issue #26](https://github.com/bounswe/2021SpringGroup12/issues/26)
+>   - **Date and Time:** 30.03.2021, 22:30 - 23:15
+>   - **Duration:** 45 mins
+>   - **Type of Work:** Discussion.
+
+> - 3.
+>   - **Task:** Preparation for the meeting.
+        - Examined related software systems: [lifetick](https://lifetick.com) [Issue #44](https://github.com/bounswe/2021SpringGroup12/issues/44)
+        - Extracted common and missing features.
+        - Made template features table template for other members.
+>   - **Date and Time:** 02.04.2021, 12:30 - 14:00
+>   - **Duration:** 90 mins
+>   - **Type of Work:** Analysis - documentation
+
+> - 4.
+>   - **Task:** Attended [group meeting][Meeting3] about task sharing. [Issue #27](https://github.com/bounswe/2021SpringGroup12/issues/27)
+>   - **Date and Time:** 02.04.2021, 22:00 - 23:00
+>   - **Duration:** 60 mins
+>   - **Type of Work:** Discussion - task sharing.
+
+> - 5.
+>   - **Task:** Software system analysis: [productive app](https://productiveapp.io). [Issue #44](https://github.com/bounswe/2021SpringGroup12/issues/44)
+>   - **Date and Time:** 04.04.2021, 12:00 - 13:00
+>   - **Duration:** 60 mins
+>   - **Type of Work:**  Analysis - research.
+
+> - 6.
+>   - **Task:** Created [requirements page template](https://github.com/bounswe/2021SpringGroup12/wiki/Requirements-Template). [Issue #48](https://github.com/bounswe/2021SpringGroup12/issues/48)
+>   - **Date and Time:** 04.04.2021, 13:00 - 13:30
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Wiki - Documentation.
+
+> - 7.
+>   - **Task:** Identified non-functional requirements. [Issue #37](https://github.com/bounswe/2021SpringGroup12/issues/37)
+>   - **Date and Time:** 04.04.2021, 21:00 - 22:00
+>   - **Duration:**  60 mins
+>   - **Type of Work:** Analysis - research.
+
+> - 8.
+>   - **Task:** Attended [group meeting][Meeting4] about status review and further task sharing.
+>   - **Date and Time:** 05.04.2021, 20:30 - 22:00
+>   - **Duration:** 90 mins
+>   - **Type of Work:** Discussion - status review - task sharing.
+
+> - 9.
+>   - **Task:** Documented non-functional requirements to [wiki page](https://github.com/bounswe/2021SpringGroup12/wiki/Requirements-Template#2-non-functional-requirements). [Issue #50](https://github.com/bounswe/2021SpringGroup12/issues/50)
+>   - **Date and Time:** 05.04.2021, 20:30 - 22:15
+>   - **Duration:** 15 mins
+>   - **Type of Work:** Wiki - Documentation.
+
+> - 10.
+>   - **Task:** Created [this](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts-🏋%EF%B8%8F%E2%80%8D♂%EF%B8%8F#week-2-30032021---05042021) page.
+>   - **Date and Time:** 22:30 - 23:00
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Wiki - Documentation.
+ 
+>   - Total: 8 hours
+
+### - Related Issues : 
+
+[#29](https://github.com/bounswe/2021SpringGroup12/issues/29), [#37](https://github.com/bounswe/2021SpringGroup12/issues/27), [#44](https://github.com/bounswe/2021SpringGroup12/issues/44), [#48](https://github.com/bounswe/2021SpringGroup12/issues/48), [#50](https://github.com/bounswe/2021SpringGroup12/issues/50)
+   
+
+### - Url's to the researches:
+
+   They can be found above but I'll add them here too for you convenience.
+   - [lifetick](https://lifetick.com)
+   - [productive app](https://productiveapp.io)
+
+### - Summary: 
+
+  This week was full of mysteries. First half passed by selecting preferred project. We held **three** meetings 😮, there were much job to do. Requirements analysis is like a black box. When we come up with an idea, we always ask that will customer like this, or is this what we are asked for? Also, how can we determine such criteria like performance, supported OS versions when there is no implementation? There are many things to clarify. Although this week was tiring, I feel like upcoming weeks will not be any easier. May the force be with us!
+
+
+***
 ## Week #1 (22.03.2021 - 29.03.2021)
 ***
 ### - Time tracking of tasks
@@ -105,136 +299,7 @@ Here is what I've done week by week.
 * https://www.youtube.com/watch?v=3RjQznt-8kE
 
 
-***
-## Week #2 (30.03.2021 - 05.04.2021)
-***
-### - Time tracking of tasks
 
-> - 1.
->   - **Task:** Reviewed optional projects and made order of preference. 
->   - **Date and Time:** 30.03.2021, 14:00 - 14:30
->   - **Duration:**  30 mins
->   - **Type of Work:** 
-
-> - 2.
->   - **Task:** Attended [group meeting][Meeting2] about the project selection. [Issue #26](https://github.com/bounswe/2021SpringGroup12/issues/26)
->   - **Date and Time:** 30.03.2021, 22:30 - 23:15
->   - **Duration:** 45 mins
->   - **Type of Work:** Discussion.
-
-> - 3.
->   - **Task:** Preparation for the meeting.
-        - Examined related software systems: [lifetick](https://lifetick.com) [Issue #44](https://github.com/bounswe/2021SpringGroup12/issues/44)
-        - Extracted common and missing features.
-        - Made template features table template for other members.
->   - **Date and Time:** 02.04.2021, 12:30 - 14:00
->   - **Duration:** 90 mins
->   - **Type of Work:** Analysis - documentation
-
-> - 4.
->   - **Task:** Attended [group meeting][Meeting3] about task sharing. [Issue #27](https://github.com/bounswe/2021SpringGroup12/issues/27)
->   - **Date and Time:** 02.04.2021, 22:00 - 23:00
->   - **Duration:** 60 mins
->   - **Type of Work:** Discussion - task sharing.
-
-> - 5.
->   - **Task:** Software system analysis: [productive app](https://productiveapp.io). [Issue #44](https://github.com/bounswe/2021SpringGroup12/issues/44)
->   - **Date and Time:** 04.04.2021, 12:00 - 13:00
->   - **Duration:** 60 mins
->   - **Type of Work:**  Analysis - research.
-
-> - 6.
->   - **Task:** Created [requirements page template](https://github.com/bounswe/2021SpringGroup12/wiki/Requirements-Template). [Issue #48](https://github.com/bounswe/2021SpringGroup12/issues/48)
->   - **Date and Time:** 04.04.2021, 13:00 - 13:30
->   - **Duration:** 30 mins
->   - **Type of Work:** Wiki - Documentation.
-
-> - 7.
->   - **Task:** Identified non-functional requirements. [Issue #37](https://github.com/bounswe/2021SpringGroup12/issues/37)
->   - **Date and Time:** 04.04.2021, 21:00 - 22:00
->   - **Duration:**  60 mins
->   - **Type of Work:** Analysis - research.
-
-> - 8.
->   - **Task:** Attended [group meeting][Meeting4] about status review and further task sharing.
->   - **Date and Time:** 05.04.2021, 20:30 - 22:00
->   - **Duration:** 90 mins
->   - **Type of Work:** Discussion - status review - task sharing.
-
-> - 9.
->   - **Task:** Documented non-functional requirements to [wiki page](https://github.com/bounswe/2021SpringGroup12/wiki/Requirements-Template#2-non-functional-requirements). [Issue #50](https://github.com/bounswe/2021SpringGroup12/issues/50)
->   - **Date and Time:** 05.04.2021, 20:30 - 22:15
->   - **Duration:** 15 mins
->   - **Type of Work:** Wiki - Documentation.
-
-> - 10.
->   - **Task:** Created [this](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts-🏋%EF%B8%8F%E2%80%8D♂%EF%B8%8F#week-2-30032021---05042021) page.
->   - **Date and Time:** 22:30 - 23:00
->   - **Duration:** 30 mins
->   - **Type of Work:** Wiki - Documentation.
- 
->   - Total: 8 hours
-
-### - Related Issues : 
-
-[#29](https://github.com/bounswe/2021SpringGroup12/issues/29), [#37](https://github.com/bounswe/2021SpringGroup12/issues/27), [#44](https://github.com/bounswe/2021SpringGroup12/issues/44), [#48](https://github.com/bounswe/2021SpringGroup12/issues/48), [#50](https://github.com/bounswe/2021SpringGroup12/issues/50)
-   
-
-### - Url's to the researches:
-
-   They can be found above but I'll add them here too for you convenience.
-   - [lifetick](https://lifetick.com)
-   - [productive app](https://productiveapp.io)
-
-### - Summary: 
-
-  This week was full of mysteries. First half passed by selecting preferred project. We held **three** meetings 😮, there were much job to do. Requirements analysis is like a black box. When we come up with an idea, we always ask that will customer like this, or is this what we are asked for? Also, how can we determine such criteria like performance, supported OS versions when there is no implementation? There are many things to clarify. Although this week was tiring, I feel like upcoming weeks will not be any easier. May the force be with us!
-
-
-
-***
-## Week #3 (06.04.2021 - 12.04.2021)
-***
-### - Time tracking of tasks
-
-> - 1.
->   - **Task:** Reviewed customer questions template, fixing several typos at requirements page
->   - **Date and Time:** 07.04.2021, 22:20 - 23:00
->   - **Duration:**  40 mins
->   - **Type of Work:** Review, documentation.
-
-> - 2.
->   - **Task:** Committed [CONTRIBUTING.md](CONTRIBUTING.md) file which contains rules about issues.
->   - **Date and Time:**  07.04.2021, 23:10 - 23:00
->   - **Duration:** 20 mins
->   - **Type of Work:** Documentation.
-
-> - 3.
->   - **Task:** Quick meeting with Refika to revise user requirements & creating [customer questions page](https://github.com/bounswe/2021SpringGroup12/wiki/Questions-to-be-clarified-by-customer).
->   - **Date and Time:** 08.04.2021, 14:00 - 14.30
->   - **Duration:** 30 mins
->   - **Type of Work:** Meeting - documentation
-
-> - 4.
->   - **Task:** Revised ["existing software analysis" table](https://github.com/bounswe/2021SpringGroup12/wiki/Related-Softwares-Tables#extra-features-of-some-related-software) --"plusses" part was missing.
->   - **Date and Time:** 08.04.2021, 15:45 - 16:00
->   - **Duration:** 15 mins
->   - **Type of Work:** Discussion - task sharing.
-
-> - 5.
->   - **Task:** Created [this](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts-🏋%EF%B8%8F%E2%80%8D♂%EF%B8%8F#week-3-06042021---12042021) page.
->   - **Date and Time:** 22:30 - 23:00
->   - **Duration:** 30 mins
->   - **Type of Work:** Wiki - Documentation.
- 
->   - Total: 2.25 hours
-
-### - Related Issues : 
-[#57](https://github.com/bounswe/2021SpringGroup12/issues/57), [#59](https://github.com/bounswe/2021SpringGroup12/issues/59)
-
-### - Summary: 
-
-I was expecting much work this week to be honest. Fortunately that was not the case since homework was due Thursday. So, we completed what we are asked in assignment and uploaded them here before deadline which made us free after that point... If you ask my role, my answer would be "I played as a backup". Haven't done anything from scratch but reviewed others' work, fixed minor mistakes here and there, etc.. One should not underestimate the importance of backup players, though! After all, they observe everything from outside the box which makes it easier for them to pinpoint weak spots, and THIS makes a team invincible.
 
 
 
@@ -242,3 +307,6 @@ I was expecting much work this week to be honest. Fortunately that was not the c
 [Meeting2]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%232(30.03.2021)
 [Meeting3]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%233-(02.04.2021)
 [Meeting4]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%234-(05.04.2021)
+[Customer1]: https://github.com/bounswe/2021SpringGroup12/wiki/Customer-Meeting-%231
+[Meeting5]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%235-(15.04.2021)
+[Meeting6]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%236-(17.04.21)
