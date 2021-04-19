@@ -67,13 +67,13 @@ Here is what I've done week by week.
 
 ### - Summary: 
 
-This week was so long that I can't remember its beginning. I suffered from last week's vacancy. We should had the customer meeting last week. We lost a few days for this, thus couldn't come up with a model like I had dreamed of.
+This week was so long that I can't remember its beginning. I suffered from last week's vacancy. We should had the customer meeting last week, though we were partly our fault I believe. We lost a few days for this.
 
 Since we were behind the schedule, we had to work double shift to keep up. First we had our first customer meeting our TA Serdar. We got to know each other, clarified requirements. Then we had our first group meetings to discuss the results of the customer meeting, and decide scenario groups. 
 
-Next meeting was about 2.5 hours long, wow, we were really tired at the end of the day. We had a heated debate about the design. Everybody had different ideas. It was very hard to come up with similar final products that designed by different persons which represents different aspects of an app. And of course, final designs were mixed. I must sadly state that some of our mockups could be much better and coherent to others'. But what can I do? Everybody has to do some work, and I don't have time to fix someone else's if it wasn't in line with expectations. 
+Next meeting was about 2.5 hours long, wow, we were really tired at the end of the day. We had a heated debate about the design. Everybody had different ideas. It was very hard to come up with similar final products that designed by different persons which represents different aspects of an app. But I believe that we did a solid job considering little time we had. 
 
-One thing for sure, this week was not fun.
+To sum up, one thing for sure: this week was not fun! I spent most of my time here. But have one thing to be proud of, we kept up with the schedule.
 
 ### - Reference
 - https://pencil.evolus.vn
