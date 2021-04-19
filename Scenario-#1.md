@@ -15,7 +15,7 @@
 * When he realized that he is lack of an intellectual life, he decided to act. 
 * One day, he asked his clients how can he be more intellectual.
 * He got a lot of advices and he needed to follow them in an organized platform.
-* He wanted to create goals for himself and searched an application. 
+* He wanted to create goals for himself, and wanted to find an application. 
 * He searched a proper app and he found this application.
 
 ## Preconditions for Android Scenario
