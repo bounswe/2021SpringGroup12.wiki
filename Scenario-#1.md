@@ -10,6 +10,19 @@
 * High-school Graduate
 * Interested in music
 
+## Preconditions for Android Scenario
+* Andy has an up-to-date android device which is able to enter the application
+* Andy already has an account in the app
+* Andy is logged in to the applications
+
+## Preconditions for Web Scenario
+* Andy has an up-to-date device which is able to enter the website
+* Andy already has an account 
+* He is logged in to the applications
+
+## Goals
+* Andy wants to become a more orginized person 
+* Andy wants to become more intellectual 
 
 ## Mock-up for Web
 
