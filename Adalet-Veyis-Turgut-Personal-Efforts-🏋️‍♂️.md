@@ -67,7 +67,7 @@ Here is what I've done week by week.
 
 ### - Summary: 
 
-This week was so long that I can't remember its beginning. I suffered from last week's vacancy. We should had the customer meeting last week, though we were partly our fault I believe. We lost a few days for this.
+This week was so long that I can't remember its beginning. We suffered from last week's vacancy. We realized at the beginning of the week that we should had held the customer meeting last week. We immediately made it a priority and worked day and night.
 
 Since we were behind the schedule, we had to work double shift to keep up. First we had our first customer meeting our TA Serdar. We got to know each other, clarified requirements. Then we had our first group meetings to discuss the results of the customer meeting, and decide scenario groups. 
 
