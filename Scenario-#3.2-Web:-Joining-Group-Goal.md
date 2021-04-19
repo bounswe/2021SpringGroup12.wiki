@@ -16,6 +16,12 @@
 * Berk has the group token from Ömer
 
 ### Acceptance Criteria
+* 1.1.4.1 Users shall be able to invite others using a code. This action makes the goal a group goal.
+* 1.1.4.7 Members of the groups shall be able to modify their goals.
+* 1.2.1.1 The system shall provide sub-goals for goals and tasks for sub-goals.
+* 1.2.1.2 The system shall provide description segment for goals.
+* 1.2.1.3 The system shall make other people be able to join goals via invite link.
+* 1.2.5.1 The system shall let users to invite their friends using a code.
 
 ###
 1. Berk clicks to "Group Goals" page button and goes to that page.
