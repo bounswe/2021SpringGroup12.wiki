@@ -2,6 +2,8 @@
 
 <img src="https://user-images.githubusercontent.com/63856065/115275143-1e200980-a14a-11eb-85e8-52437dd131d6.jpeg" width="400">
 
+https://mtv.mtvnimages.com/uri/mgid:ao:image:mtv.com:78955?height=1337&width=2376&format=jpg&quality=.7
+
 ## User and Persona
 
 * Andy Dwyer
@@ -9,6 +11,11 @@
 * 28 years old
 * High-school Graduate
 * Interested in music
+
+## Story
+* Andy Dwyer is a bootblack at government building.
+* One day, he realizes that everyone makes fool of him. 
+* 
 
 ## Preconditions for Android Scenario
 * Andy has an up-to-date android device which is able to enter the application
@@ -26,7 +33,7 @@
 
 ## Mock-up for Web
 
-* Andy Dwyer enters our website to become a more intellectual person. He wants to create a goal and clicks "+"/
+* Andy Dwyer enters our website to become a more intellectual person. He wants to create a goal and clicks "+".
 
 <img src="https://user-images.githubusercontent.com/63856065/115261738-8cf66600-a13c-11eb-8c65-c688061d953f.png" width="700">
 
