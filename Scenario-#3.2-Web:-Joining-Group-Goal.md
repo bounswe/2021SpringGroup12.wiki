@@ -23,7 +23,7 @@
 * 1.2.1.3 The system shall make other people be able to join goals via invite link.
 * 1.2.5.1 The system shall let users to invite their friends using a code.
 
-###
+### Scenario
 1. Berk clicks to "Group Goals" page button and goes to that page.
 2. On this page he enters his token into "Join group goal with token" area and hits enter and a pop-up appears for joining group goal.
 3. He clicks join button and joins to group and goes to homepage of group. 
