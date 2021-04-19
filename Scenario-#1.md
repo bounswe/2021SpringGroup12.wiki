@@ -74,14 +74,14 @@
 
 <img src="https://user-images.githubusercontent.com/63856065/115270341-e2cf0c00-a144-11eb-8aab-0135de9d56ff.png" width="200">
 
-* Fills the name and description.
+* Then the Task Screen pops up.
 
 <img src="https://user-images.githubusercontent.com/63856065/115270362-e5c9fc80-a144-11eb-950f-80dd75aea6ca.png" width="200">
 
-* task1
+* Fills the name and description.
 
 <img src="https://user-images.githubusercontent.com/63856065/115270355-e5316600-a144-11eb-958e-75171fcd9956.png" width="200">
 
-* task2
+* Clicks to the "3 dots" button. Clicks to the "Deadline" button
 
 <img src="https://user-images.githubusercontent.com/63856065/115270358-e5c9fc80-a144-11eb-9a0d-d2104e6740d3.png" width="200">
