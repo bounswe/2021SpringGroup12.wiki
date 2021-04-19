@@ -19,7 +19,7 @@
 
 <img src="https://user-images.githubusercontent.com/63856065/115264823-52da9380-a13f-11eb-806a-bf44f15aeca3.png" width="700">
 
-* After creating, he adds description and tags
+* After creating, he adds description and tags, then he clicks "Create new Subgoal".
 
 <img src="https://user-images.githubusercontent.com/63856065/115264267-d21b9780-a13e-11eb-8556-5554b8105f6e.png" width="700">
 
