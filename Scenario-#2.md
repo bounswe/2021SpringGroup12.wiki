@@ -72,3 +72,20 @@ src of the meal photo: https://www.goodhousekeeping.com/health/diet-nutrition/g4
 
 
 ## Mockup for Android
+![marketplace](https://github.com/ooodogodogodogo/playground-b16n18ia/blob/master/Android%20Marketplace.png)
+
+![search](https://github.com/ooodogodogodogo/playground-b16n18ia/blob/master/Android%20Search.png)
+
+![searchgoal](https://github.com/ooodogodogodogo/playground-b16n18ia/blob/master/WhatsApp%20Image%202021-04-19%20at%2022.03.08.jpeg)
+
+![modfiy](https://github.com/ooodogodogodogo/playground-b16n18ia/blob/master/WhatsApp%20Image%202021-04-19%20at%2021.50.59%20(3).jpeg)
+
+![modfiy2](https://github.com/ooodogodogodogo/playground-b16n18ia/blob/master/WhatsApp%20Image%202021-04-19%20at%2021.50.59%20(2).jpeg)
+
+![tag1](https://github.com/ooodogodogodogo/playground-b16n18ia/blob/master/WhatsApp%20Image%202021-04-19%20at%2021.50.59%20(4).jpeg)
+
+![tag2](https://github.com/ooodogodogodogo/playground-b16n18ia/blob/master/WhatsApp%20Image%202021-04-19%20at%2021.50.59.jpeg)
+
+![resource](https://github.com/ooodogodogodogo/playground-b16n18ia/blob/master/WhatsApp%20Image%202021-04-19%20at%2021.50.59%20(1).jpeg)
+
+![resource2](https://github.com/ooodogodogodogo/playground-b16n18ia/blob/master/WhatsApp%20Image%202021-04-19%20at%2020.38.26.jpeg)
