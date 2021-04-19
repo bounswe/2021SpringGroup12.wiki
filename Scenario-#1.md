@@ -45,7 +45,7 @@
 
 * pop-up
 
-<img src="(https://user-images.githubusercontent.com/63856065/115270348-e4003900-a144-11eb-86f2-fb56744192dc.png" width="200">
+<img src="https://user-images.githubusercontent.com/63856065/115270348-e4003900-a144-11eb-86f2-fb56744192dc.png" width="200">
 
 * pop-up 1
 
