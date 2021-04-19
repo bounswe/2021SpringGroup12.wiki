@@ -1,6 +1,3 @@
-# Scenario 4
-
-
 ## User and Persona
 
 * Cansu
