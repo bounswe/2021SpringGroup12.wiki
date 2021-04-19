@@ -178,6 +178,102 @@ My weekly efforts are given below.
   - **Duration:** 20 mins
   - **Type of Work:** Task Sharing
 
+## Week #4 (13.04.2021 - 19.04.2021)
+
+- 1.
+  - **Task:** Watching the recording of Customer meeting
+  - **Duration:** 1 hour 45 mins
+  - **Type of Work:** Meeting 
+
+- 2.
+  - **Task:** Taking and Uploading the customer meeting notes  
+  - **Duration:** 45 mins
+  - **Type of Work:** Organization
+
+- 3.
+  - **Task:** Meeting with the Group 
+  - **Duration:** 1 hour 
+  - **Type of Work:** Meeting
+
+- 4.
+  - **Task:** Taking and Uploading the meeting notes  
+  - **Duration:** 20 mins
+  - **Type of Work:** Organization
+
+- 5.
+  - **Task:** Editing main page and sidebar to add the new meetings  
+  - **Duration:** 10 mins
+  - **Type of Work:** Organization 
+
+- 6.
+  - **Task:** Opening issues for the scenarios 
+  - **Duration:** 10 mins
+  - **Type of Work:** Organization
+
+- 7.
+  - **Task:** Meeting with Gökay and Batuhan for Scenario#1 deciding on scenario steps
+  - **Duration:** 30 mins
+  - **Type of Work:** Meeting  
+
+- 8.
+  - **Task:** Mockup Meeting 
+  - **Duration:** 2 hours 30 mins
+  - **Type of Work:** Meeting 
+
+- 9.
+  - **Task:** Taking and Uploading meeting notes 
+  - **Duration:** 20 mins
+  - **Type of Work:** Organization 
+
+- 10.
+  - **Task:** Meeting with Gökay and Batuhan for Scenario#1 deciding on mockup   
+  - **Duration:** 30 mins
+  - **Type of Work:** Meeting 
+
+
+- 11.
+  - **Task:** Mockup Design of scenario#1 for web
+  - **Duration:** 30 mins
+  - **Type of Work:** Meeting  
+
+- 12.
+  - **Task:** Design meeting with Batuhan
+  - **Duration:** 30 mins
+  - **Type of Work:** Meeting 
+
+- 13.
+  - **Task:** Mockup Design of Scenario#1 in Android
+  - **Duration:** 1 hour 30 mins
+  - **Type of Work:** Task 
+
+- 14.
+  - **Task:** Opening the issues about design 
+  - **Duration:** 10 mins
+  - **Type of Work:** Organization
+
+- 15.
+  - **Task:** Preconditions acceptance Criteria of scenario #1
+  - **Duration:** 30 mins
+  - **Type of Work:** Task
+
+- 16.
+  - **Task:** scenario #1 steps for android and web
+  - **Duration:** 30 mins
+  - **Type of Work:** Task
+
+- 17.
+  - **Task:** Rewiewing other mockup designs 
+  - **Duration:** 1 hour 30 mins
+  - **Type of Work:** Organization
+
+
+
+
+
+
+
+
+
 
 
 
