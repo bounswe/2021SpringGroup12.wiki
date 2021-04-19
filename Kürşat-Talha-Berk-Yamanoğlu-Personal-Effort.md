@@ -97,18 +97,34 @@
 ***
 - 1.
   - **Task:** Meeting with client
-  - **Duration:** 
+  - **Duration:** 90 min 
   - **Type of Work:** Meeting
 
 - 2.
-  - **Task:** Group Meeting about the Client Meeting
-  - **Duration:**  
+  - **Task:** Attended Meeting 5
+  - **Duration:** 60 min
   - **Type of Work:** Meeting
 
 - 3.
   - **Task:** Preparing Scenarios For Mockup
-  - **Duration:**
+  - **Duration:** 45 min
   - **Type of Work:** Analysis
 
-- Total time: 
+- 4.
+  - **Task:** Attended meeting 6
+  - **Duration:** 2.5 Hours
+  - **Type of Work:** Meeting
+
+- 5.
+  - **Task:** Prepared Android Mockup for scenario 3.1 & 3.2
+  - **Duration:** 4 Hours
+  - **Type of Work:** Design-Mockup
+
+- 6.
+  - **Task:** Contributed Wiki pages for scenario 3.1 & 3.2
+  - **Duration:** 45 min
+  - **Type of Work:** Wiki
+
+- Total time: 10 hours 30 mins
 ***
+
