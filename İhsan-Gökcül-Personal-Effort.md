@@ -113,3 +113,51 @@
   - **Type of Work:** Arrangement
 - Total: ~2 hours
 </details>
+
+<details>
+
+<summary>  Week #4 (13.04.2021 - 19.04.2021) </summary> 
+
+> - 1.
+>   - **Task:** Attended [customer meeting](https://github.com/bounswe/2021SpringGroup12/wiki/Customer-Meeting-%231)
+>   - **Duration:**  90 mins
+>   - **Type of Work:** Customer Meeting
+
+> - 2.
+>   - **Task:** Attended [meeting #5](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%235-(15.04.2021))
+>   - **Duration:**  60 mins
+>   - **Type of Work:** Group Meeting
+
+> - 3.
+>   - **Task:** Meeting with Veyis and Doğukan to create a scenario. [issue #64](https://github.com/bounswe/2021SpringGroup12/issues/64)
+>   - **Duration:**  30 mins
+>   - **Type of Work:** Meeting - Scenario
+
+> - 4.
+>   - **Task:** Attended [meeting #6](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%236-(17.04.21))
+>   - **Duration:**  2.5 hours
+>   - **Type of Work:** Meeting - mockup design decisions
+
+> - 5.
+>   - **Task:** Worked on web mockup using [pencil project](https://pencil.evolus.vn) for scenario#2 with Veyis on Zoom. [issue #68](https://github.com/bounswe/2021SpringGroup12/issues/68)
+>   - **Duration:**  2 hours
+>   - **Type of Work:** design - mockup
+
+> - 6.
+>   - **Task:** Continued to work on web mockup using [pencil project](https://pencil.evolus.vn) for scenario#2 with Veyis on Zoom. [issue #68](https://github.com/bounswe/2021SpringGroup12/issues/68)
+>   - **Duration:**  90 mins
+>   - **Type of Work:** design - mockup
+
+> - 7.
+>   - **Task:** Contributed [wiki page for scenario#2](https://github.com/bounswe/2021SpringGroup12/wiki/Scenario-%232). [issue #75](https://github.com/bounswe/2021SpringGroup12/issues/75)
+>   - **Duration:**  20 mins
+>   - **Type of Work:** Documentation - wiki
+
+> - 8.
+>   - **Task:** Updating [personal effort](https://github.com/bounswe/2021SpringGroup12/wiki/%C4%B0hsan-G%C3%B6kc%C3%BCl-Personal-Effort) page.
+>  - **Duration:** 20 mins
+>  - **Type of Work:** Arrangement
+
+>   - Total: ~10 hours
+
+</details>
