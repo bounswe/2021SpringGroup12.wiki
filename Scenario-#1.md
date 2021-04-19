@@ -18,15 +18,15 @@
 * He wanted to create goals for himself, and wanted to find an application. 
 * He searched a proper app and he found this application.
 
-## Preconditions for Android Scenario
-* Andy has an up-to-date android device which is able to enter the application
-* Andy already has an account in the app
-* Andy is logged in to the applications
-
 ## Preconditions for Web Scenario
 * Andy has an up-to-date device which is able to enter the website
 * Andy already has an account 
 * He is logged in to the applications
+
+## Preconditions for Android Scenario
+* Andy has an up-to-date android device which is able to enter the application
+* Andy already has an account in the app
+* Andy is logged in to the applications
 
 ## Goals
 * Andy wants to become a more orginized person 
