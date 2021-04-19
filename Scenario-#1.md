@@ -35,4 +35,54 @@
 
 <img src="https://user-images.githubusercontent.com/63856065/115267066-70a8f800-a141-11eb-86f6-d342b2302ef1.png" width="700">
 
-hgs me3
+## Mockup for Android
+
+* Home
+
+<img src="https://user-images.githubusercontent.com/63856065/115270035-971c6280-a144-11eb-9327-9e3aabcf9ecb.png" width="200">
+
+* pop-up
+
+<img src="https://user-images.githubusercontent.com/63856065/115270344-e367a280-a144-11eb-99cc-c66547fa2518.png" width="200">
+
+* pop-up 1
+
+<img src="https://user-images.githubusercontent.com/63856065/115270347-e4003900-a144-11eb-9701-d23396b3d661.png" width="200">
+
+* Goal
+
+<img src="https://user-images.githubusercontent.com/63856065/115270338-e2367580-a144-11eb-8f3c-d71d5ade82bc.png" width="200">
+
+* Described Goal
+
+<img src="https://user-images.githubusercontent.com/63856065/115270335-e19ddf00-a144-11eb-9220-6d145718d244.png" width="200">
+
+* sub1
+
+<img src="https://user-images.githubusercontent.com/63856065/115270353-e5316600-a144-11eb-9af4-cb97b99a8709.png" width="200">
+
+*sub2
+
+<img src="https://user-images.githubusercontent.com/63856065/115270351-e498cf80-a144-11eb-986d-ab37029abf6a.png" width="200">
+
+* Goal with sub
+
+<img src="" width="200">
+
+* Goal with sub1
+
+<img src="https://user-images.githubusercontent.com/63856065/115270035-971c6280-a144-11eb-9327-9e3aabcf9ecb.png" width="200">
+<img src="" width="200">
+
+* task
+
+<img src="https://user-images.githubusercontent.com/63856065/115270035-971c6280-a144-11eb-9327-9e3aabcf9ecb.png" width="200">
+<img src="" width="200">
+* task1
+
+<img src="https://user-images.githubusercontent.com/63856065/115270035-971c6280-a144-11eb-9327-9e3aabcf9ecb.png" width="200">
+<img src="" width="200">
+* task2
+
+<img src="https://user-images.githubusercontent.com/63856065/115270035-971c6280-a144-11eb-9327-9e3aabcf9ecb.png" width="200">
+<img src="" width="200">
