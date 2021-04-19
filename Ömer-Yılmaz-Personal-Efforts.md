@@ -104,3 +104,51 @@
 - Total: ~1 hour
 
 ***
+
+## Week #3 (12.04 - 19.04)
+***
+- 1.
+  - **Task:** Customer meeting
+  - **Date and Time:**  15 April 2021, 17.00-18.45
+  - **Duration:** 105 mins
+  - **Type of Work:** Meeting
+  - [Customer Meeting #1](https://github.com/bounswe/2021SpringGroup12/wiki/Customer-Meeting-%231)
+
+- 2.
+  - **Task:** Meeting with Group about customer meeting
+  - **Date and Time:**  15 April 2021, 21.00-22.00
+  - **Duration:** 60 mins
+  - **Type of Work:** Meeting
+  - [Meeting #5](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%235-(15.04.2021))
+- 3.
+  - **Task:** Meeting with Group about Mockups
+  - **Date and Time:**  17 April 2021, 21.00-23.30
+  - **Duration:** 150 mins
+  - **Type of Work:** Meeting
+  - [Meeting #6](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%236-(17.04.21))
+- 4.
+  - **Task:** Creating Scenario #3 and designing web pages
+  - **Date and Time:**  18 April 2021, 15.00-20.00
+  - **Duration:** 300 mins
+  - **Type of Work:** Design
+- 5.
+  - **Task:** Creating Scenario #3 wiki pages
+  - **Date and Time:**  19 April 2021, 19.00-20.30
+  - **Duration:** 90 mins
+  - **Type of Work:** Wiki Page
+  - [Scenario #3.1](https://github.com/bounswe/2021SpringGroup12/wiki/Scenario-%233.1-Web:-Creating-Group-Goal)
+  - [Scenario #3.2](https://github.com/bounswe/2021SpringGroup12/wiki/Scenario-%233.2-Web:-Joining-Group-Goal)
+- 6.
+  - **Task:** Review other Scenarios
+  - **Date and Time:**  19 April 2021, 18.00-19.00
+  - **Duration:** 60 mins
+  - **Type of Work:** Review
+- 7.
+  - **Task:** Updating personal efforts page
+  - **Date and Time:**  19 April 2021, 20.30-21.00
+  - **Duration:** 30 mins
+  - **Type of Work:** Personal Efforts
+
+- Total: ~13 hours 15 minutes
+
+***
