@@ -82,6 +82,6 @@
 
 <img src="https://user-images.githubusercontent.com/63856065/115270355-e5316600-a144-11eb-958e-75171fcd9956.png" width="200">
 
-* Clicks to the "3 dots" button. Clicks to the "Deadline" button
+* Clicks to the "3 dots" button, then clicks to the "Deadline" button
 
 <img src="https://user-images.githubusercontent.com/63856065/115270358-e5c9fc80-a144-11eb-9a0d-d2104e6740d3.png" width="200">
