@@ -72,20 +72,35 @@ src of the meal photo: https://www.goodhousekeeping.com/health/diet-nutrition/g4
 
 
 ## Mockup for Android
+
+* Ali is on marketplace page.
+
 ![marketplace](https://github.com/ooodogodogodogo/playground-b16n18ia/blob/master/Android%20Marketplace.png)
+
+* Ali searched for the title of influencer’s goal, “Fit Del Rey”.
+   * The goal appeared at the top of the search result. Moreover, there were other goals which were not included in the text that was searched, but related to the title.
+   *  Ali touched the goal of the influencer to see details.
 
 ![search](https://github.com/ooodogodogodogo/playground-b16n18ia/blob/master/Android%20Search.png)
 
+* Ali copied it to himself by touching the button which have down arrow at the top right.
+
 ![searchgoal](https://github.com/ooodogodogodogo/playground-b16n18ia/blob/master/WhatsApp%20Image%202021-04-19%20at%2022.03.08.jpeg)
+
+* However, some parts of this routine did not fit his program. He opened the Workout subgoal. 
 
 ![modfiy](https://github.com/ooodogodogodogo/playground-b16n18ia/blob/master/WhatsApp%20Image%202021-04-19%20at%2021.50.59%20(3).jpeg)
 
+* He changed the workout days. Monday Routine -> Tuesday Routine  
+
 ![modfiy2](https://github.com/ooodogodogodogo/playground-b16n18ia/blob/master/WhatsApp%20Image%202021-04-19%20at%2021.50.59%20(2).jpeg)
 
-![tag1](https://github.com/ooodogodogodogo/playground-b16n18ia/blob/master/WhatsApp%20Image%202021-04-19%20at%2021.50.59%20(4).jpeg)
+* Furthermore, he added #health tag by touchin "Add Tag" button.
 
+![tag1](https://github.com/ooodogodogodogo/playground-b16n18ia/blob/master/WhatsApp%20Image%202021-04-19%20at%2021.50.59%20(4).jpeg)
 ![tag2](https://github.com/ooodogodogodogo/playground-b16n18ia/blob/master/WhatsApp%20Image%202021-04-19%20at%2021.50.59.jpeg)
 
-![resource](https://github.com/ooodogodogodogo/playground-b16n18ia/blob/master/WhatsApp%20Image%202021-04-19%20at%2021.50.59%20(1).jpeg)
+* He added photos of his meal under diet page by touching the paperclip on the bottom right of the Workout subgoal.
 
+![resource](https://github.com/ooodogodogodogo/playground-b16n18ia/blob/master/WhatsApp%20Image%202021-04-19%20at%2021.50.59%20(1).jpeg)
 ![resource2](https://github.com/ooodogodogodogo/playground-b16n18ia/blob/master/WhatsApp%20Image%202021-04-19%20at%2020.38.26.jpeg)
