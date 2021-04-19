@@ -7,7 +7,11 @@
 * Studying at an University online
 * 21 years old
 * Interested in theatre and Turkish series
-
+## Story
+* Cansu is an active user of the product of Group-12.
+* She is actively adding goals and follow her plans daily. 
+* The moment that is given below is a daily routine for Cansu. 
+* She also follows her performance with different time scales. 
 ## Preconditions for Android Scenario
 * Cansu has an up-to-date android device which is able to enter the application
 * Cansu already has an account in the app
