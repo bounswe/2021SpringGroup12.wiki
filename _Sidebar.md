@@ -79,5 +79,8 @@
 * [Requirements](https://github.com/bounswe/2021SpringGroup12/wiki/Requirements) 
 * [Questions](https://github.com/bounswe/2021SpringGroup12/wiki/Questions-to-be-clarified-by-customer)
 
+# Scenarios and Mockups
+* [Scenarios and Mockups](https://github.com/bounswe/2021SpringGroup12/wiki/Scenarios-and-Mockups)
+
 [gitasvcs]: https://github.com/bounswe/2021SpringGroup12/wiki/Git-as-a-Version-Management-System
 [favrepos]: https://github.com/bounswe/2021SpringGroup12/wiki/Favorite-Repositories
