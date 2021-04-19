@@ -69,7 +69,7 @@ Here is what I've done week by week.
 
 This week was so long that I can't remember its beginning. We suffered from last week's vacancy. We realized at the beginning of the week that we should had held the customer meeting last week. We immediately made it a priority and worked day and night.
 
-Since we were behind the schedule, we had to work double shift to keep up. First we had our first customer meeting our TA Serdar. We got to know each other, clarified requirements. Then we had our first group meetings to discuss the results of the customer meeting, and decide scenario groups. 
+Since we were behind the schedule, we had to work double shift to keep up. First we had our first customer meeting our TA Serdar. We got to know each other, clarified requirements. Then we had our first group meetings to discuss the results of the customer meeting, and decided scenario groups. 
 
 Next meeting was about 2.5 hours long, wow, we were really tired at the end of the day. We had a heated debate about the design. Everybody had different ideas. It was very hard to come up with similar final products that designed by different persons which represents different aspects of an app. But I believe that we did a solid job considering little time we had. 
 
