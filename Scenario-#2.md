@@ -2,8 +2,8 @@
 
 - Ali Sağlam
 - 20 years old
-- university Student
-- wants to get fit but doesn’t know where to start
+- University student
+- Wants to get in shape, but doesn’t know where to start.
 
 
 ## Story
@@ -14,16 +14,15 @@
 * Ali was already a user of this app. Since Ali was heavily following this influencer and trusts him with all his heart, he decided to take this routine as a guide.
 
 
-
 ## Preconditions for Android Scenario
 * Ali has an up-to-date android device which can run the application.
 * Ali already has an account in the app.
-* Ali is logged in to the application and on the homepage.
+* Ali is logged in to the application and on the marketplace page.
 
 ## Preconditions for Web Scenario
 * Ali has an up-to-date device which is able to enter the website.
 * Ali already has an account.
-* Ali is logged in to the applications and on the homepage.
+* Ali is logged in to the applications and on the marketplace page.
 
 ## Goals
 * Ali wants to access the influencer's routine easily and modify it regarding his availability if needed.
@@ -40,19 +39,35 @@
 
 
 ##  Scenario:
+## Mock-up for Web
+
+* Ali is on marketplace page.
+![marketplace](https://user-images.githubusercontent.com/47869761/115284087-e23e7180-a154-11eb-8679-c390e848412c.png)
 
 * Ali searched for the title of influencer’s goal, “Fit Del Rey”.
+   * The goal appeared at the top of the search result. Moreover, there were other goals which were not included in the text that was searched, but related to the title.
+   *  Ali clicked the goal of the influencer to see details.
+![search](https://user-images.githubusercontent.com/47869761/115283898-ac998880-a154-11eb-89c5-2153a5f0c851.png)
 
-*  The goal appeared at the top of the search result. Moreover, there were other goals which were not included in the text that was searched, but related to the title.
-
-*  Ali clicked the goal of the influencer and copied it to himself.
+* Ali copied it to himself.
+![searchgoal](https://user-images.githubusercontent.com/47869761/115284287-27fb3a00-a155-11eb-8ec6-791fbd89687d.png)
 
 * However, some parts of this routine did not fit his program. 
-  * He changed the sport days. (Monday/Wednesday/Friday) -> (Monday/Wednesday/Saturday), 
-  * Furthermore, he added #health tag.
+![modfiy](https://user-images.githubusercontent.com/47869761/115284637-98a25680-a155-11eb-9b64-da8d70639bfe.png)
+
+* He changed the workout days. Monday Routine -> Tuesday Routine  
+![modfiy2](https://user-images.githubusercontent.com/47869761/115284766-c7b8c800-a155-11eb-9fb7-950aea3a6cd1.png)
+
+* Furthermore, he added #health tag.
+![tag1](https://user-images.githubusercontent.com/47869761/115285699-d8b60900-a156-11eb-8022-6ba06f02464c.png)
+![tag2](https://user-images.githubusercontent.com/47869761/115285435-88d74200-a156-11eb-8896-ed6720b5c957.png)
 
 * He added photos of his meal under diet page.
+![tag3](https://user-images.githubusercontent.com/47869761/115285440-8a086f00-a156-11eb-8228-ab7aa5c414bf.png)
+![resource](https://user-images.githubusercontent.com/47869761/115285443-8a086f00-a156-11eb-91f1-fa1ae5c89979.png)
+![las](https://user-images.githubusercontent.com/47869761/115285707-d9e73600-a156-11eb-894e-678b4d5b8ccf.png)
 
-## Mock-up for Web
+src: https://www.goodhousekeeping.com/health/diet-nutrition/g4351/1200-calorie-diet-plan/
+
 
 ## Mockup for Android
