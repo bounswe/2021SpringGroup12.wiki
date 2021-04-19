@@ -45,6 +45,13 @@
 **4. He copies the sharable token for this group and shares it with his friend Berk. You can access the Berk's part here.**
 **![image](https://user-images.githubusercontent.com/38630218/115269895-6e946880-a144-11eb-9ce8-46325f8bfbb4.png)**
 
+### Android Scenario
+1. Ömer clicks to "Group Goals" button from bottom bar(second button) and goes Group goals page.
+2. On this page he clicks to "Create new group goal" button(Green floating button on right-bottom) and a pop-up appears for creating a new group goal.
+3. He enters group name, description, tags and creates new group goal and goes to homepage for Cmpe352 group goal. 
+4. He clicks group info button on top right, goes to the group info page.
+5. He copies the sharable token for this group and shares it with his friend Berk. You can access the Berk's part [https://github.com/bounswe/2021SpringGroup12/wiki/Scenario-%233.2-Web:-Joining-Group-Goal](here).
+
 # Android Mockup
 **1. Ömer clicks to "Group Goals" button from bottom bar(second button) and goes Group goals page.**
 
@@ -56,10 +63,10 @@
 
 **![add_group_goal_mobile](https://user-images.githubusercontent.com/42873202/115286503-fdcd5c00-a103-11eb-9941-46b96a4aa7a5.png)**
 
-**3. He clicks group info button on top right, goes to the group info page.**
+**4. He clicks group info button on top right, goes to the group info page.**
 
 **![group_goal_dashboard](https://user-images.githubusercontent.com/42873202/115286771-4e44b980-a104-11eb-9fe0-4e2cd90eec50.png)**
 
-**4. He copies the sharable token for this group and shares it with his friend Berk. You can access the Berk's part here.**
+**5. He copies the sharable token for this group and shares it with his friend Berk. You can access the Berk's part [https://github.com/bounswe/2021SpringGroup12/wiki/Scenario-%233.2-Web:-Joining-Group-Goal](here).**
 
 **![group_goal_detail](https://user-images.githubusercontent.com/42873202/115286830-61f02000-a104-11eb-8066-b2dc6f92a50f.png)**
