@@ -29,6 +29,30 @@
 * Ali wants to access the influencer's routine easily and modify it regarding his availability if needed.
 * Ali likes to keep things together. His workout routine, photos, his diet, notes, in short anything related to the workouts, etc. 
 
+## Acceptance Criteria
+* 1.1.3.5 Users shall be able to add the related resources to their goals.
+* 1.1.3.7 Users shall be able to modify their goals.
+* 1.1.3.9 Users shall be able to tag goals, sub goals, tasks with semantic tags.
+* 1.1.3.11 Users shall be able to add goals that came out of the search to themselves.
+* 1.2.1.1 The system shall provide sub-goals for goals and tasks for sub-goals.
+* 1.2.1.2 The system shall provide description segment for goals.
+* 1.2.2.1 The system shall let the users search for a goal or similar goals with tags.
+
+
+##  Scenario:
+
+* Ali searched for the title of influencer’s goal, “Fit Del Rey”.
+
+*  The goal appeared at the top of the search result. Moreover, there were other goals which were not included in the text that was searched, but related to the title.
+
+*  Ali clicked the goal of the influencer and copied it to himself.
+
+* However, some parts of this routine did not fit his program. 
+  * He changed the sport days. (Monday/Wednesday/Friday) -> (Monday/Wednesday/Saturday), 
+  * Furthermore, he added #health tag.
+
+* He added photos of his meal under diet page.
+
 ## Mock-up for Web
 
 ## Mockup for Android
