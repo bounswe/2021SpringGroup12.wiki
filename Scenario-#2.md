@@ -59,7 +59,7 @@
    - 1.2:  Ali clicked the goal of the influencer to see details.
 ![search](https://user-images.githubusercontent.com/47869761/115283898-ac998880-a154-11eb-89c5-2153a5f0c851.png)
 
-- 2. Ali copied it to himself.
+- 2: Ali copied it to himself.
 ![searchgoal](https://user-images.githubusercontent.com/47869761/115284287-27fb3a00-a155-11eb-8ec6-791fbd89687d.png)
 
 - 3: However, some parts of this routine did not fit his program. 
