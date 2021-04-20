@@ -96,26 +96,49 @@
 
 ## Week #4 (13.04.2021 - 19.04.2021)
 
-- 1.
-  - **Task:** Watching the recording of Customer meeting
-  - **Duration:** 1 hour 45 mins
-  - **Type of Work:** Meeting 
+> - 1.
+>  - **Task:** Watching the recording of Customer meeting
+>  - **Duration:** 1 hour 45 mins
+>  - **Type of Work:** Meeting 
 
+> - 2.
+>  - **Task:** Meeting with Gökay and Refika for Scenario#1 deciding on scenario steps
+>  - **Duration:** 30 mins
+>  - **Type of Work:** Meeting  
 
-- 2.
-  - **Task:** Meeting with Gökay and Batuhan for Scenario#1 deciding on scenario steps
-  - **Duration:** 30 mins
-  - **Type of Work:** Meeting  
+> - 3.
+>  - **Task:** Mockup Meeting 
+>  - **Duration:** 2 hours 30 mins
+>  - **Type of Work:** Meeting 
 
+> - 4.
+>  - **Task:** Meeting with Gökay and Refika for Scenario#1 deciding on mockup   
+>  - **Duration:** 30 mins
+>  - **Type of Work:** Meeting 
 
-- 3.
-  - **Task:** Mockup Meeting 
-  - **Duration:** 2 hours 30 mins
-  - **Type of Work:** Meeting 
+> - 5.
+>  - **Task:** Mockup Design of scenario#1 for web
+>  - **Duration:** 30 mins
+>  - **Type of Work:** Meeting  
 
-- 4.
-  - **Task:** Meeting with Gökay and Batuhan for Scenario#1 deciding on mockup   
-  - **Duration:** 30 mins
-  - **Type of Work:** Meeting 
+> - 6.
+>  - **Task:** Design meeting with Refika
+>  - **Duration:** 30 mins
+>  - **Type of Work:** Meeting 
+
+> - 7.
+>  - **Task:** Mockup Design of Scenario#1 in Android
+>  - **Duration:** 1 hour 30 mins
+>  - **Type of Work:** Task 
+
+> - 8.
+>  - **Task:** scenario #1 steps for android and web
+>  - **Duration:** 30 mins
+>  - **Type of Work:** Task
+
+> - 9.
+>  - **Task:** Rewiewing other mockup designs 
+>  - **Duration:** 1 hour 30 mins
+>  - **Type of Work:** Organization
 
 
