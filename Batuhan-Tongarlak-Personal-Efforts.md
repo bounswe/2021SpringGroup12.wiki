@@ -137,7 +137,7 @@
 >  - **Type of Work:** Task
 
 > - 9.
->  - **Task:** Rewiewing other mockup designs 
+>  - **Task:** Reviewing other mockup designs 
 >  - **Duration:** 1 hour 30 mins
 >  - **Type of Work:** Organization
 
