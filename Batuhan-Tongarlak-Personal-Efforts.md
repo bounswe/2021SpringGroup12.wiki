@@ -92,3 +92,30 @@
 >   - **Task:** Reviewing Requirements Page
 >   - **Duration:** 30 min
 >   - **Type of Work:** Review
+
+
+## Week #4 (13.04.2021 - 19.04.2021)
+
+- 1.
+  - **Task:** Watching the recording of Customer meeting
+  - **Duration:** 1 hour 45 mins
+  - **Type of Work:** Meeting 
+
+
+- 2.
+  - **Task:** Meeting with Gökay and Batuhan for Scenario#1 deciding on scenario steps
+  - **Duration:** 30 mins
+  - **Type of Work:** Meeting  
+
+
+- 3.
+  - **Task:** Mockup Meeting 
+  - **Duration:** 2 hours 30 mins
+  - **Type of Work:** Meeting 
+
+- 4.
+  - **Task:** Meeting with Gökay and Batuhan for Scenario#1 deciding on mockup   
+  - **Duration:** 30 mins
+  - **Type of Work:** Meeting 
+
+
