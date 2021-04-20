@@ -114,3 +114,80 @@
   - **Type of Work:** Reading & Analyzing
 
 ***
+
+## Week #4 (13.04.2021 - 19.04.2021)
+
+- 1.
+  - **Task:** Customer meeting
+  - **Duration:** 1 hour 45 mins
+  - **Type of Work:** Meeting 
+
+
+- 2.
+  - **Task:** Meeting with the Group 
+  - **Duration:** 1 hour 
+  - **Type of Work:** Meeting
+
+
+- 3.
+  - **Task:** I opened issue for myself to prepare a mockup
+  - **Duration:** 5 mins
+  - **Type of Work:** Organization
+
+- 4.
+  - **Task:** Meeting with Refika and Batuhan for Scenario#1 deciding on scenario steps
+  - **Duration:** 30 mins
+  - **Type of Work:** Meeting  
+
+- 5.
+  - **Task:** Mockup Meeting 
+  - **Duration:** 2 hours 30 mins
+  - **Type of Work:** Meeting 
+ 
+
+- 6.
+  - **Task:** Meeting with Refika and Batuhan for Scenario#1 deciding on mockup   
+  - **Duration:** 30 mins
+  - **Type of Work:** Meeting 
+
+- 7.
+  - **Task:** Creating the story for Scenario#1 and dividing it into two and create Scenario#4
+  - **Duration:** 1 hour
+  - **Type of Work:** Task 
+
+- 8.
+  - **Task:** Looking at the design made by other group members to keep it parallel
+  - **Duration:** 40 mins
+  - **Type of Work:** Analyzing
+
+- 9.
+  - **Task:** Mockup Design of the Scenario#4 for Web
+  - **Duration:** 45 mins
+  - **Type of Work:** Task
+
+- 10.
+  - **Task:** Mockup Design of Scenario#4 in Android
+  - **Duration:** 40 mins
+  - **Type of Work:** Task 
+
+
+- 11.
+  - **Task:** Preconditions acceptance Criteria of scenario #4
+  - **Duration:** 30 mins
+  - **Type of Work:** Task
+
+- 12.
+  - **Task:** scenario #4 steps for android and web
+  - **Duration:** 30 mins
+  - **Type of Work:** Task
+
+- 13.
+  - **Task:** Reviewing other mockup designs 
+  - **Duration:** 1 hour
+  - **Type of Work:** Organization
+- 13. Updating this page 
+  - **Task:** 
+  - **Duration:** 15 mins
+  - **Type of Work:** Organization
+
+Total = ~13 hours 
