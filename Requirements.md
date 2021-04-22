@@ -31,8 +31,8 @@
 
 * 1.1.1 Guests	
   * 1.1.1.1 Guests shall accept the Terms of Use and Privacy Policy in order to register.
-  * 1.1.1.2 Guest shall enter their e-mail, name, surname, and choose a password in order to sign up. Confirmation mail should be used in this process.
-  * 1.1.1.3 Guest shall be able to search public goals and users in using marketplace.
+  * 1.1.1.2 Guests shall enter their e-mail, name, surname, and choose a password in order to sign up. Confirmation mail should be used in this process.
+  * 1.1.1.3 Guests shall be able to search for both public goals and users using marketplace.
 
 * 1.1.2 Login
   * 1.1.2.1 Users shall be able to login by using their credentials. Credentials consists of e-mail address and password.
@@ -40,22 +40,25 @@
    
 * 1.1.3 Users
   * 1.1.3.1 Users shall be able to add their goals which contains a title, a description and sub goal(s).
-  * 1.1.3.2 Users shall be able to rate their efforts towards their goals after completing (or maybe failing to complete) them.
+  * 1.1.3.2 Users shall be able to rate their efforts towards their tasks and routines after deadline.
   * 1.1.3.3 Users shall be able to describe the practices that support these goals under resources section.
   * 1.1.3.4 Users shall be able to view and assess their progress using analytics section.
     * 1.1.3.4.1 Users should be able to filter these analytics with respect to time. 
   * 1.1.3.5 Users shall be able to add the related resources to their goals. These resources may be a question -- and its answer, photos, text.
   * 1.1.3.6 Users shall be able to track how well they are complying with their goals.
-  * 1.1.3.7 Users shall be able to modify their goals. This modification may be changing visibility, altering title, etc.  
+  * 1.1.3.7 Users shall be able to modify their goals. 
+    * 1.1.3.7.1 Users shall be able to modify title of the goals.  
+    * 1.1.3.7.2 Users shall be able to modify description of the goals.
+    * 1.1.3.7.3 Users shall be able to modify visibility of the goals. Available options are public and private.
+    * 1.1.3.7.4 Users shall be able to apply listed modifications to the sub-goals as well.
   * `1.1.3.8 Users shall be able to see the relations among the activities.`
-  * 1.1.3.9 Users shall be able to tag goals, sub goals, tasks or routines with semantic tags.
-  * 1.1.3.10 Users shall be able to search goals using. They may use tags while searching.
+  * 1.1.3.9 Users shall be able to tag goals with semantic tags.
+  * 1.1.3.10 Users shall be able to search goals in marketplace. They may use tags while searching as well.
   * 1.1.3.11 Users shall be able to add goals that came out of the search to themselves.
   * 1.1.3.12 Users shall be able to delete goals.
   * 1.1.3.13 Users shall be able to tag items with semantic tags.
   * 1.1.3.14 Users should be able to mute and enable notifications.
-  * 1.1.3.15 Users shall be able to visit others' personal page -- if their visibiliy is set to public, see their goals and analytics.
-
+  * 1.1.3.15 Users shall be able to visit others' personal page if their visibiliy is set to public, and see their goals and analytics.
 
 * 1.1.4 Groups
   * 1.1.4.0 All group members shall be registered users. 
