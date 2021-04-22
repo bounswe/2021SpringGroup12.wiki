@@ -32,6 +32,7 @@
 * 1.1.1 Guests	
   * 1.1.1.1 Guests shall accept the Terms of Use and Privacy Policy in order to register.
   * 1.1.1.2 Guest shall enter their e-mail, name, surname, and choose a password in order to sign up. Confirmation mail should be used in this process.
+  * 1.1.1.3 Guest shall be able to search public goals and users in using marketplace.
 
 * 1.1.2 Login
   * 1.1.2.1 Users shall be able to login by using their credentials. Credentials consists of e-mail address and password.
@@ -39,33 +40,37 @@
    
 * 1.1.3 Users
   * 1.1.3.1 Users shall be able to add their goals which contains a title, a description and sub goal(s).
-  * 1.1.3.2 Users shall be able to describe their effort towards their goals.
-  * 1.1.3.3 Users shall be able to describe the practices that support these goals.
-  * 1.1.3.4 Users shall be able to view and assess their progress.
-  * 1.1.3.5 Users shall be able to add the related resources to their goals.
-  * 1.1.3.6 Users shall be able to track how well they are complying with their plans.
-  * 1.1.3.7 Users shall be able to modify their goals.
-  * 1.1.3.8 Users shall be able to see the relations among the activities.
-  * 1.1.3.9 Users shall be able to tag goals, sub goals, tasks with semantic tags.
-  * 1.1.3.10 Users shall be able to search goals using tags.
+  * 1.1.3.2 Users shall be able to rate their efforts towards their goals after completing (or maybe failing to complete) them.
+  * 1.1.3.3 Users shall be able to describe the practices that support these goals under resources section.
+  * 1.1.3.4 Users shall be able to view and assess their progress using analytics section.
+    * 1.1.3.4.1 Users should be able to filter these analytics with respect to time. 
+  * 1.1.3.5 Users shall be able to add the related resources to their goals. These resources may be a question -- and its answer, photos, text.
+  * 1.1.3.6 Users shall be able to track how well they are complying with their goals.
+  * 1.1.3.7 Users shall be able to modify their goals. This modification may be changing visibility, altering title, etc.  
+  * `1.1.3.8 Users shall be able to see the relations among the activities.`
+  * 1.1.3.9 Users shall be able to tag goals, sub goals, tasks or routines with semantic tags.
+  * 1.1.3.10 Users shall be able to search goals using. They may use tags while searching.
   * 1.1.3.11 Users shall be able to add goals that came out of the search to themselves.
   * 1.1.3.12 Users shall be able to delete goals.
-  * 1.1.3.13 Users shall be able to mute and enable notifications.
+  * 1.1.3.13 Users shall be able to tag items with semantic tags.
+  * 1.1.3.14 Users should be able to mute and enable notifications.
+  * 1.1.3.15 Users shall be able to visit others' personal page -- if their visibiliy is set to public, see their goals and analytics.
+
 
 * 1.1.4 Groups
+  * 1.1.4.0 All group members shall be registered users. 
   * 1.1.4.1 Users shall be able to invite others using a code. This action makes the goal a group goal.
-  * 1.1.4.2 Members of the groups shall be able to describe their effort towards their goals.
-  * 1.1.4.3 Members of the groups shall be able to describe the practices that support these goals.
-  * 1.1.4.4 Members of the groups shall be able to view and assess their progress.
-  * 1.1.4.5 Members of the groups shall be able to declare the related resources to their goals.
-  * 1.1.4.6 Members of the groups shall be able to track how well they are complying with their plans.
-  * 1.1.4.7 Members of the groups shall be able to modify their goals.
-  * 1.1.4.8 Members of the groups shall be able to see the relations among the activities.
-  * 1.1.4.9 Members of the groups shall be able to tag items with semantic tags.
+  * 1.1.4.2 Members of the groups shall be able to rate their efforts towards subgoals or tasks after completing (or maybe failing to complete) them.
+  * 1.1.4.3 Members of the groups shall be able to describe the practices that support this group goal under resources section.
+  * 1.1.4.4 Members of the groups shall be able to view and assess their progress using analytics section.
+  * 1.1.3.5 Members of the groups shall be able to add the related resources to group goal. These resources may be a question -- and its answer, photos, text.
+  * 1.1.4.6 Members of the groups shall be able to track how well they are complying with their tasks.
+  * 1.1.4.7 Members of the groups shall be able to modify the subgoals or tasks.
+  * 1.1.4.8 Members of the groups shall be able to tag items with semantic tags.
 
 * 1.1.5 User Interface
   * 1.1.5.1 Users shall be able to track their progress over time.
-  * 1.1.5.2 Users shall be able to see the relations among the activities.
+  * `1.1.5.2 Users shall be able to see the relations among the activities.`
   * 1.1.5.3 Users shall be able to see their analytics related to their goals and effort expended on these goals.
 
   </details> 
@@ -74,14 +79,19 @@
     <summary> 1.2 System Requirements </summary>
 
   * 1.2.1 Goals
-    * 1.2.1.1 The system shall provide sub-goals for goals and tasks for sub-goals.
+    * 1.2.1.1 The system shall provide sub-goals for goals, and tasks and routines for sub-goals.
     * 1.2.1.2 The system shall provide description segment for goals.
     * 1.2.1.3 The system shall make other people be able to join goals via invite link.
     * 1.2.1.4 The system shall take feedback from users about goals.
- 
+    * 1.2.1.5 The system shall provide resources section under goals. This section should takes text, photo or question-answer as input. 
+    * 1.2.1.6 The system shall let provide visibility options for goals namely public and private.
+
   * 1.2.2 Searching
-    * 1.2.2.1 The system shall let the users search for a goal or similar goals with tags.
-    * 1.2.2.2 The system shall support semantic search, which provides users to find semantically similar goals.
+    * 1.2.2.1 The system shall let the users and guests search for a goal or similar goals which have public visibility. Users shall use tags while searching as well.
+    * 1.2.2.2 The system shall let the users and guests search for other users which have public visibility.
+    * 1.2.2.3 The system shall support semantic search, which provides users to find semantically similar goals.
+    * 1.2.2.4 The system should let the users to sort search results according to date from last to first or reverse and also according to popularity and alphabetically.
+    * 1.2.2.5 The system shall show the users and guests popular and trending goals.
 
   * 1.2.3 Notification
     * 1.2.3.1 The system shall send notifications.
@@ -89,11 +99,18 @@
     * 1.2.3.3 The system shall notify users 1 hour before the start time of their tasks.
 
   * 1.2.4 Analytics
-    * 1.2.4.1 System shall provide analytics to users using their feedbacks.
-
+    * 1.2.4.1 The system shall provide analytics to users using their feedbacks to the taks-routines they performed (or failed to perform).
+    * 1.2.4.2 The system should let users to filter these analytics with respect to time.
+  
   * 1.2.5 Groups
     * 1.2.5.1 The system shall let users to invite their friends using a code to a common goal.
-    * 1.2.5.1 The system shall let users to invite their friends using a code.
+    * 1.2.5.1 The system shall let users to join their friends using a code.
+
+  * 1.2.6 Profile Management
+    * 1.2.6.1 Users shall be able to set the account as private or public.
+    * 1.2.6.2 Users shall be able to set each goal as private or public. 
+    * 1.2.6.3 Users shall be able to search for public accounts and goals.
+    * 1.2.6.4 Users shall be able to view others' goals.
 
 
 
