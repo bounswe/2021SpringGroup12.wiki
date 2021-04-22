@@ -23,6 +23,7 @@
 # Actions
 | Person | Action | Deadline |
 |--------|--------|----------|
+Veyis and Refika|Review of Requirements|23.04.2021<br />@11.59
 Ihsan|use-case diagram for scenario#2|23.04.2021<br />@11.59
 Batuhan and Refika|use-case diagram for scenario#1|23.04.2021<br />@11.59
 Gökay|use-case diagram for scenario#4|23.04.2021<br />@11.59
