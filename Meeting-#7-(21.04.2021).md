@@ -25,7 +25,7 @@
 |--------|--------|----------|
 Ihsan|use-case diagram for scenario#2|23.04.2021<br />@11.59
 Batuhan and Refika|use-case diagram for scenario#1|23.04.2021<br />@11.59
-Gökay|use-case diagram for scenario#2-4|23.04.2021<br />@11.59
+Gökay|use-case diagram for scenario#4|23.04.2021<br />@11.59
 Ömer|use-case diagram for scenario#3.1|23.04.2021<br />@11.59
 Berk|use-case diagram for scenario#3.2|23.04.2021<br />@11.59
 Veyis|Merging the use-case diagrams|23.04.2021<br />@23.59
