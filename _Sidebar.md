@@ -84,5 +84,8 @@
 # Scenarios and Mockups
 * [Scenarios and Mockups](https://github.com/bounswe/2021SpringGroup12/wiki/Scenarios-and-Mockups)
 
+## Diagrams
+* [Use Case Diagram](https://github.com/bounswe/2021SpringGroup12/wiki/Use-Case-Diagram)
+
 [gitasvcs]: https://github.com/bounswe/2021SpringGroup12/wiki/Git-as-a-Version-Management-System
 [favrepos]: https://github.com/bounswe/2021SpringGroup12/wiki/Favorite-Repositories
