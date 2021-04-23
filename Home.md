@@ -69,6 +69,8 @@ You can reach all the pages via sidebar.
 ## Scenarios and Mockups
 * [Scenarios and Mockups](https://github.com/bounswe/2021SpringGroup12/wiki/Scenarios-and-Mockups)
 
+## Diagrams
+* [Use Case Diagram](https://github.com/bounswe/2021SpringGroup12/wiki/Use-Case-Diagram)
 
 [Meeting1]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%231-(26.03.2021)
 [Meeting2]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%232(30.03.2021)
