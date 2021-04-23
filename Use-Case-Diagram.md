@@ -1,4 +1,3 @@
 Also can be found [here](https://lucid.app/lucidchart/8ad507eb-4ec3-4d0d-a55b-26b47fdde500/view?page=0_0#).
 
-![Blank diagram](https://user-images.githubusercontent.com/47869761/115927553-47fc6780-a48d-11eb-92f9-1ee50860f5db.png)
-
+![g12-usecase](https://user-images.githubusercontent.com/47869761/115928710-3f0c9580-a48f-11eb-9708-4ccc2aa5df4c.png)
