@@ -135,12 +135,12 @@
     * 1.2.5.1 The system shall let users to join their friends using a code.
 
   * 1.2.6 Profile Management
-    * 1.2.6.1 Users shall be able to set their accounts as private or public.
-    * 1.2.6.2 Users shall be able to set each goal as private or public. 
-    * 1.2.6.3 Users shall be able to search for public accounts and goals.
-    * 1.2.6.4 Users shall be able to view others' goals.
-    * 1.2.6.5 Users shall be able to visit others' personal page if their visibiliy is set to public, and see their public goals and analytics.
-    * 1.2.6.6 Users shall be able to follow other users.
+    * 1.2.6.1 The system shall provide visibility options to users for their profiles.
+    * 1.2.6.2 The system shall provide visibility options to users for each goal. 
+    * 1.2.6.3 The system shall let users to search for public accounts and goals.
+    * 1.2.6.4 The system shall let users to view others' goals.
+    * 1.2.6.5 The system shall let users to visit others' personal page if their visibiliy is set to public, and see their public goals and analytics.
+    * 1.2.6.6 The system shall let users to follow other users.
 
   * 1.2.7 Questions / Reflections
     * 1.2.7.1 The system shall let users to create questions / reflections.
