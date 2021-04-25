@@ -7,6 +7,16 @@
       - **Description**: A brief explanation of a particular goal.
       - **Resource**: Materials that can help users complete their goal.
 
+ - **Content**:
+
+ - **Resources**: Bu kavramı biraz açmak lazım. ne resource ne değil.
+
+ - **Questions**: standalone olabilir ya da gollerin altında. 
+
+ - **Reflections**:
+
+ - **Visibility**: public private ayarı işte
+
  - **Feedback**: A user’s evaluations on their progress on a particular goal.
 
  - **Search**: A tool that helps a user to find similar goals according to their input keywords. 
