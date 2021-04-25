@@ -39,6 +39,7 @@
 * [Meeting #5][meeting5]
 * [Meeting #6][meeting6]
 * [Meeting #7][meeting7]
+* [Customer Meeting #2] :https://github.com/bounswe/2021SpringGroup12/wiki/Customer-Meeting-%232
 
 [meetingtemplate]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-Template
 [meeting1]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%231-(26.03.2021)
