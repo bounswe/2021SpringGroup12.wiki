@@ -11,11 +11,11 @@
 
  - **Resources**: Useful materials beneficial to achieve a specific goal.
 
- - **Questions**: 
+ - **Questions**: A user's illustrative self-questions regarding to a specific goal. They help users to clarify the path of their goals.  
 
  - **Reflections**:
 
- - **Visibility**: A property which determines a goal is whether private or public.
+ - **Visibility**: A property which specifies a goal is whether private or public.
 
  - **Feedback**: A user’s evaluations on their progress on a particular goal.
 
