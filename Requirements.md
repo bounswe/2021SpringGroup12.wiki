@@ -7,15 +7,15 @@
       - **Description**: A brief explanation of a particular goal.
       - **Resource**: Materials that can help users complete their goal.
 
- - **Content**:
+ - **Content**: 
 
- - **Resources**: 
+ - **Resources**: Useful materials beneficial to achieve a specific goal.
 
  - **Questions**: 
 
  - **Reflections**:
 
- - **Visibility**: 
+ - **Visibility**: A property which determines a goal is whether private or public.
 
  - **Feedback**: A user’s evaluations on their progress on a particular goal.
 
