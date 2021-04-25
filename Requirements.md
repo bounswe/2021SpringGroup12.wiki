@@ -9,13 +9,13 @@
 
  - **Content**:
 
- - **Resources**: Bu kavramı biraz açmak lazım. ne resource ne değil.
+ - **Resources**: 
 
- - **Questions**: standalone olabilir ya da gollerin altında. 
+ - **Questions**: 
 
  - **Reflections**:
 
- - **Visibility**: public private ayarı işte
+ - **Visibility**: 
 
  - **Feedback**: A user’s evaluations on their progress on a particular goal.
 
