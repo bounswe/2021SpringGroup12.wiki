@@ -94,7 +94,7 @@
 
 * 1.1.6 User Interface
   * 1.1.6.1 Users shall be able to track their progress over time.
-  * 1.1.6.3 Users shall be able to see their analytics related to their goals and effort expended on these goals.
+  * 1.1.6.2 Users shall be able to see their analytics related to their goals and effort expended on these goals.
 
   </details> 
 
