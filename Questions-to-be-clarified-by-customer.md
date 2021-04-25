@@ -53,8 +53,8 @@
 * 5.1 What is the relationship between efforts, practises and goals, can you give examples to efforts and practises?
 * 5.2 What kind of resources can a user add?(like.pdf images etc.)
    * 5.2.1 Where does a user add the resources of a goal?
-* 5.3 “They will be able to add their ideas, reflection and questions related to their endeavours”, what is the well determined expectation from the application here? Does it mean that there is a text field that the user can enter some text which can be interpreted as comment/reflection/question related to the context? 
-* 5.4 “They will be able to see the relations among the activities inherent or synchronous”, Can you open up relations, what do you mean by inherent or synchronous, what determines those?
+* 5.3 “They(subjects) will be able to add resources related to their goals, their ideas, reflection, and questions related to their endeavours”, what is the well determined expectation from the application here? Does it mean that there is a text field that the user can enter some text which can be interpreted as comment/reflection/question related to the context? 
+* 5.4 “They will be able to see the relations among the activities--inherent(characteristics of tasks) or synchronous(how tasks are performed over time)”, Can you open up relations, what do you mean by inherent or synchronous, what determines those?
 * 5.5 Where will the user be able to add tags?
  </details> 
 
@@ -72,21 +72,14 @@
  </details> 
 
 <details>
-    <summary> 8. Notifications </summary>
-
-* 8.1 “The application should provide notification regarding development with respect to plan and others in case of collaborative contexts”, What kind of notifications are expected? 
-* 8.2 Can users mute notifications?
- </details> 
-
-<details>
-    <summary> 9. Search </summary>
+    <summary> 8. Search </summary>
 
 * 9.1 What can a user search for?	
 * 9.2 What are the semantic searches going to be used for?
  </details> 
 
 <details>
-    <summary> 10. Nonfunctional </summary>
+    <summary> 9. Nonfunctional </summary>
 
 * 10.1 How will the software be deployed? Cloud based maybe?
 * 10.2 Will any confirmation mail be sent?
@@ -94,14 +87,14 @@
  </details> 
 
 <details>
-    <summary> 11. Performance </summary>
+    <summary> 10. Performance </summary>
 
 * 11.1 What do you expect in terms of performance?
 * 11.2 What is the maximum bearable response time?
  </details> 
 
 <details>
-    <summary> 12. Keyboard input  </summary>
+    <summary> 11. Keyboard input  </summary>
 
 * 12.1 Which characters should be supported, or which standard like Ascii, unicode, etc?
 * 12.2 Do you want to use emojis?
