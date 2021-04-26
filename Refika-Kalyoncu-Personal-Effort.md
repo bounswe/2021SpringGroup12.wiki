@@ -269,6 +269,11 @@ My weekly efforts are given below.
 
 ## Week #5 (20.04.2021 - 26.04.2021)
 
+- 0.
+  - **Task:** Attended meeting with Suzan Hoca
+  - **Duration:** 20.04.2021, 22:00 - 23:15 75 mins
+  - **Type of Work:** Meeting
+
 - 1.
   - **Task:** Meeting for task sharing 
   - **Duration:** 30 mins
@@ -316,19 +321,5 @@ My weekly efforts are given below.
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-  
 
 
