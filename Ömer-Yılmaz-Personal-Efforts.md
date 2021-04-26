@@ -205,4 +205,4 @@
    - **Duration:**  15 mins
    - **Type of Work:** Wiki - Documentation
 
-   - Total: 8 hours
+ - Total: 8 hours
