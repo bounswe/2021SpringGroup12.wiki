@@ -161,3 +161,47 @@
 >   - Total: ~10 hours
 
 </details>
+<details>
+
+<summary>  Week #5 (20.04.2021 - 26.04.2021) </summary> 
+
+> - 1.
+>   - **Task:** Meeting with Suzan Hoca.
+>   - **Duration:** 75 mins
+>    - **Type of Work:** Meeting
+
+> - 2.
+>   - **Task:** Attended [meeting#7](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%237-(21.04.2021))
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Meeting
+
+> - 3.
+>   - **Task:** Created use case subdiagrams for parts of Scenario#2. [Issue#78](https://github.com/bounswe/2021SpringGroup12/issues/78)
+>   - **Duration:**  60 mins
+>   - **Type of Work:** Use case diagram - documentation
+
+> - 4.
+>   - **Task:** Attended [Customer Meeting #2](https://github.com/bounswe/2021SpringGroup12/wiki/Customer-Meeting-%232) with Suzan Hoca and Serdar Hoca.
+>   - **Duration:**  60 mins
+>   - **Type of Work:** Meeting
+
+> - 5.
+>   - **Task:** Reviewed and gave feedback about the new requirements that Veyis added after Customer Meeting#2.[Issue#89](https://github.com/bounswe/2021SpringGroup12/issues/89)
+>   - **Duration:**  30 mins
+>   - **Type of Work:** Review
+
+> - 6.
+>   - **Task:** Attended meeting#8.
+>   - **Duration:**  60 mins
+>   - **Type of Work:** meeting
+
+
+> - 7.
+>   - **Task:** Updating [personal effort](https://github.com/bounswe/2021SpringGroup12/wiki/%C4%B0hsan-G%C3%B6kc%C3%BCl-Personal-Effort) page.
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Arrangement
+
+>   - Total: ~6 hours
+
+</details>
+
