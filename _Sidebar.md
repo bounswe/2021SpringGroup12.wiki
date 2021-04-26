@@ -88,6 +88,6 @@
 
 ## Diagrams
 * [Use Case Diagram](https://github.com/bounswe/2021SpringGroup12/wiki/Use-Case-Diagram)
-
+* [Class Diagram](https://github.com/bounswe/2021SpringGroup12/wiki/Class-Diagram)
 [gitasvcs]: https://github.com/bounswe/2021SpringGroup12/wiki/Git-as-a-Version-Management-System
 [favrepos]: https://github.com/bounswe/2021SpringGroup12/wiki/Favorite-Repositories
