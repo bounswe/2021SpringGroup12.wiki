@@ -241,7 +241,7 @@ Total = ~13 hours
 >   - **Duration:**  30 mins
 >   - **Type of Work:** class diagram - documentation
 
-> - 7.
+> - 8.
 >   - **Task:** Created this page
 >   - **Date and Time:** 26.04.2021, 20:45 - 21:15
 >   - **Duration:**  30 mins
