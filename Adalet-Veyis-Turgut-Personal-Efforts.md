@@ -10,46 +10,86 @@ Here is what I've done week by week.
 
 ## Week #5 (20.04.2021 - 26.04.2021)
 > - 1.
->   - **Task:** 
->   - **Date and Time:** 15.04.2021, 
->   - **Duration:**  
->   - **Type of Work:**
+>   - **Task:** Attended meeting with Suzan Hoca.
+>   - **Date and Time:** 20.04.2021, 22:00 - 23:15
+>   - **Duration:** 75 mins
+>   - **Type of Work:** Meeting - discussion
 
-> - 1.
->   - **Task:** 
->   - **Date and Time:** 15.04.2021, 
->   - **Duration:**  
->   - **Type of Work:**
+> - 2.
+>   - **Task:** Attended [meeting #7][Meeting7]
+>   - **Date and Time:** 21.04.2021, 21:00 - 21:30 
+>   - **Duration:** 30 mins
+>   - **Type of Work:** meeting - job splitting
+
+> - 3.
+>   - **Task:** Revised requirements in the light of meeting with Suzan Hoca.
+>   - **Date and Time:** 22.04.2021, 20:00 - 21:00
+>   - **Duration:**  60 mins
+>   - **Type of Work:** Documentation - wiki - requirements
+
+> - 4.
+>   - **Task:** Merged use case subdiagrams that others drawn.
+>   - **Date and Time:** 23.04.2021, 13:00 - 15:00
+>   - **Duration:**  2 hours
+>   - **Type of Work:** Use case diagram - documentation
+
+> - 5.
+>   - **Task:** Gave feedbacks and closed issues about diagrams.
+>   - **Date and Time:** 23.04.2021, 15:00 - 15:15
+>   - **Duration:** 15 mins
+>   - **Type of Work:** Issues
+
+> - 6.
+>   - **Task:** Uploaded use case diagram to wiki.
+>   - **Date and Time:** 23.04.2021, 23:00 - 23:15
+>   - **Duration:**  15 mins
+>   - **Type of Work:** Documentation - wiki - use case diagram
+
+> - 7.
+>   - **Task:** Attended [Customer Meeting #2][Customer2] with Suzan Hoca and Serdar Hoca.
+>   - **Date and Time:** 24.04.2021, 17.00 - 18:00
+>   - **Duration:**  60 mins
+>   - **Type of Work:** Meeting - requirements
+
+> - 8.
+>   - **Task:** Revised requirements in the light of [Customer Meeting #2][Customer2].
+>   - **Date and Time:** 24.04.2021, 20:30 - 22:30
+>   - **Duration:**  2 hours
+>   - **Type of Work:** Documentation - wiki - requirements
+
+> - 9.
+>   - **Task:** Attended [Meeting #8][Meeting8].
+>   - **Date and Time:** 25.04.2021, 20:30 - 21:30
+>   - **Duration:**  60 mins
+>   - **Type of Work:** meeting - job splitting - design issues
+
+> - 10.
+>   - **Task:** Revised use case diagram in the light of new requirements.
+>   - **Date and Time:** 25.04.2021, 23:00 - 00:30
+>   - **Duration:**  90 mins
+>   - **Type of Work:** use case diagram - documentation
+
+> - 11.
+>   - **Task:** Continued revising use case diagram.
+>   - **Date and Time:** 26.04.2021, 20:00 - 20:30
+>   - **Duration:**  30 mins
+>   - **Type of Work:** use case diagram - documentation
+
+> - 12.
+>   - **Task:** Created [this page](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-4-2042021---26042021).
+>   - **Date and Time:** 25.04.2021, 20:45 - 21:15
+>   - **Duration:**  30 mins
+>   - **Type of Work:** Wiki - Documentation
+
+>   - Total: 11.5 hours
+
+### - Related Issues : 
+[#77](https://github.com/bounswe/2021SpringGroup12/issues/77),
 
 
-> - 1.
->   - **Task:** 
->   - **Date and Time:** 15.04.2021, 
->   - **Duration:**  
->   - **Type of Work:**
+### - Summary: 
 
-
-> - 1.
->   - **Task:** 
->   - **Date and Time:** 15.04.2021, 
->   - **Duration:**  
->   - **Type of Work:**
-
-
-> - 1.
->   - **Task:** 
->   - **Date and Time:** 15.04.2021, 
->   - **Duration:**  
->   - **Type of Work:**
-
-
-> - 1.
->   - **Task:** 
->   - **Date and Time:** 15.04.2021, 
->   - **Duration:**  
->   - **Type of Work:**
-
-
+### - References
 
 ## Week #4 (13.04.2021 - 19.04.2021)
 > - 1.
