@@ -87,6 +87,9 @@ Here is what I've done week by week.
 [#77](https://github.com/bounswe/2021SpringGroup12/issues/77), [#84](https://github.com/bounswe/2021SpringGroup12/issues/84), [#85](https://github.com/bounswe/2021SpringGroup12/issues/85), [#87](https://github.com/bounswe/2021SpringGroup12/issues/87), [#92](https://github.com/bounswe/2021SpringGroup12/issues/92)
 
 ### - Summary: 
+I started the week with worries again, there was a feeling that we were way too behind schedule. Other groups will start drawing diagrams while we are still struggling with requirements. Then I realized these are all parts of the process and we are not in a race. In reality customer may not be able to express requirements well, developers may not be able to understand clearly. Keeping this in mind, I started revising existing requirements over and over again added new ones.
+
+Then we moved on to diagrams. I did the merging subdiagrams that others drawn since I wanted to see the overall picture and observe how different parts of the application connect each other. 
 
 ### - References
 - https://www.lucidchart.com/
