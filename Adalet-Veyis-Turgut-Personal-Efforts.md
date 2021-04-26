@@ -1,10 +1,10 @@
 Here is what I've done week by week.
 
-- [Week #1](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts-🏋%EF%B8%8F%E2%80%8D♂%EF%B8%8F#week-1-22032021---29032021)
-- [Week #2](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts-🏋%EF%B8%8F%E2%80%8D♂%EF%B8%8F#week-2-30032021---05042021)
-- [Week #3](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts-🏋%EF%B8%8F%E2%80%8D♂%EF%B8%8F#week-3-06042021---12042021)
-- [Week #4](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts-🏋%EF%B8%8F%E2%80%8D♂%EF%B8%8F#week-4-13042021---19042021)
-- [Week #5](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts-🏋%EF%B8%8F%E2%80%8D♂%EF%B8%8F#week-5-19042021---26042021)
+- [Week #1](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-1-22032021---29032021)
+- [Week #2](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-2-30032021---05042021)
+- [Week #3](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-3-06042021---12042021)
+- [Week #4](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-4-13042021---19042021)
+- [Week #5](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-5-20042021---26042021
 
 
 
@@ -60,7 +60,7 @@ Here is what I've done week by week.
 >   - **Type of Work:** Documentation - wiki
 
 > - 9.
->   - **Task:** Created [this](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts-🏋%EF%B8%8F%E2%80%8D♂%EF%B8%8F#week-4-13042021---19042021) page.
+>   - **Task:** Created [this](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-4-13042021---19042021) page.
 >   - **Date and Time:** 23:00 - 23:30
 >   - **Duration:** 30 mins
 >   - **Type of Work:** Wiki - Documentation
@@ -113,7 +113,7 @@ To sum up, one thing for sure: this week was not fun! I spent most of my time he
 >   - **Type of Work:** Discussion - task sharing.
 
 > - 5.
->   - **Task:** Created [this](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts-🏋%EF%B8%8F%E2%80%8D♂%EF%B8%8F#week-3-06042021---12042021) page.
+>   - **Task:** Created [this](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-3-06042021---12042021) page.
 >   - **Date and Time:** 22:30 - 23:00
 >   - **Duration:** 30 mins
 >   - **Type of Work:** Wiki - Documentation.
@@ -190,7 +190,7 @@ I was expecting much work this week to be honest. Fortunately that was not the c
 >   - **Type of Work:** Wiki - Documentation.
 
 > - 10.
->   - **Task:** Created [this](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts-🏋%EF%B8%8F%E2%80%8D♂%EF%B8%8F#week-2-30032021---05042021) page.
+>   - **Task:** Created [this](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-2-30032021---05042021) page.
 >   - **Date and Time:** 22:30 - 23:00
 >   - **Duration:** 30 mins
 >   - **Type of Work:** Wiki - Documentation.
@@ -266,7 +266,7 @@ I was expecting much work this week to be honest. Fortunately that was not the c
 >   - **Type of Work:** Research
 
 > - 8. 
->   - **Task:** Creating [this](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts-🏋%EF%B8%8F%E2%80%8D♂%EF%B8%8F#week-1-22032021---29032021) page. [Issue #10](https://github.com/bounswe/2021SpringGroup12/issues/10)
+>   - **Task:** Creating [this](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-1-22032021---29032021) page. [Issue #10](https://github.com/bounswe/2021SpringGroup12/issues/10)
 >   - **Date and Time:** 28 March 2021, 19:45 - 20:15
 >   - **Duration:** 30 mins
 >   - **Type of Work:** Organizing - wiki.
@@ -325,3 +325,5 @@ I was expecting much work this week to be honest. Fortunately that was not the c
 [Customer1]: https://github.com/bounswe/2021SpringGroup12/wiki/Customer-Meeting-%231
 [Meeting5]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%235-(15.04.2021)
 [Meeting6]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%236-(17.04.21)
+[Meeting7]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%237-(21.04.2021)
+[Customer2]: https://github.com/bounswe/2021SpringGroup12/wiki/Customer-Meeting-%232
