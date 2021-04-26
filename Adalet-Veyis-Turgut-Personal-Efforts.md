@@ -4,7 +4,7 @@ Here is what I've done week by week.
 - [Week #2](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-2-30032021---05042021)
 - [Week #3](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-3-06042021---12042021)
 - [Week #4](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-4-13042021---19042021)
-- [Week #5](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-5-20042021---26042021
+- [Week #5](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-5-20042021---26042021)
 
 
 
@@ -22,13 +22,13 @@ Here is what I've done week by week.
 >   - **Type of Work:** meeting - job splitting
 
 > - 3.
->   - **Task:** Revised requirements in the light of meeting with Suzan Hoca.
+>   - **Task:** Revised requirements in the light of meeting with Suzan Hoca. [issue](https://github.com/bounswe/2021SpringGroup12/issues/77)
 >   - **Date and Time:** 22.04.2021, 20:00 - 21:00
 >   - **Duration:**  60 mins
 >   - **Type of Work:** Documentation - wiki - requirements
 
 > - 4.
->   - **Task:** Merged use case subdiagrams that others drawn.
+>   - **Task:** Merged use case subdiagrams that others drawn. [Issue](https://github.com/bounswe/2021SpringGroup12/issues/84)
 >   - **Date and Time:** 23.04.2021, 13:00 - 15:00
 >   - **Duration:**  2 hours
 >   - **Type of Work:** Use case diagram - documentation
@@ -40,7 +40,7 @@ Here is what I've done week by week.
 >   - **Type of Work:** Issues
 
 > - 6.
->   - **Task:** Uploaded use case diagram to wiki.
+>   - **Task:** Uploaded use case diagram to wiki. [Issue](https://github.com/bounswe/2021SpringGroup12/issues/85)
 >   - **Date and Time:** 23.04.2021, 23:00 - 23:15
 >   - **Duration:**  15 mins
 >   - **Type of Work:** Documentation - wiki - use case diagram
@@ -52,7 +52,7 @@ Here is what I've done week by week.
 >   - **Type of Work:** Meeting - requirements
 
 > - 8.
->   - **Task:** Revised requirements in the light of [Customer Meeting #2][Customer2].
+>   - **Task:** Adding new requirements in the light of [Customer Meeting #2][Customer2]. [Issue](https://github.com/bounswe/2021SpringGroup12/issues/87)
 >   - **Date and Time:** 24.04.2021, 20:30 - 22:30
 >   - **Duration:**  2 hours
 >   - **Type of Work:** Documentation - wiki - requirements
@@ -64,7 +64,7 @@ Here is what I've done week by week.
 >   - **Type of Work:** meeting - job splitting - design issues
 
 > - 10.
->   - **Task:** Revised use case diagram in the light of new requirements.
+>   - **Task:** Revised use case diagram in the light of new requirements. [Issue](https://github.com/bounswe/2021SpringGroup12/issues/92)
 >   - **Date and Time:** 25.04.2021, 23:00 - 00:30
 >   - **Duration:**  90 mins
 >   - **Type of Work:** use case diagram - documentation
@@ -84,12 +84,13 @@ Here is what I've done week by week.
 >   - Total: 11.5 hours
 
 ### - Related Issues : 
-[#77](https://github.com/bounswe/2021SpringGroup12/issues/77),
-
+[#77](https://github.com/bounswe/2021SpringGroup12/issues/77), [#84](https://github.com/bounswe/2021SpringGroup12/issues/84), [#85](https://github.com/bounswe/2021SpringGroup12/issues/85), [#87](https://github.com/bounswe/2021SpringGroup12/issues/87), [#92](https://github.com/bounswe/2021SpringGroup12/issues/92)
 
 ### - Summary: 
 
 ### - References
+- https://www.lucidchart.com/
+- https://www.uml-diagrams.org/use-case-include.html#:~:text=Use%20case%20include%20is%20a,(the%20base)%20use%20case.
 
 ## Week #4 (13.04.2021 - 19.04.2021)
 > - 1.
