@@ -152,3 +152,56 @@
 - Total: ~13 hours 15 minutes
 
 ***
+
+## Week #5 (20.04.2021 - 26.04.2021)
+> - 1.
+>   - **Task:** Attended meeting with Suzan Hoca.
+>   - **Date and Time:** 20.04.2021, 22:00 - 23:15
+>   - **Duration:** 75 mins
+>   - **Type of Work:** Meeting - discussion
+
+> - 2.
+>   - **Task:** Attended [meeting #7][Meeting7]
+>   - **Date and Time:** 21.04.2021, 21:00 - 21:30 
+>   - **Duration:** 30 mins
+>   - **Type of Work:** meeting - job splitting
+
+> - 3.
+>   - **Task:** Revised requirements in the light of meeting with Suzan Hoca. [issue](https://github.com/bounswe/2021SpringGroup12/issues/77)
+>   - **Date and Time:** 22.04.2021, 20:00 - 21:00
+>   - **Duration:**  60 mins
+>   - **Type of Work:** Documentation - wiki - requirements
+
+> - 4.
+>   - **Task:** Working on use case diagram. [Issue](https://github.com/bounswe/2021SpringGroup12/issues/79)
+>   - **Date and Time:** 22.04.2021, 18:00 - 20:00
+>   - **Duration:**  2 hours
+>   - **Type of Work:** Use case diagram
+
+
+> - 5.
+>   - **Task:** Attended [Customer Meeting #2][Customer2] with Suzan Hoca and Serdar Hoca.
+>   - **Date and Time:** 24.04.2021, 17.00 - 18:00
+>   - **Duration:**  60 mins
+>   - **Type of Work:** Meeting - requirements
+
+> - 6.
+>   - **Task:** Attended [Meeting #8][Meeting8].
+>   - **Date and Time:** 25.04.2021, 20:30 - 21:30
+>   - **Duration:**  60 mins
+>   - **Type of Work:** meeting - job splitting - design issues
+
+> - 7.
+>   - **Task:** Revised use case diagram in the light of new requirements. [Issue](https://github.com/bounswe/2021SpringGroup12/issues/92)
+>   - **Date and Time:** 26.04.2021, 22:00 - 23:00
+>   - **Duration:**  60 mins
+>   - **Type of Work:** use case diagram - documentation
+
+
+> - 8.
+>   - **Task:** Editing Personal efforts.
+>   - **Date and Time:** 26.04.2021, 23:00- 23:15
+>   - **Duration:**  15 mins
+>   - **Type of Work:** Wiki - Documentation
+
+>   - Total: 8 hours
