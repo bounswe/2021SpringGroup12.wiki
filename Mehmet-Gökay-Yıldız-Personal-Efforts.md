@@ -191,3 +191,61 @@
   - **Type of Work:** Organization
 
 Total = ~13 hours 
+
+
+
+## Week #5 (20.04.2021 - 26.04.2021)
+> - 1.
+>   - **Task:** Attended meeting with Suzan Hoca.
+>   - **Date and Time:** 20.04.2021, 22:00 - 23:15
+>   - **Duration:** 75 mins
+>   - **Type of Work:** Meeting - discussion
+
+> - 2.
+>   - **Task:** Attended [meeting #7][Meeting7]
+>   - **Date and Time:** 21.04.2021, 21:00 - 21:30 
+>   - **Duration:** 30 mins
+>   - **Type of Work:** meeting - job splitting
+
+
+> - 3.
+>   - **Task:** Made a part of the use case diagram
+>   - **Date and Time:** 23.04.2021, 10:00 - 11:00
+>   - **Duration:**  1 hours
+>   - **Type of Work:** Use case diagram 
+
+> - 4.
+>   - **Task:** Gave feedbacks and closed issues about diagrams.
+>   - **Date and Time:** 23.04.2021, 15:00 - 15:15
+>   - **Duration:** 15 mins
+>   - **Type of Work:** Issues
+
+
+> - 5.
+>   - **Task:** Attended [Customer Meeting #2][Customer2] with Suzan Hoca and Serdar Hoca.
+>   - **Date and Time:** 24.04.2021, 17.00 - 18:00
+>   - **Duration:**  60 mins
+>   - **Type of Work:** Meeting - requirements
+
+
+> - 6.
+>   - **Task:** Attended [Meeting #8][Meeting8].
+>   - **Date and Time:** 25.04.2021, 20:30 - 21:30
+>   - **Duration:**  60 mins
+>   - **Type of Work:** meeting - job splitting - design issues
+
+
+> - 7.
+>   - **Task:** Revising and updating Class diagram
+>   - **Date and Time:** 26.04.2021, 20:00 - 20:30
+>   - **Duration:**  30 mins
+>   - **Type of Work:** class diagram - documentation
+
+> - 7.
+>   - **Task:** Created this page
+>   - **Date and Time:** 26.04.2021, 20:45 - 21:15
+>   - **Duration:**  30 mins
+>   - **Type of Work:** Wiki - Documentation
+
+>   - Total: ~6 hours
+
