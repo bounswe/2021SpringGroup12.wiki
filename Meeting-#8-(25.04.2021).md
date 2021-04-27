@@ -23,8 +23,9 @@
 * The user's perpective is considered in terms of the use of these elements and a draft mockup is designed for them so that each of us will be clear about what we are doing
 
 # Actions
-| Person | Action | Deadline |
+| Action | Person | Deadline |
 |--------|--------|----------|
 Use-case Diagram |Ömer and Veyis|27.04.2021<br />@23.59
 Class Diagram |Burakcan,Doğukan and Gökay|27.04.2021<br />@23.59
 Use-case Diagram |Berk,Refika,Batuhan and İhsan|27.04.2021<br />@23.59
+Meeting Notes|Refika|27.04.2021<br />@23.59
