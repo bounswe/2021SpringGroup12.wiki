@@ -176,7 +176,7 @@
 >   - **Type of Work:** Meeting
 
 > - 3.
->   - **Task:** Created use case subdiagrams for parts of Scenario#2. [Issue#78](https://github.com/bounswe/2021SpringGroup12/issues/78)
+>   - **Task:** Created use case subdiagrams for  [Scenario#2](https://github.com/bounswe/2021SpringGroup12/wiki/Scenario-%232). [Issue#78](https://github.com/bounswe/2021SpringGroup12/issues/78)
 >   - **Duration:**  60 mins
 >   - **Type of Work:** Use case diagram - documentation
 
