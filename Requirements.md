@@ -7,13 +7,13 @@
       - **Description**: A brief explanation of a particular goal.
       - **Resource**: Materials that can help users complete their goal.
 
- - **Content**: 
+ - **Content**: Goal and goal-relevant posts of a user.
 
  - **Resources**: Useful materials beneficial to achieve a specific goal.
 
  - **Questions**: A user's illustrative self-questions regarding to a specific goal. They help users to clarify the path of their goals.  
 
- - **Reflections**:
+ - **Reflections**: General evaluation about experiences during a goal.
 
  - **Visibility**: A property which specifies a goal is whether private or public.
 
