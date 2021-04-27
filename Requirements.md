@@ -32,6 +32,8 @@
 
  - **Semantic tag**: Tag that defines the content of a goal clearly, used in semantic search. 
 
+ - **Entity**: Comprehensive term for Task, Routine, Question and Reflection.
+
 ## 1 Functional Requirements
 
   <details>
