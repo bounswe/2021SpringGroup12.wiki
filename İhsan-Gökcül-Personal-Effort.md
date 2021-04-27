@@ -191,7 +191,7 @@
 >   - **Type of Work:** Review
 
 > - 6.
->   - **Task:** Attended meeting#8.
+>   - **Task:** Attended [meeting#8](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%238-(25.04.2021)).
 >   - **Duration:**  60 mins
 >   - **Type of Work:** meeting
 
