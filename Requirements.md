@@ -7,7 +7,7 @@
       - **Description**: A brief explanation of a particular goal.
       - **Resource**: Materials that can help users complete their goal.
 
- - **Content**: Goal and goal-relevant posts of a user.
+ - **Content**: Goals and goal-relevant posts of a user.
 
  - **Resources**: Useful materials beneficial to achieve a specific goal.
 
