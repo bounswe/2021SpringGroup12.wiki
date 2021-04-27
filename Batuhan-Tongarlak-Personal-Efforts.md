@@ -142,3 +142,38 @@
 >  - **Type of Work:** Organization
 
 
+## Week #5 (20.04.2021 - 26.04.2021)
+
+- 1.
+  - **Task:** Attended meeting with Suzan Hoca
+  - **Duration:** 20.04.2021, 22:00 - 23:15 75 mins
+  - **Type of Work:** Meeting
+
+- 2.
+  - **Task:** Meeting for task sharing 
+  - **Duration:** 30 mins
+  - **Type of Work:** Meeting
+
+
+- 3.
+  - **Task:** Use case diagram for Scenario#1 
+  - **Duration:** 1 hour 30 mins  
+  - **Type of Work:** Task 
+
+- 4.
+  - **Task:** Additions to the glossary of the requirement page 
+  - **Duration:** 40 mins 
+  - **Type of Work:** Organization
+
+- 5.
+  - **Task:** Customer Meeting #2
+  - **Duration:** 1 hour 10 mins 
+  - **Type of Work:** Meeting
+
+
+- 6.
+  - **Task:** Meeting for the new requirements and the sequence diagrams 
+  - **Duration:** 1 hour
+  - **Type of Work:** Meeting
+
+
