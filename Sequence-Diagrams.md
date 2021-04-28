@@ -13,3 +13,7 @@
 
 ## 5. Searching Goals in Marketplace
 ![image](https://user-images.githubusercontent.com/56364116/116475954-32b77c80-a883-11eb-8c34-94ee006f5f52.png)
+
+## 6. Creating a Task and Setting a Deadline
+<img width="735" alt="Ekran Resmi 2021-04-29 00 45 40" src="https://user-images.githubusercontent.com/63856065/116476694-3f88a000-a884-11eb-813b-a5d198c8524a.png">
+
