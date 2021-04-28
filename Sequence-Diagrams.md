@@ -9,4 +9,4 @@
 ![image](https://user-images.githubusercontent.com/38630218/116444844-daba4f00-a85d-11eb-8522-9075f9eb93f6.png)
 
 ## 4. Link a Task to a Question
-![Untitled Diagram](https://user-images.githubusercontent.com/42673110/116455159-6edde380-a869-11eb-94e1-6d3f9e0fe706.png)
+![Untitled Diagram (1)](https://user-images.githubusercontent.com/42673110/116469076-5924ea00-a87a-11eb-942d-bb2198a1b84c.png)
