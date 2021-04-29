@@ -1,5 +1,5 @@
 ## 1. Creating a New Goal 
-![image](https://user-images.githubusercontent.com/51854114/116453316-6684a900-a867-11eb-9585-421db294c9a6.png)
+![image](https://user-images.githubusercontent.com/51854114/116605280-e417ea00-a937-11eb-9745-44222748b730.png)
 
 ## 2. Joining a Group With Invitation Code
 ![image](https://user-images.githubusercontent.com/47869761/116528376-71315380-a8e4-11eb-8ba4-66d1ae534c7c.png)
