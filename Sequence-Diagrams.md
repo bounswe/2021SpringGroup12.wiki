@@ -17,3 +17,6 @@
 ## 6. Creating a Task and Setting a Deadline
 <img width="735" alt="Ekran Resmi 2021-04-29 00 45 40" src="https://user-images.githubusercontent.com/63856065/116476694-3f88a000-a884-11eb-813b-a5d198c8524a.png">
 
+## 7. Extend Deadline For a Task
+
+![ExtendTaskTime](https://github.com/ooodogodogodogo/playground-b16n18ia/blob/master/LastDance.png)
