@@ -9,7 +9,7 @@
 ![image](https://user-images.githubusercontent.com/38630218/116580246-db191f80-a91b-11eb-9bc0-f4aea84e5b21.png)
 
 ## 4. Link a Task to a Question
-![Untitled Diagram (1)](https://user-images.githubusercontent.com/42673110/116469076-5924ea00-a87a-11eb-942d-bb2198a1b84c.png)
+![Untitled Diagram (2)](https://user-images.githubusercontent.com/42673110/116582352-f553fd00-a91d-11eb-85bc-7c1c41a23fea.png)
 
 ## 5. Searching Goals in Marketplace
 ![image](https://user-images.githubusercontent.com/56364116/116475954-32b77c80-a883-11eb-8c34-94ee006f5f52.png)
