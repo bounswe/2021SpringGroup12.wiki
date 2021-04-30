@@ -15,7 +15,7 @@
 ![image](https://user-images.githubusercontent.com/56364116/116737716-3b7e8e80-a9fa-11eb-865a-25787fc063c0.png)
 
 ## 6. Creating a Task and Setting a Deadline
-<img width="735" alt="Ekran Resmi 2021-04-29 00 45 40" src="https://user-images.githubusercontent.com/63856065/116476694-3f88a000-a884-11eb-813b-a5d198c8524a.png">
+<img width="737" alt="Ekran Resmi 2021-04-30 21 21 43" src="https://user-images.githubusercontent.com/63856065/116737679-2b66af00-a9fa-11eb-8de4-49ee814c08b3.png">
 
 ## 7. Extend Deadline For a Task
 
