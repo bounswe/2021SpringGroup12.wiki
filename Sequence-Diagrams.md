@@ -30,3 +30,5 @@
 
 ## 10. Follow a User
 ![index](https://user-images.githubusercontent.com/29857043/116616483-71157000-a945-11eb-99c7-a376ab80ba9b.png)
+
+`draw.io webpage is used for drawings.`
