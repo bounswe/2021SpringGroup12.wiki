@@ -128,3 +128,36 @@
 - Total time: 10 hours 30 mins
 ***
 
+## Week #5 (19.04 - 26.04)
+- 1.
+  - **Task:** Attended meeting with Suzan Hoca.
+  - **Duration:** 75 mins
+  - **Type of Work:** Meeting - discussion
+
+- 2.
+  - **Task:** Attended Meeting 7
+  - **Duration:** 30 mins
+  - **Type of Work:** meeting - job sharing
+
+- 3.
+  - **Task:** Revised requirement questions
+  - **Duration:**  20 mins
+  - **Type of Work:** Documentation - wiki - requirements
+
+- 4.
+  - **Task:** Contribute to the collective use case diagram.
+  - **Duration:** 45 mins
+  - **Type of Work:** Use case diagram - documentation
+
+- 5.
+  - **Task:** Attended Customer Meeting #2 with Suzan Hoca and Serdar Hoca.
+  - **Duration:**  1 hour
+  - **Type of Work:** Meeting - requirements
+
+- 6.
+  - **Task:** Attended Meeting #8.
+  - **Duration:**  1 hour
+  - **Type of Work:** meeting
+
+- Total time: 4 hours 50 mins
+***
