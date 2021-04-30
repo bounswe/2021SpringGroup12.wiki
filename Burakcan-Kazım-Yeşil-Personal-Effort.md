@@ -78,3 +78,57 @@
 >   - **Task:** Reviewing Requirements and Questions Page.
 >   - **Duration:** 30 mins
 >   - **Type of Work:** Organization.
+
+# Week #4 (13.04.2021 - 19.04.2021)
+
+> - 1.
+>   - **Task:** Watching Customer Meeting Record.
+>   - **Duration:** 105 mins
+>   - **Type of Work:** Meeting.
+
+> - 2.
+>   - **Task:** Customer Meeting Review Meeting.
+>   - **Duration:** 60 mins
+>   - **Type of Work:** Meeting.
+
+> - 3.
+>   - **Task:** Mockup Meeting.
+>   - **Duration:** 150 mins
+>   - **Type of Work:** Meeting.
+
+> - 4.
+>   - **Task:** Creating and Reviewing Scenario #3.
+>   - **Duration:** 90 mins
+>   - **Type of Work:** Design.
+
+# Week #5 (19.04.2021 - 26.04.2021)
+
+> - 1. 
+>   - **Task:** Meeting After Talk with Suzan Hoca.
+>   - **Duration:** 60 mins
+>   - **Type of Work:** Meeting.
+
+> - 2. 
+>   - **Task:** Working on Class Diagram.
+>   - **Duration:** 150 mins
+>   - **Type of Work:** Class Diagram Design.
+
+> - 3. 
+>   - **Task:** Customer Meeting With Suzan and Serdar Hoca.
+>   - **Duration:** 60 mins
+>   - **Type of Work:** Customer Meeting.
+
+> - 4. 
+>   - **Task:** Meeting for discussion and job splitting.
+>   - **Duration:** 60 mins
+>   - **Type of Work:** Meeting.
+
+> - 5. 
+>   - **Task:** Revising Class Diagram.
+>   - **Duration:** 45 mins
+>   - **Type of Work:** Class Diagram Design.
+
+> - 6. 
+>   - **Task:** Sequence Diagram For User Search and Follow a User
+>   - **Duration:** 90 mins
+>   - **Type of Work:** Sequence Diagram Design.
