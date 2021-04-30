@@ -21,8 +21,12 @@
 
 ![ExtendTaskTime](https://github.com/ooodogodogodogo/playground-b16n18ia/blob/master/LastDance.png)
 
-## 8. Search for Users
+## 8. Rate a Completed Task
+
+![rateATask](https://user-images.githubusercontent.com/42873202/116637559-1534f200-a919-11eb-8814-01b7c59b2c9b.png)
+
+## 9. Search for Users
 ![search](https://user-images.githubusercontent.com/29857043/116616492-72469d00-a945-11eb-953e-fcaf331f1a6b.png)
 
-## 9. Follow a User
+## 10. Follow a User
 ![index](https://user-images.githubusercontent.com/29857043/116616483-71157000-a945-11eb-99c7-a376ab80ba9b.png)
