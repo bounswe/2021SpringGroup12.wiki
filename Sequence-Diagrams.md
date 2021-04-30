@@ -12,7 +12,7 @@
 ![Untitled Diagram (2)](https://user-images.githubusercontent.com/42673110/116582352-f553fd00-a91d-11eb-85bc-7c1c41a23fea.png)
 
 ## 5. Searching Goals in Marketplace
-![image](https://user-images.githubusercontent.com/56364116/116475954-32b77c80-a883-11eb-8c34-94ee006f5f52.png)
+![image](https://user-images.githubusercontent.com/56364116/116670400-5aeccb80-a9a8-11eb-97df-2c56d83aa300.png)
 
 ## 6. Creating a Task and Setting a Deadline
 <img width="735" alt="Ekran Resmi 2021-04-29 00 45 40" src="https://user-images.githubusercontent.com/63856065/116476694-3f88a000-a884-11eb-813b-a5d198c8524a.png">
