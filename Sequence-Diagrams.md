@@ -19,7 +19,7 @@
 
 ## 7. Extend Deadline For a Task
 
-![ExtendTaskTime](https://github.com/ooodogodogodogo/playground-b16n18ia/blob/master/LastDance.png)
+![ExtendTaskTime](https://github.com/ooodogodogodogo/playground-b16n18ia/blob/master/LastLast.png)
 
 ## 8. Rate a Completed Task
 
