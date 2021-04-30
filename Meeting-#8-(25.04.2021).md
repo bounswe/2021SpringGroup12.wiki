@@ -27,5 +27,5 @@
 |--------|--------|----------|
 Use-case Diagram |Ömer and Veyis|27.04.2021<br />@23.59
 Class Diagram |Burakcan,Doğukan and Gökay|27.04.2021<br />@23.59
-Use-case Diagram |Berk,Refika,Batuhan and İhsan|27.04.2021<br />@23.59
+Sequence Diagram |Berk,Refika,Batuhan and İhsan|27.04.2021<br />@23.59
 Meeting Notes|Refika|27.04.2021<br />@23.59
