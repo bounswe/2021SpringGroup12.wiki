@@ -26,9 +26,9 @@
 ![rateATask](https://user-images.githubusercontent.com/42873202/116637559-1534f200-a919-11eb-8814-01b7c59b2c9b.png)
 
 ## 9. Search for Users
-![search](https://user-images.githubusercontent.com/29857043/116616492-72469d00-a945-11eb-953e-fcaf331f1a6b.png)
+![search](https://user-images.githubusercontent.com/29857043/116747810-265c2c80-aa07-11eb-9396-618afc360377.png)
 
 ## 10. Follow a User
-![index](https://user-images.githubusercontent.com/29857043/116616483-71157000-a945-11eb-99c7-a376ab80ba9b.png)
+![index](https://user-images.githubusercontent.com/29857043/116747823-28be8680-aa07-11eb-94ab-0162bd98ed33.png)
 
 `draw.io webpage is used for drawings.`
