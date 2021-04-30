@@ -2,7 +2,7 @@
 ![image](https://user-images.githubusercontent.com/51854114/116730620-62849280-a9f1-11eb-88e5-27e4ceaa92c1.png)
 
 ## 2. Joining a Group With Invitation Code
-![image](https://user-images.githubusercontent.com/47869761/116528376-71315380-a8e4-11eb-8ba4-66d1ae534c7c.png)
+![image](https://user-images.githubusercontent.com/47869761/116735330-03298100-a9f7-11eb-9e9f-4afa08c7052e.png)
 `"Invitation Code" and "Token" words are interchangeable. They both represent the same thing.`
 
 ## 3. Getting token for a group goal
