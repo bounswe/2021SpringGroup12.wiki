@@ -16,6 +16,7 @@
 
 ## 6. Creating a Task and Setting a Deadline
 
+<img width="633" alt="Ekran Resmi 2021-04-30 23 13 58" src="https://user-images.githubusercontent.com/63856065/116749548-c87d1400-aa09-11eb-9fb5-d2d4b32797e5.png">
 
 `*Creation of deadline is implemented while creating task in the web design. This diagram is consistent with the mobile design.`
 
