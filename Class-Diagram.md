@@ -1,4 +1,3 @@
-![image](https://user-images.githubusercontent.com/47869761/116743396-88199800-aa01-11eb-802e-029c5a86076e.png)
-
+![image](https://user-images.githubusercontent.com/51854114/116745811-4f2ef280-aa04-11eb-819c-556b8fd7ea97.png)
 
 `draw.io is used for drawing`
