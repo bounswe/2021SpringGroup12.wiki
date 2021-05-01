@@ -34,4 +34,4 @@ Burakcan|Evaluation of status of deliverables|03.05.2021<br />@19.59
 Every group member|Table of work done by each member|03.05.2021<br />@19.59
 İhsan and Batuhan |Gathering as Milestone Report |03.05.2021<br />@19.59
 Veyis and Refika |The project plan part 1 and the ram |03.05.2021<br />@19.59
-Gikay and Ömer |The draft of project plan part 2-3 and the ram  |03.05.2021<br />@19.59
+Gökay and Ömer |The draft of project plan part 2-3 and the ram  |03.05.2021<br />@19.59
