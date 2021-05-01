@@ -286,7 +286,7 @@ My weekly efforts are given below.
 
 - 3.
   - **Task:** Use case diagram for Scenario#1 
-  - **Duration:** 1 hour 30 mins  
+  - **Duration:** 2 hours
   - **Type of Work:** Task 
 
 - 4.
