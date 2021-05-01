@@ -28,6 +28,7 @@
 | Person | Action | Deadline |
 |--------|--------|----------|
 Berk |Project description, project status and moving forward|03.05.2021<br />@19.59
-Berk |Project description, project status and moving forward|03.05.2021<br />@19.59
-null|null|-.-.2021<br />@23.59
+Doğukan |List and status of deliverables and evaluation tools and processes|03.05.2021<br />@19.59
+Burakcan|Evaluation of status of deliverables|03.05.2021<br />@19.59
+Burakcan|Evaluation of status of deliverables|03.05.2021<br />@19.59
 null|null|-.-.2021<br />@23.59
