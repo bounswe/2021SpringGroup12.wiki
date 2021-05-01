@@ -59,6 +59,7 @@ You can reach all the pages via sidebar.
 * [Meeting #7 (21.04.2021)][Meeting7]
 * [Customer Meeting #2 (24.04.2021)][customer#2]
 * [Meeting #8 (25.04.2021)][Meeting8]
+* [Meeting #9 (01.05.2021)][Meeting9]
 
 ## Research 🔎 
 * [Git as a VCS](https://github.com/bounswe/2021SpringGroup12/wiki/Git-as-a-Version-Management-System)
@@ -87,3 +88,4 @@ You can reach all the pages via sidebar.
 [Meeting7]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%237-(21.04.2021)
 [customer#2]:https://github.com/bounswe/2021SpringGroup12/wiki/Customer-Meeting-%232
 [Meeting8]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%238-(25.04.2021)
+[Meeting9]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%239-(01.05.2021)
