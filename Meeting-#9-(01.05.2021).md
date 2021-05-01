@@ -21,14 +21,17 @@
 * List and status of deliverables and evaluation tools and processes will be written by Doğukan 
 * Evaluation of status of deliverables will be prepared by Burakcan 
 * Table of work done by each member should be prepared by each member 
-* The ones which are alread ready such as scenarios etc will be added to the milestone report by ihsan and batuhan 
+* The ones which are ready such as scenarios etc will be added to the milestone report by ihsan and batuhan 
 * The project plan part 1 and the ram will be designed by Veyis and Refika
 * The draft of project plan part 2-3 and the ram will be designed by Gökay and Ömer 
+* Next meeting will be held on Monday 
 # Actions
 | Person | Action | Deadline |
 |--------|--------|----------|
 Berk |Project description, project status and moving forward|03.05.2021<br />@19.59
 Doğukan |List and status of deliverables and evaluation tools and processes|03.05.2021<br />@19.59
 Burakcan|Evaluation of status of deliverables|03.05.2021<br />@19.59
-Burakcan|Evaluation of status of deliverables|03.05.2021<br />@19.59
-null|null|-.-.2021<br />@23.59
+Every group member|Table of work done by each member|03.05.2021<br />@19.59
+İhsan and Batuhan |Gathering as Milestone Report |03.05.2021<br />@19.59
+Veyis and Refika |The project plan part 1 and the ram |03.05.2021<br />@19.59
+Gikay and Ömer |The draft of project plan part 2-3 and the ram  |03.05.2021<br />@19.59
