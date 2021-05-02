@@ -13,7 +13,7 @@ Reference: https://github.com/dotnet/runtime
  _[Refika Kalyoncu](https://github.com/bounswe/2021SpringGroup12/wiki/Refika-Kalyoncu)_
 
 ## [Scikit-Learn](https://github.com/scikit-learn/scikit-learn )
-![](https://scikit-learn.org/stable/_static/scikit-learn-logo-small.png)
+<img src=" https://scikit-learn.org/stable/_static/scikit-learn-logo-small.png" alt = "src: https://scikit-learn.org/">
 
 README:
 - Just like in .NET, scikit-learn first gives a brief intro and answers the "what" question.
@@ -37,7 +37,7 @@ _[Refika Kalyoncu](https://github.com/bounswe/2021SpringGroup12/wiki/Refika-Kaly
 
 
 ## [Flutter](https://github.com/flutter/flutter)
-![](https://miro.medium.com/max/256/1*20zBKPKIjnIR1yiE27oLsQ.png)
+<img src="https://user-images.githubusercontent.com/47869761/116814141-ed839b00-ab5f-11eb-8ecf-7d5b45607ef9.png" alt ="src: https://github.com/flutter/flutter" height="200">
 
 Flutter is an open-source UI software development kit (SDK) created by Google. With Flutter you can develop applications for Android, iOS, desktop and web from a single codebase. I used this SDK during my internship and I liked it because it was easy to learn and we can create an app for both Android and iPhone with same source code. We can say that Flutter is a child since it's deployed in 2017 and it's growing day by day thanks to Google.
 - Readme page is colorful and alluring. Page starts with what is Flutter and continues with documentation. Documentation consists of installing, documentation, development wiki and contribution to Flutter. Also they have made a mailing list which they announce about the updates and releases. Read me page continues with why someone should use Flutter and it's advantages with supported with images.
@@ -54,7 +54,7 @@ Reference: https://github.com/flutter/flutter
   _[Veyis Turgut](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut)_
 
 ## [Spring Boot](https://github.com/spring-projects/spring-boot)
-![](https://oscimg.oschina.net/oscnet/93cce04f1c555d60e192326898dea01f561.jpg)
+<img src="https://user-images.githubusercontent.com/47869761/116814396-75b67000-ab61-11eb-9356-c7faec78b5fe.png" alt="https://www.north-47.com/knowledge-base/testing-spring-boot-application/" height="200">
 
   I used this framework during my internship and instantly fell in love. It fastens development phase greatly, thus increases the productivity.
 - Readme page is so comprehensive that a beginner can install and create his/her first rest api easily.
@@ -66,7 +66,8 @@ Reference: https://github.com/spring-projects/spring-boot
 _[Veyis Turgut](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut)_
 
 ## [Fbprophet](https://github.com/facebook/prophet)
-![](https://i0.wp.com/www.bibekpathak.com/wp-content/uploads/2020/03/fbprophet.png?w=482&ssl=1)
+<img src="https://user-images.githubusercontent.com/47869761/116814286-d42f1e80-ab60-11eb-907b-feffb0efbc9f.png" alt="src:https://medium.com/swlh/facebook-prophet-426421f7e331">
+
 
 Prophet is a procedure for forecasting time series data, I used it while my internship and it helped me a lot with analyzing data and creating forecasts.
 
@@ -79,7 +80,7 @@ Reference: https://github.com/facebook/prophet
  _[Batuhan Tongarlak](https://github.com/bounswe/2021SpringGroup12/wiki/Batuhan-Tongarlak)_
 
 ## [ANTLR4](https://github.com/antlr/antlr4)
-![](https://avatars.githubusercontent.com/u/80584?s=200&v=4)
+<img src="https://avatars.githubusercontent.com/u/80584?s=200&v=4)" alt="src: https://github.com/antlr/antlr4/blob/master/doc/getting-started.md" >
 
 ANTLR (ANother Tool for Language Recognition) is a parser generator for reading, processing, executing, or translating structured text or binary files. 
 It generates a parser that can build parse trees from a grammer. It's used to build languages and frameworks. I like it because it can be used in a compiler design.
@@ -115,8 +116,7 @@ Reference: https://github.com/python/cpython
  _[Ömer Yılmaz](https://github.com/bounswe/2021SpringGroup12/wiki/%C3%96mer-Y%C4%B1lmaz)_
 
 ## [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)
-![](https://ericollargiucom.files.wordpress.com/2020/11/fcc2_icon.png)
-
+<img src="https://user-images.githubusercontent.com/47869761/116814644-a0ed8f00-ab62-11eb-9aa3-1a5a9d2a2b9b.png" alt=https://en.wikipedia.org/wiki/FreeCodeCamp" height="200">
 freeCodeCamp is a code learning community and it has one of the most active repositories in GitHub. In its repository, you can find:
 
 - A detailed readme file which is mainly about certifications and how to report bugs and problems.
@@ -128,7 +128,8 @@ Reference: https://github.com/freeCodeCamp/freeCodeCamp
  _[Doğukan Türksoy](https://github.com/bounswe/2021SpringGroup12/wiki/Do%C4%9Fukan-T%C3%BCrksoy)_
 
 ## [Extenject](https://github.com/svermeulen/Extenject)
-![](https://github.com/svermeulen/Extenject/raw/master/Documentation/Images/ExtenjectMainHeader.png)
+<img src="https://user-images.githubusercontent.com/47869761/116814590-6dab0000-ab62-11eb-8c11-a764a31af3f9.png" alt="https://opencollective.com/extenject" height="200" >
+
 Extenject is actually a forked and currently maintained version of Zenject which is a dependency injection framework for mainly Unity and C#.
 What I like about it is following:
 
@@ -145,7 +146,7 @@ Reference: https://github.com/svermeulen/Extenject
 
 
 ## [Visual Studio Code - Open Source](https://github.com/microsoft/vscode)
-![](https://miro.medium.com/max/2400/1*4pcAVkaZOTLrcUV9dio3oA.png)
+<img src="https://user-images.githubusercontent.com/47869761/116814556-418f7f00-ab62-11eb-8982-c42f44b7be0c.png" alt="https://en.wikipedia.org/wiki/Visual_Studio_Code" height="200" width="200">
 
 Visual Studio Code is a text editor made by Microsoft. It is currently one of the most popular source-code editors in the world. 
 Its open-source code-base is developed by Microsoft and community together in this repo. Its README file and wiki are very well maintained and useful.
