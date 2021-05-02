@@ -5,7 +5,7 @@
 #### Attendees 
 - [x] Veyis
 - [x] Berk
-- [ ] Refika
+- [x] Refika
 - [ ] Doğukan 
 - [ ] Batuhan
 - [ ] Burakcan
