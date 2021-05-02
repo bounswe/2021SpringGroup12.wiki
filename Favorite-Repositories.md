@@ -68,7 +68,6 @@ _[Veyis Turgut](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-T
 ## [Fbprophet](https://github.com/facebook/prophet)
 <img src="https://user-images.githubusercontent.com/47869761/116814286-d42f1e80-ab60-11eb-907b-feffb0efbc9f.png" alt="src:https://medium.com/swlh/facebook-prophet-426421f7e331">
 
-
 Prophet is a procedure for forecasting time series data, I used it while my internship and it helped me a lot with analyzing data and creating forecasts.
 
 - In its README file, there are adequately informative explanations regarding the cases where this package can fit, and its use is beneficial. There is a little information about the ones who developed this package too.
@@ -93,7 +92,7 @@ References: https://github.com/antlr/antlr4       https://en.wikipedia.org/wiki/
    _[İhsan Gökcül](https://github.com/bounswe/2021SpringGroup12/wiki/%C4%B0hsan-G%C3%B6kc%C3%BCl)_
 
 ## [React](https://github.com/facebook/react)
-![](https://miro.medium.com/max/256/0*9TDJnsZDg-S8Pa_F.png)
+<img src="https://user-images.githubusercontent.com/47869761/116814809-41dc4a00-ab63-11eb-90c6-df491cf0bcfd.png" alt="https://tr.wikipedia.org/wiki/React" height="200" width="200" >
 
 React is a JavaScript library for creating user interfaces. Apart from the github page, it also has a great website in which every little detail is explained.
 - To me the best thing about the github page of React is that they kept it simple and short. 
@@ -105,8 +104,7 @@ Reference: https://github.com/facebook/react
    _[Gökay Yıldız](https://github.com/bounswe/2021SpringGroup12/wiki/Mehmet-G%C3%B6kay-Y%C4%B1ld%C4%B1z)_
 
 ## [CPython](https://github.com/python/cpython)
-![](https://upload.wikimedia.org/wikipedia/commons/f/f8/Python_logo_and_wordmark.svg)
-
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f8/Python_logo_and_wordmark.svg" alt="https://en.wikipedia.org/wiki/CPython">
 - At the very beginning of the "Readme.md" there are symbols that show build, tests, and Azure Pipelines status. 
 - Also, there is a symbol that shows the code coverage of tests. Moreover, it has a well-designed content section. 
 - There is a section that shows what is new in this version which seems very useful for the clients. 
@@ -116,7 +114,8 @@ Reference: https://github.com/python/cpython
  _[Ömer Yılmaz](https://github.com/bounswe/2021SpringGroup12/wiki/%C3%96mer-Y%C4%B1lmaz)_
 
 ## [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)
-<img src="https://user-images.githubusercontent.com/47869761/116814644-a0ed8f00-ab62-11eb-9aa3-1a5a9d2a2b9b.png" alt=https://en.wikipedia.org/wiki/FreeCodeCamp" height="200">
+<img src="https://user-images.githubusercontent.com/47869761/116814644-a0ed8f00-ab62-11eb-9aa3-1a5a9d2a2b9b.png" alt="https://en.wikipedia.org/wiki/FreeCodeCamp" height="200">
+
 freeCodeCamp is a code learning community and it has one of the most active repositories in GitHub. In its repository, you can find:
 
 - A detailed readme file which is mainly about certifications and how to report bugs and problems.
@@ -160,3 +159,17 @@ Its open-source code-base is developed by Microsoft and community together in th
 [Burakcan Kazım Yeşil](https://github.com/bounswe/2021SpringGroup12/wiki)
 
 Reference:https://github.com/microsoft/vscode
+
+### image sources(ordered):
+- https://scikit-learn.org/
+- https://github.com/flutter/flutter
+- https://www.north-47.com/knowledge-base/testing-spring-boot-application/
+- src:https://medium.com/swlh/facebook-prophet-426421f7e331
+- https://www.antlr.org
+- https://tr.wikipedia.org/wiki/React
+- https://en.wikipedia.org/wiki/CPython
+- https://en.wikipedia.org/wiki/FreeCodeCamp
+- https://opencollective.com/extenject
+- https://en.wikipedia.org/wiki/Visual_Studio_Code
+
+
