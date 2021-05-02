@@ -164,7 +164,7 @@ Reference:https://github.com/microsoft/vscode
 - https://scikit-learn.org/
 - https://github.com/flutter/flutter
 - https://www.north-47.com/knowledge-base/testing-spring-boot-application/
-- src:https://medium.com/swlh/facebook-prophet-426421f7e331
+- https://medium.com/swlh/facebook-prophet-426421f7e331
 - https://www.antlr.org
 - https://tr.wikipedia.org/wiki/React
 - https://en.wikipedia.org/wiki/CPython
