@@ -90,3 +90,99 @@ https://github.com/bounswe/2021SpringGroup12/wiki/Favorite-Repositories
 
 - Total: 4.5 hours
 ***
+## Week #3 (05.04.2021 - 12.04.2021)
+
+- i
+  - **Task:** Review of requirements.
+  - **Date and Time:** 8 April 2021, 11:00- 11:40
+  - **Duration:** 40 mins
+  - **Type of Work:** Reading & Analyzing
+
+## Week #4 (12.04.2021 - 19.04.2021)
+
+***
+- i.
+  - **Task:** Customer Meeting [#1](https://github.com/bounswe/2021SpringGroup12/wiki/Customer-Meeting-%231)
+  - **Date and Time:** 15 April 2021, 17:00- 18:30
+  - **Duration:** 90 mins
+  - **Type of Work:** Meeting
+
+- ii.
+  - **Task:** Group Meeting [#5](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%235-(15.04.2021)) about Scenarios
+  - **Date and Time:** 15 April 2021, 21:00- 22:00
+  - **Duration:** 60 mins
+  - **Type of Work:** Meeting - Scenario
+
+- iii. 
+  - **Task:** Scenario 2 Meeting with İhsan Gökcül and Adalet Veyis Turgut
+  - **Date and Time:** 16 April 2021, 21:00- 21:30
+  - **Duration:** 30 mins
+  - **Type of Work:** Meeting - Scenario
+
+- iv.
+  - **Task:** Group Meeting [#6](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%236-(17.04.21)) about Mockups
+  - **Date and Time:** 17 April 2021, 21:00- 23:30
+  - **Duration:** 150 mins
+  - **Type of Work:** Meeting - Mockups
+
+- v.
+  - **Task:** Creating Android Mockups for Scenario 2 on [Pencil Project](https://pencil.evolus.vn/)
+  - **Date and Time:** 19 April 2021, 16:00- 19:30
+  - **Duration:** 210 mins
+  - **Type of Work:** Design
+- vi.
+  - **Task:** Editing Android Mockups for Scenario 2 on Pencil Project and uploading on [Wiki](https://github.com/bounswe/2021SpringGroup12/wiki/Scenario-%232)
+  - **Date and Time:** 19 April 2021, 21:00- 22:30
+  - **Duration:** 90 mins
+  - **Type of Work:** Design - Mockups
+- vii.
+  - **Task:** Created personal efforts.
+  - **Date and Time:** 19 April 2021, 22:45- 23:00
+  - **Duration:** 15 mins
+  - **Type of Work:** Wiki page preperation
+- Total: 10.75 hours
+***
+## Week #5 (19.04.2021 - 26.04.2021)
+
+***
+- i.
+  - **Task:** Group Meeting [#7](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%237-(21.04.2021)) about Diagrams
+  - **Date and Time:** 21 April 2021, 21:00- 21:30
+  - **Duration:** 30 mins
+  - **Type of Work:** Meeting - Diagrams
+
+- ii.
+  - **Task:** Worked on Class Diagram with Burakcan Kazım Yılmaz
+  - **Date and Time:** 23 April 2021, 15:00- 17:30
+  - **Duration:** 150 mins
+  - **Type of Work:** Design - Class Diagram
+
+- iii. 
+  - **Task:** Worked on Class Diagram on [draw.io](https://app.diagrams.net/) and uploaded on [Wiki](https://github.com/bounswe/2021SpringGroup12/wiki/Class-Diagram/445a0efbb5542ddc42726817a44103c569c0e853)
+  - **Date and Time:** 23 April 2021, 22:00- 23:30
+  - **Duration:** 90 mins
+  - **Type of Work:** Design - Class Diagram
+
+- iv.
+  - **Task:** Customer Meeting [#2](https://github.com/bounswe/2021SpringGroup12/wiki/Customer-Meeting-%232)
+  - **Date and Time:** 24 April 2021, 17:00- 18:00
+  - **Duration:** 60 mins
+  - **Type of Work:** Meeting
+
+- v.
+  - **Task:** Group Meeting [#8](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%238-(25.04.2021)) 
+  - **Date and Time:** 25 April 2021, 20:30- 21:30
+  - **Duration:** 60 mins
+  - **Type of Work:** Meeting 
+- vi.
+  - **Task:** Improvements on Class Diagram 
+  - **Date and Time:** 26 April 2021, 22:30- 23:00
+  - **Duration:** 30 mins
+  - **Type of Work:** Design - Class Diagram
+- vii.
+  - **Task:** Created personal efforts.
+  - **Date and Time:** 26 April 2021, 23:00- 23:15
+  - **Duration:** 15 mins
+  - **Type of Work:** Wiki page preperation
+- Total: 7.25 hours
+***
