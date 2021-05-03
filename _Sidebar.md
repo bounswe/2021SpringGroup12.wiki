@@ -100,7 +100,7 @@
 ## Diagrams
 * [Use Case Diagram](https://github.com/bounswe/2021SpringGroup12/wiki/Use-Case-Diagram)
 * [Class Diagram](https://github.com/bounswe/2021SpringGroup12/wiki/Class-Diagram)
-* [Sequence Diagram](https://github.com/bounswe/2021SpringGroup12/wiki/Sequence-Diagrams)
+* [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup12/wiki/Sequence-Diagrams)
 
 
 
