@@ -5,7 +5,107 @@ Here is what I've done week by week.
 - [Week #3](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-3-06042021---12042021)
 - [Week #4](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-4-13042021---19042021)
 - [Week #5](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-5-20042021---26042021)
+- [Week #6](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-6-27042021---03052021)
 
+
+
+## Week #6 (27.04.2021 - 03.05.2021)
+
+> - 1.
+>   - **Task:** Drawn sequence diagram #2. [Issue](https://github.com/bounswe/2021SpringGroup12/issues/93)
+>   - **Date and Time:** 27.04.2021, 02:00 - 02:30
+>   - **Duration:** 30 mins
+>   - **Type of Work:** documentation - sequence diagram
+
+> - 2.
+>   - **Task:** Attended meeting with Serdar Hoca to review existing diagrams. Took notes based on his comments and informed other members.
+>   - **Date and Time:** 27.04.2021, 15:00 - 16:15
+>   - **Duration:** 75 mins
+>   - **Type of Work:** Meeting TA - feedback to diagrams
+
+> - 3.
+>   - **Task:** Meeting for sequence diagram of create goal with Refika.
+>   - **Date and Time:** 28.04.2021, 17:45 - 18:15
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Meeting - sequence diagram
+
+> - 4.
+>   - **Task:** Redrawn the sequence diagram #2. [Issue](https://github.com/bounswe/2021SpringGroup12/issues/93)
+>   - **Date and Time:** 28.04.2021, 20:30 - 22:00
+>   - **Duration:** 90 mins
+>   - **Type of Work:** documentation - drawing diagram
+
+> - 5.
+>   - **Task:** Giving feedbacks to sequence diagrams of other members.
+>   - **Date and Time:** 30.04.2021, 20:15 - 20:45
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Review sequence diagram
+
+> - 6.
+>   - **Task:** Studied class diagram.
+>   - **Date and Time:** 30.04.2021, 20:30 - 21:00
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Study
+
+> - 7.
+>   - **Task:** Final touches to class diagram. Added methods that are existing in sequence diagrams but not in class diagram. Added 1 to M, M to M type of relationships. Added one new class. [Issue](https://github.com/bounswe/2021SpringGroup12/issues/104)
+>   - **Date and Time:** 30.04.2021, 21:00 - 22:00
+>   - **Duration:** 60 mins
+>   - **Type of Work:** Class diagram - documentation 
+
+> - 8.
+>   - **Task:** Writing efforts of the homework.
+>   - **Date and Time:** 30.04.2021, 22:15 - 23:00
+>   - **Duration:**  45 mins
+>   - **Type of Work:** documentation - homework
+
+> - 9.
+>   - **Task:** Attended [meeting #9][Meeting9].
+>   - **Date and Time:** 01.05.2021, 21:00 - 22:00
+>   - **Duration:** 60 mins
+>   - **Type of Work:** Meeting - job splitting
+
+> - 10.
+>   - **Task:** Creating first part(until milestone 1) of RAM. [Issue](https://github.com/bounswe/2021SpringGroup12/issues/107)
+>   - **Date and Time:** 01.05.2021, 22:30 - 00:00
+>   - **Duration:** 90 mins
+>   - **Type of Work:** Documentation
+
+> - 11.
+>   - **Task:** Rewieving others' personal efforts page.
+>   - **Date and Time:** 02.05.2021, 00:15 - 00:30
+>   - **Duration:** 15 mins
+>   - **Type of Work:** Review
+
+> - 12.
+>   - **Task:** Filling out RAM. Investigated issues, meeting notes, weekly efforts, revision histories in this process. [Issue](https://github.com/bounswe/2021SpringGroup12/issues/107)
+>   - **Date and Time:** 02.05.2021, 16:00 - 19:00
+>   - **Duration:** 3 hours
+>   - **Type of Work:** RAM - review
+
+> - 13.
+>   - **Task:** Specifying date intervals of project plan 1. [Issue](https://github.com/bounswe/2021SpringGroup12/issues/107)
+>   - **Date and Time:** 03.05.2021, 17:00 - 18:30
+>   - **Duration:** 90 mins
+>   - **Type of Work:** Project Plan Table - Review
+
+> - 14.
+>   - **Task:** Attended [meeting #10][Meeting10]. 
+>   - **Date and Time:** 03.05.2021, 21:00 - 21:45
+>   - **Duration:**  45 mins
+>   - **Type of Work:** Meeting - job splitting
+
+>   - Total: 14.5 hours
+
+### - Related Issues : 
+[#93](https://github.com/bounswe/2021SpringGroup12/issues/93), [#104](https://github.com/bounswe/2021SpringGroup12/issues/107), [#104](https://github.com/bounswe/2021SpringGroup12/issues/107)
+
+### - Summary: 
+
+
+## - References
+- draw.io for sequence diagram
+- Project Libre for Planning Table
 
 
 ## Week #5 (20.04.2021 - 26.04.2021)
@@ -401,8 +501,6 @@ I was expecting much work this week to be honest. Fortunately that was not the c
 
 
 
-
-
 [Meeting1]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%231-(26.03.2021)
 [Meeting2]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%232(30.03.2021)
 [Meeting3]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%233-(02.04.2021)
@@ -412,3 +510,6 @@ I was expecting much work this week to be honest. Fortunately that was not the c
 [Meeting6]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%236-(17.04.21)
 [Meeting7]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%237-(21.04.2021)
 [Customer2]: https://github.com/bounswe/2021SpringGroup12/wiki/Customer-Meeting-%232
+[Meeting8]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%238-(25.04.2021)
+[Meeting9]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%239-(01.05.2021)
+
