@@ -12,7 +12,7 @@ Here is what I've done week by week.
 ## Week #6 (27.04.2021 - 03.05.2021)
 
 > - 1.
->   - **Task:** Drawn sequence diagram #2. [Issue](https://github.com/bounswe/2021SpringGroup12/issues/93)
+>   - **Task:** Drawn [sequence diagram #2](https://github.com/bounswe/2021SpringGroup12/wiki/Sequence-Diagrams#2-joining-a-group-with-invitation-code). [Issue](https://github.com/bounswe/2021SpringGroup12/issues/93)
 >   - **Date and Time:** 27.04.2021, 02:00 - 02:30
 >   - **Duration:** 30 mins
 >   - **Type of Work:** documentation - sequence diagram
@@ -30,13 +30,13 @@ Here is what I've done week by week.
 >   - **Type of Work:** Meeting - sequence diagram
 
 > - 4.
->   - **Task:** Redrawn the sequence diagram #2. [Issue](https://github.com/bounswe/2021SpringGroup12/issues/93)
+>   - **Task:** Redrawn the [sequence diagram #2](https://github.com/bounswe/2021SpringGroup12/wiki/Sequence-Diagrams#2-joining-a-group-with-invitation-code). [Issue](https://github.com/bounswe/2021SpringGroup12/issues/93)
 >   - **Date and Time:** 28.04.2021, 20:30 - 22:00
 >   - **Duration:** 90 mins
 >   - **Type of Work:** documentation - drawing diagram
 
 > - 5.
->   - **Task:** Giving feedbacks to sequence diagrams of other members.
+>   - **Task:** Giving feedbacks to [sequence diagrams](https://github.com/bounswe/2021SpringGroup12/wiki/Sequence-Diagrams) of other members.
 >   - **Date and Time:** 30.04.2021, 20:15 - 20:45
 >   - **Duration:** 30 mins
 >   - **Type of Work:** Review sequence diagram
@@ -48,7 +48,7 @@ Here is what I've done week by week.
 >   - **Type of Work:** Study
 
 > - 7.
->   - **Task:** Final touches to class diagram. Added methods that are existing in sequence diagrams but not in class diagram. Added 1 to M, M to M type of relationships. Added one new class. [Issue](https://github.com/bounswe/2021SpringGroup12/issues/104)
+>   - **Task:** Final touches to [class diagram](https://github.com/bounswe/2021SpringGroup12/wiki/Class-Diagram). Added methods that are existing in sequence diagrams but not in class diagram. Added 1 to M, M to M type of relationships. Added one new class. [Issue](https://github.com/bounswe/2021SpringGroup12/issues/104)
 >   - **Date and Time:** 30.04.2021, 21:00 - 22:00
 >   - **Duration:** 60 mins
 >   - **Type of Work:** Class diagram - documentation 
@@ -101,12 +101,14 @@ Here is what I've done week by week.
 [#93](https://github.com/bounswe/2021SpringGroup12/issues/93), [#104](https://github.com/bounswe/2021SpringGroup12/issues/107), [#104](https://github.com/bounswe/2021SpringGroup12/issues/107)
 
 ### - Summary: 
-
+I can split this week into two: diagrams and planning. I worked on diagrams until friday. Added sub use case diagram of scenario #2 and merged the whole picture. After that I drawn sequence diagram #2. Also I worked on class diagram since it was not completed in deadline day. 
+After Friday we had a meeting to split the work. Refika & I, as we are well aware of the status of the project, are assigned creating RAM and project table until Milestone #1. Deciding and classifying tasks needed much investigation. Thanks to our thorough wiki page, we found what we needed to fill the RAM and table.
+Lastly, today we had another status meeting and splitted further work.
 
 ## - References
 - draw.io for sequence diagram
 - Project Libre for Planning Table
-
+- https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-class-diagram/
 
 ## Week #5 (20.04.2021 - 26.04.2021)
 > - 1.
