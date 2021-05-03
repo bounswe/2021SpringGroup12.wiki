@@ -204,4 +204,64 @@
 >   - Total: ~6 hours
 
 </details>
+<details>
+<summary> Week #6 (27.04.2021 - 03.05.2021) </summary>
 
+***
+>- 1.
+>   - **Task:** Creating [sequence diagram #5](https://github.com/bounswe/2021SpringGroup12/wiki/Sequence-Diagrams#5-searching-goals-in-marketplace).[Issue#99](https://github.com/bounswe/2021SpringGroup12/issues/99)
+>   - **Duration:** 45 mins
+>   - **Type of Work:** Documentation
+
+>- 2.
+>   - **Task:** Meeting with Serdar Hoca for some feedback about diagrams.
+>   - **Duration:** 75 mins
+>   - **Type of Work:** Meeting
+
+>- 3.
+>   - **Task:** Improving sequence diagram #5. Changing some parts for consistency with other diagrams.
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Documentation
+
+>- 4.
+>   - **Task:** Adding necessary parts to class diagram for sequence diagram#5[Issue#101](https://github.com/bounswe/2021SpringGroup12/issues/101)
+>   - **Duration:** 20 mins
+>   - **Type of Work:** Documentation
+
+>- 5.
+>   - **Task:** Reviewing created diagrams.
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Review
+
+>- 6.
+>   - **Task:** Attending [Meeting#9](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%239-(01.05.2021))
+>   - **Duration:** 60 mins
+>   - **Type of Work:** Meeting
+
+>- 7.
+>   - **Task:** Meeting with Batuhan to create a general draft for Milestone#1 Report.[Issue#109](https://github.com/bounswe/2021SpringGroup12/issues/109)
+>   - **Duration:** 120 mins
+>   - **Type of Work:** Milestone#1 Report
+
+>- 8.
+>   - **Task:** Improving draft of Milestone#1 Report.[Issue#109](https://github.com/bounswe/2021SpringGroup12/issues/109)
+>   - **Duration:** 40 mins
+>   - **Type of Work:** Milestone#1 Report
+
+>- 9.
+>   - **Task:** Attending Meeting#10.
+>   - **Duration:** 45 mins
+>   - **Type of Work:** Meeting 
+
+>- 9.
+>   - **Task:** Finding some ideas about name of the project.
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Thinking 
+
+> - 10.
+>   - **Task:** Updating [personal effort](https://github.com/bounswe/2021SpringGroup12/wiki/%C4%B0hsan-G%C3%B6kc%C3%BCl-Personal-Effort) page.
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Arrangement
+
+>   - Total: ~9 hours
+</details>
