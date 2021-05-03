@@ -314,6 +314,91 @@ My weekly efforts are given below.
   - **Duration:** 20 mins
   - **Type of Work:** Organization  
 
+## Week #5 (27.04.2021 - 03.05.2021)
+
+- 1.
+
+  - **Task:** Meeting for sequence diagram of create goal with veyis
+  - **Duration:** 30 mins
+  - **Type of Work:** Meeting
+
+- 2.
+
+  - **Task:** Sequence diagram of create goal to draw.io
+  - **Duration:** 40 mins
+  - **Type of Work:** Task
+
+- 3.
+
+  - **Task:** Asking and getting the answers from TA to the common questions about design and requirements
+  - **Duration:** 20 mins
+  - **Type of Work:** Organization
+
+- 4.
+
+  - **Task:** Review of sequence diagrams and giving feedback to the diagrams
+  - **Duration:** 1 hour
+  - **Type of Work:** Organization
+
+- 5.
+
+  - **Task:** Review of Class Diagram and giving feedback
+  - **Duration:** 30 mins
+  - **Type of Work:** Organization
+
+- 6.
+
+  - **Task:** Adding all missing set/get and other methods to class diagram
+  - **Duration:** 1 hour
+  - **Type of Work:** Task
+
+- 7.
+
+  - **Task:** Milestone research and writing the main topics to be able to share tasks easily in the meeting
+  - **Duration:** 1 hour
+  - **Type of Work:** Organization
+
+- 8.
+
+  - **Task:** Personal table of work
+  - **Duration:** 15 mins
+  - **Type of Work:** Task
+
+- 9.
+
+  - **Task:** Meeting for milestone
+  - **Duration:** 1 hour
+  - **Type of Work:** Meeting
+
+- 10.
+
+  - **Task:** Taking and uploading Meeting Notes
+  - **Duration:** 20 mins
+  - **Type of Work:** Organization
+
+- 11.
+
+  - **Task:** Organization of RAM
+  - **Duration:** 2 hours
+  - **Type of Work:** Task
+
+- 12.
+
+  - **Task:** Project Plan part1
+  - **Duration:** 2 hours
+  - **Type of Work:** Task
+
+- 13.
+
+  - **Task:** Meeting for the remaining parts of Project Plan
+  - **Duration:** 1 hour
+  - **Type of Work:** Meeting
+
+- 14.
+
+  - **Task:** Taking and Uploading the meeting Notes
+  - **Duration:** 20 mins
+  - **Type of Work:** Organization
 
 
 
