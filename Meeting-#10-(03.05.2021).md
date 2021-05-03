@@ -30,6 +30,6 @@
 | Person | Action | Deadline |
 |--------|--------|----------|
 Berk,Burakcan,Doğukan|Project Plan part 2|06.05.2021<br />@21.59
-Berk,Burakcan,Doğukan|Project Plan part 2|06.05.2021<br />@21.59
-null|null|-.-.2021<br />@23.59
-null|null|-.-.2021<br />@23.59
+Ömer and Gökay|RAM part 2|06.05.2021<br />@21.59
+Veyis and Refika |Project Plan part 1|06.05.2021<br />@21.59
+Batuhan and İhsan |Gathering as Milestoone Report |07.05.2021<br />@21.59
