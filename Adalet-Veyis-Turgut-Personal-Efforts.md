@@ -102,7 +102,9 @@ Here is what I've done week by week.
 
 ### - Summary: 
 I can split this week into two: diagrams and planning. I worked on diagrams until friday. Added sub use case diagram of scenario #2 and merged the whole picture. After that I drawn sequence diagram #2. Also I worked on class diagram since it was not completed in deadline day. 
+
 After Friday we had a meeting to split the work. Refika & I, as we are well aware of the status of the project, are assigned creating RAM and project table until Milestone #1. Deciding and classifying tasks needed much investigation. Thanks to our thorough wiki page, we found what we needed to fill the RAM and table.
+
 Lastly, today we had another status meeting and splitted further work.
 
 ## - References
