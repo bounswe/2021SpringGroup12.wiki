@@ -75,7 +75,7 @@ You can reach all the pages via sidebar.
 ## Diagrams
 * [Use Case Diagram](https://github.com/bounswe/2021SpringGroup12/wiki/Use-Case-Diagram)
 * [Class Diagram](https://github.com/bounswe/2021SpringGroup12/wiki/Class-Diagram)
-* [Sequence Diagram](https://github.com/bounswe/2021SpringGroup12/wiki/Sequence-Diagrams)
+* [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup12/wiki/Sequence-Diagrams)
 
 
 [Meeting1]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%231-(26.03.2021)
