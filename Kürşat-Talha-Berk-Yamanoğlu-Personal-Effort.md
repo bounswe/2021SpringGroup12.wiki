@@ -161,3 +161,39 @@
 
 - Total time: 4 hours 50 mins
 ***
+
+## Week #6 (26.04 - 03.05)
+
+- 1.
+  - **Task:** Sequence diagram 'Rate a Task' prepared on Draw.io
+  - **Duration:** 1 hour
+  - **Type of Work:** Task
+
+- 2.
+  - **Task:** Reviewing Class-Diagrams, other Sequence-Diagrams
+  - **Duration:** 45 mins
+  - **Type of Work:** Organization
+
+- 3.
+  - **Task:** Personal table of work
+  - **Duration:** 15 mins
+  - **Type of Work:** Task
+
+- 4.
+  - **Task:** Attend meeting #9, milestone report task sharing
+  - **Duration:** 1 hour
+  - **Type of Work:** Meeting
+
+- 5.
+  - **Task:** Preparing Executive Project Summary
+  - **Duration:** 2 hours 30 mins
+  - **Type of Work:** Task, Documentation
+
+- 6.
+
+  - **Task:** Attended Meeting #10, milestone report 2. task sharing
+  - **Duration:** 1 hour
+  - **Type of Work:** Meeting
+
+- Total time: 6 hours 30 mins
+***
