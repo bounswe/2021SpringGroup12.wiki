@@ -165,7 +165,7 @@
 ## Week #6 (26.04 - 03.05)
 
 - 1.
-  - **Task:** Sequence diagram 'Rate a Task' prepared on Draw.io
+  - **Task:** Sequence diagram #7, 'Rate a Completed Task', prepared on Draw.io
   - **Duration:** 1 hour
   - **Type of Work:** Task
 
