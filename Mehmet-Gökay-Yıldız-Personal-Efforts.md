@@ -249,3 +249,64 @@ Total = ~13 hours
 
 >   - Total: ~6 hours
 
+## Week #6 (27.04.2021 - 03.05.2021)
+
+> - 1.
+>   - **Task:** Drawn [sequence diagram #4](https://github.com/bounswe/2021SpringGroup12/wiki/Sequence-Diagrams#4-link-a-task-to-a-question). [Issue](https://github.com/bounswe/2021SpringGroup12/issues/96)
+>   - **Date and Time:** 28.04.2021
+>   - **Duration:** 60 mins
+>   - **Type of Work:** documentation - sequence diagram
+
+
+> - 2.
+>   - **Task:** Talking feedbacks with group members and rearranging sequence diagrams
+>   - **Date and Time:** 28.04.2021
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Meeting - sequence diagram
+
+
+> - 3.
+>   - **Task:** Giving feedbacks to [sequence diagrams](https://github.com/bounswe/2021SpringGroup12/wiki/Sequence-Diagrams) of other members.
+>   - **Date and Time:** 28.04.2021, 20:15 - 20:45
+>   - **Duration:** 20 mins
+>   - **Type of Work:** Review sequence diagram
+
+> - 4.
+>   - **Task:** Updating the design of the class diagram.
+>   - **Date and Time:** 28.04.2021
+>   - **Duration:** 60 mins
+>   - **Type of Work:** Design - class diagram
+
+
+> - 5.
+>   - **Task:** Writing efforts of the homework.
+>   - **Date and Time:** 30.04.2021
+>   - **Duration:**  45 mins
+>   - **Type of Work:** documentation - homework
+
+> - 6.
+>   - **Task:** Attended [meeting #9][Meeting9].
+>   - **Date and Time:** 01.05.2021
+>   - **Duration:** 60 mins
+>   - **Type of Work:** Meeting - job splitting
+
+> - 7.
+>   - **Task:** Creating second part(after milestone 1) of RAM. [Issue](https://github.com/bounswe/2021SpringGroup12/issues/107)
+>   - **Date and Time:** 02.05.2021
+>   - **Duration:** 90 mins
+>   - **Type of Work:** Documentation
+
+
+
+> - 9.
+>   - **Task:** Attended [meeting #10][Meeting10]. 
+>   - **Date and Time:** 03.05.2021
+>   - **Duration:**  45 mins
+>   - **Type of Work:** Meeting - job splitting
+> - 10.
+>   - **Task:** Making assignments for the future plan. [Issue](https://github.com/bounswe/2021SpringGroup12/issues/107)
+>   - **Date and Time:** 03.05.2021
+>   - **Duration:** 40 mins
+>   - **Type of Work:** Project Plan Table - Review
+
+>   - Total: ~8 hours
