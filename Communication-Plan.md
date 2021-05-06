@@ -13,7 +13,7 @@
 <td>All Team Members are expected</td>
 <td>Zoom,Discord, Google Meet</td>
 <td>Discussion about tasks and distributing them.</td>
-<td>Wednesday at 21.30</td>
+<td>Wednesday at 21.30 (may change due to availability)</td>
 </tr>
 <tr>
 <td>Necessary Team Members</td>
