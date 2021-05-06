@@ -186,3 +186,57 @@ https://github.com/bounswe/2021SpringGroup12/wiki/Favorite-Repositories
   - **Type of Work:** Wiki page preperation
 - Total: 7.25 hours
 ***
+## Week #6 (27.04.2021 - 03.05.2021)
+
+***
+- i.
+  - **Task:** Created Sequence Diagram [#7](https://github.com/bounswe/2021SpringGroup12/wiki/Sequence-Diagrams)
+  - **Date and Time:** 29 April 2021, 18:00- 19:30
+  - **Duration:** 90 mins
+  - **Type of Work:** Design - Sequence Diagram
+
+- ii.
+  - **Task:** Improvements on Class Diagram 
+  - **Date and Time:** 30 April 2021, 18:30- 19:15
+  - **Duration:** 45 mins
+  - **Type of Work:** Design - Class Diagram
+
+- iii. 
+  - **Task:** Updated Sequence Diagram [#7](https://github.com/bounswe/2021SpringGroup12/wiki/Sequence-Diagrams)
+  - **Date and Time:** 30 April 2021, 21:00- 21:30
+  - **Duration:** 30 mins
+  - **Type of Work:** Design - Class Diagram
+
+- iv.
+  - **Task:** Group Meeting [#9](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%239-(01.05.2021)) 
+  - **Date and Time:** 1 May 2021, 21:00 22:00
+  - **Duration:** 60 mins
+  - **Type of Work:** Meeting - Milestone
+
+- v.
+  - **Task:** Analyzing Older Milestone Reports [link1](https://github.com/bounswe/bounswe2020group2/wiki/Milestone-1-Report/b58f5ae08fe4b1aa985936163c098c1d2367effc) [link2](https://github.com/bounswe/bounswe2020group5/blob/master/deliverables/M1-Group5.pdf)
+  - **Date and Time:** 2 May 2021, 20:30- 21:30
+  - **Duration:** 60 mins
+  - **Type of Work:** Reading & Analyzing
+- vi.
+  - **Task:** Created List and Status of Deliverables
+  - **Date and Time:**  3 May 2021, 17:00- 17:15
+  - **Duration:** 15 mins
+  - **Type of Work:** Wiki page preperation
+- vii.
+  - **Task:** Created Evaluation of Tools and Processes
+  - **Date and Time:**  3 May 2021, 17:15- 18:15
+  - **Duration:** 60 mins
+  - **Type of Work:** Wiki page preperation
+- viii.
+  - **Task:** Group Meeting [#10](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%2310-(03.05.2021)) 
+  - **Date and Time:** 3 May 2021, 21:00 22:00
+  - **Duration:** 60 mins
+  - **Type of Work:** Meeting - Milestone
+- ix.
+  - **Task:** Created personal efforts.
+  - **Date and Time:** 3 May 2021, 22:30- 22:45
+  - **Duration:** 15 mins
+  - **Type of Work:** Wiki page preperation
+- Total: 7.25 hours
+***
