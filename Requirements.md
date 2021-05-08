@@ -1,38 +1,44 @@
 # Glossary
- - **User**: A person who uses the application to reach their goals.
-      - **Group**: Multiple users who are working on a common goal.
+
+
+ - **Content**: Goals and goal-relevant posts of a user.
+
+ - **Credentials**: Users' identifiable information and details to log in. 
+
+ - **Encryption**: The method by which information is converted into secret code that hides the information's true meaning.
+
+ - **Entity**: Comprehensive term for Task, Routine, Question and Reflection.
+
 
  - **Goal**: Task or tasks that users can set and track their progress on the application.
       - **Subgoal**: A task that is a smaller part of a goal.
       - **Description**: A brief explanation of a particular goal.
       - **Resource**: Materials that can help users complete their goal.
 
- - **Content**: Goals and goal-relevant posts of a user.
+ - **Guest**: A user that hasn’t registered yet.
 
  - **Resources**: Useful materials beneficial to achieve a specific goal.
 
- - **Questions**: A user's illustrative self-questions regarding to a specific goal. They help users to clarify the path of their goals.  
-
  - **Reflections**: General evaluation about experiences during a goal.
 
- - **Visibility**: A property which specifies a goal is whether private or public.
 
- - **Feedback**: A user’s evaluations on their progress on a particular goal.
+ - **Questions**: A user's illustrative self-questions regarding to a specific goal. They help users to clarify the path of their goals.  
+
+
 
  - **Search**: A tool that helps a user to find similar goals according to their input keywords. 
       - **Semantic Search**: A search method that uses context to use the meaning of the search instead of the literal words.
 
- - **Encryption**: The method by which information is converted into secret code that hides the information's true meaning.
+ - **Semantic tag**: Tag that defines the content of a goal clearly, used in semantic search. 
+
+ - **User**: A person who uses the application to reach their goals.
+      - **Group**: Multiple users who are working on a common goal.
 
  - **User Interface**: The point of human-computer interaction and communication on a device or app.
 
- - **Guest**: A user that hasn’t registered yet.
+ - **Visibility**: A property which specifies a goal is whether private or public.
 
- - **Credentials**: Users' identifiable information and details to log in. 
 
- - **Semantic tag**: Tag that defines the content of a goal clearly, used in semantic search. 
-
- - **Entity**: Comprehensive term for Task, Routine, Question and Reflection.
 
 ## 1 Functional Requirements
 
