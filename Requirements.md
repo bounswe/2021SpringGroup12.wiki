@@ -9,7 +9,6 @@
 
  - **Entity**: Comprehensive term for Task, Routine, Question and Reflection.
 
-
  - **Goal**: Task or tasks that users can set and track their progress on the application.
       - **Subgoal**: A task that is a smaller part of a goal.
       - **Description**: A brief explanation of a particular goal.
@@ -21,10 +20,7 @@
 
  - **Reflections**: General evaluation about experiences during a goal.
 
-
  - **Questions**: A user's illustrative self-questions regarding to a specific goal. They help users to clarify the path of their goals.  
-
-
 
  - **Search**: A tool that helps a user to find similar goals according to their input keywords. 
       - **Semantic Search**: A search method that uses context to use the meaning of the search instead of the literal words.
