@@ -1,20 +1,19 @@
 # Glossary
 
 
- - **Content**: Goals and goal-relevant posts of a user.
-
  - **Credentials**: Users' identifiable information and details to log in. 
 
  - **Encryption**: The method by which information is converted into secret code that hides the information's true meaning.
 
- - **Entity**: Comprehensive term for Task, Routine, Question and Reflection.
+ - **Entity**: Comprehensive term for Tasks, Routines, Questions and Reflections.
 
  - **Goal**: Task or tasks that users can set and track their progress on the application.
       - **Subgoal**: A task that is a smaller part of a goal.
       - **Description**: A brief explanation of a particular goal.
-      - **Resource**: Materials that can help users complete their goal.
 
  - **Guest**: A user that hasn’t registered yet.
+ 
+ - **Item**: Comprehensive term for Goals, Subgoals and Entities.
 
  - **Resources**: Useful materials beneficial to achieve a specific goal.
 
@@ -25,7 +24,7 @@
  - **Search**: A tool that helps a user to find similar goals according to their input keywords. 
       - **Semantic Search**: A search method that uses context to use the meaning of the search instead of the literal words.
 
- - **Semantic tag**: Tag that defines the content of a goal clearly, used in semantic search. 
+ - **Semantic tag**: Tag that defines the theme of a goal clearly, used in semantic search. 
 
  - **User**: A person who uses the application to reach their goals.
       - **Group**: Multiple users who are working on a common goal.
@@ -59,40 +58,38 @@
   * 1.1.3.4 Users shall be able to view and assess their progress using analytics section.
     * 1.1.3.4.1 Users should be able to filter these analytics with respect to time. 
   * 1.1.3.5 Users shall be able to add the related resources to their goals.
-  * 1.1.3.6 Users shall be able to track how well they are complying with their goals.
-  * 1.1.3.7 Users shall be able to modify their goals. 
-    * 1.1.3.7.1 Users shall be able to modify title of the goals.  
-    * 1.1.3.7.2 Users shall be able to modify description of the goals.
-    * 1.1.3.7.3 Users shall be able to modify visibility of the goals.
-    * 1.1.3.7.4 Users shall be able to apply listed modifications to the sub-goals as well.
-  * 1.1.3.8 Users shall be able to connect questions, relations, goals, subgoals, tasks, routines to others.  
-  * 1.1.3.9 Users shall be able to tag goals with semantic tags.
-  * 1.1.3.10 Users shall be able to search goals in marketplace. They may use tags while searching as well.
-  * 1.1.3.11 Users shall be able to add goals that came out of the search to themselves.
-  * 1.1.3.12 Users shall be able to delete goals.
-  * 1.1.3.13 Users shall be able to tag items with semantic tags.
-  * 1.1.3.14 Users should be able to mute and enable notifications.
-  * 1.1.3.15 Users shall be able to see the contents of the other users they are following in their feed.
-  * 1.1.3.16 Users shall be able to add questions.
-  * 1.1.3.17 Users shall be able to add reflections. 
-  
+  * 1.1.3.6 Users shall be able to modify their entities, goals, subgoals. 
+    * 1.1.3.6.1 Users shall be able to modify titles.  
+    * 1.1.3.6.2 Users shall be able to modify descriptions.
+  * 1.1.3.7 Users shall be able to connect entities, goals, subgoals to others.  
+  * 1.1.3.8 Users shall be able to tag goals with semantic tags.
+  * 1.1.3.9 Users shall be able to search goals in marketplace. They may use tags while searching as well.
+  * 1.1.3.10 Users shall be able to add goals that came out of the search to themselves.
+  * 1.1.3.11 Users shall be able to delete goals.
+  * 1.1.3.12 Users shall be able to tag items with semantic tags.
+  * 1.1.3.13 Users should be able to mute and enable notifications.
+  * 1.1.3.14 Users shall be able to see the items of the other users they are following in their feed.
+  * 1.1.3.15 Users shall be able to add entities. 
+    * 1.1.3.15.1 They shall be able to add standalone entities.
+    * 1.1.3.15.2 They shall be able to add entities under other items.
+  * 1.1.3.16 Users shall be able to edit and search entities. 
 
 * 1.1.4 Groups
-  * 1.1.4.0 All group members shall be registered users. 
-  * 1.1.4.1 Users shall be able to invite others using a code. This action makes the goal a group goal.
-  * 1.1.4.2 Members of the groups shall be able to rate their efforts towards subgoals or tasks after completing (or maybe failing to complete) them.
+  * 1.1.4.1 All group members shall be registered users. 
+  * 1.1.4.2 Users shall be able to invite others using the invitation code (token). This action makes the goal a group goal.
+  * 1.1.4.3 Users shall be join others' goals using invitation code (token).
+  * 1.1.4.2 Members of the groups shall be able to rate their efforts towards entities after completing (or maybe failing to complete) them.
   * 1.1.4.3 Members of the groups shall be able to describe the practices that support this group goal under resources section.
   * 1.1.4.4 Members of the groups shall be able to view and assess their progress using analytics section.
   * 1.1.4.5 Members of the groups shall be able to add the related resources to group goal.
-  * 1.1.4.6 Members of the groups shall be able to track how well they are complying with their tasks.
-  * 1.1.4.7 Members of the groups shall be able to modify the subgoals or tasks.
+  * 1.1.4.7 Members of the groups shall be able to modify the entities or subgoals.
   * 1.1.4.8 Members of the groups shall be able to tag items with semantic tags.
 
 * 1.1.5 Interaction Between Users
   * 1.1.5.1 Users shall be able to visit others' personal page if their visibiliy is set to public, and see their public goals and analytics.
   * 1.1.5.2 Users shall be able to follow other users.
   * 1.1.5.3 Users should be able to take notifications about the users they follow. 
-    * 1.1.5.3.2 These notifications should be about their new goals, feedbacks, tasks/routines.
+    * 1.1.5.3.2 These notifications should be about their new goals, feedbacks, entities.
     * 1.1.5.3.2 Users should be able to mute or enable these notifications.
 
 
@@ -105,57 +102,30 @@
   <details>
     <summary> 1.2 System Requirements </summary>
 
-  * 1.2.1 Goals
-    * 1.2.1.1 The system shall provide sub-goals for goals, and tasks and routines for sub-goals.
-    * 1.2.1.2 The system shall provide description segment for goals.
-    * 1.2.1.3 The system shall make other people be able to join goals via invite link.
-    * 1.2.1.4 The system shall take feedback from users about goals.
-    * 1.2.1.5 The system shall provide resources section under goals. This section should takes text, photo or question-answer as input. 
-    * 1.2.1.6 The system shall provide visibility options for goals.
+  * 1.2.1 Goals / Subgoals
+    * 1.2.1.1 The system shall take feedback from users about goals / subgoals.
+    * 1.2.1.2 The system shall provide resources section under goals / subgoals. This section should takes text, photo or question-answer as input. 
 
   * 1.2.2 Searching
-    * 1.2.2.1 The system shall let the users and guests search for a goal or similar goals which have public visibility. Users shall use tags while searching as well.
-    * 1.2.2.2 The system shall let the users and guests search for other users which have public visibility.
-    * 1.2.2.3 The system shall support semantic search, which provides users to find semantically similar goals.
-    * 1.2.2.4 The system should let the users to sort search results according to date from last to first or reverse and also according to popularity and alphabetically.
-    * 1.2.2.5 The system shall show the users and guests popular and trending goals.
+    * 1.2.2.1 The system shall support semantic search, which provides users to find semantically similar goals.
+    * 1.2.2.2 The system shall show the users and guests popular and trending goals.
 
   * 1.2.3 Notifications
     * 1.2.3.1 The system shall send notifications.
     * 1.2.3.2 The system shall notify users regarding development with respect to a plan or others' in case of collaborative contexts. 
-    * 1.2.3.3 The system shall notify users 1 hour before the start time of their tasks.
-    * 1.2.3.4 The system shall notify users about the other users they follow. 
-      * 1.2.3.4.1 These notifications should be about new goals, feedbacks, tasks/routines of other users they follow.
-    * 1.2.3.5 The system shall let users to mute or enable notifications.
+    * 1.2.3.3 The system shall notify users 1 hour before the start time of their tasks and routines.
 
   * 1.2.4 Analytics
-    * 1.2.4.1 The system shall provide analytics to users using their feedbacks to the taks-routines they performed (or failed to perform).
-    * 1.2.4.2 The system should let users to filter these analytics with respect to time.
-    * 1.2.4.3 The system shall provide analytics about activities those have common lifetimes.
-    * 1.2.4.4 The system shall provide analytics about related activities.
+    * 1.2.4.1 The system shall provide analytics about activities those have common lifetimes.
+    * 1.2.4.2 The system shall provide analytics about related activities.
 
-  * 1.2.5 Groups
-    * 1.2.5.1 The system shall let users to invite their friends using a code to a common goal.
-    * 1.2.5.1 The system shall let users to join their friends using a code.
+  * 1.2.5 Profile Management
+    * 1.2.5.1 The system shall provide visibility options to users for their profiles.
+    * 1.2.5.3 The system shall let users to view others' and their goals.
 
-  * 1.2.6 Profile Management
-    * 1.2.6.1 The system shall provide visibility options to users for their profiles.
-    * 1.2.6.2 The system shall provide visibility options to users for each goal. 
-    * 1.2.6.3 The system shall let users to search for public accounts and goals.
-    * 1.2.6.4 The system shall let users to view others' goals.
-    * 1.2.6.5 The system shall let users to visit others' personal page if their visibiliy is set to public, and see their public goals and analytics.
-    * 1.2.6.6 The system shall let users to follow other users.
-
-  * 1.2.7 Questions / Reflections
-    * 1.2.7.1 The system shall let users to create questions / reflections.
-      * 1.2.7.1.1 The system let users to create standalone questions / reflections.
-      * 1.2.7.1.2 The system let users to create questions / reflections under goals, subgoals, tasks or routines.
-    * 1.2.7.2 The system shall let users to add other questions / reflections under questions / reflections page.
-    * 1.2.7.2 The system shall let users to edit questions / reflections.
-    * 1.2.7.3 The system shall let users to search questions / reflections.
-    * 1.2.7.4 The system shall let users to set reminders for questions.
-    * 1.2.7.5 The system shall let users to mark questions as resolved.
-    * 1.2.7.6 The system shall provide visibility options for questions / reflections.
+  * 1.2.6 Questions / Reflections
+    * 1.2.6.1 The system shall let users to set reminders for questions.
+    * 1.2.6.2 The system shall let users to mark questions as resolved.
 
   </details> 
 
@@ -173,9 +143,8 @@
     <summary> 2.2 Security </summary>
 
    * 2.2.1 User passwords shall be encrypted before storing in database using md5 or better hashing algorithms.
-   * 2.2.2 Personal information should be respected. 
-   * 2.2.3 The system should use confirmation mail upon signing up and password resetting. 
-   * 2.2.4 The System shall use HTTPS protocol.
+   * 2.2.2 The system should use confirmation mail upon signing up and password resetting. 
+   * 2.2.3 The System shall use HTTPS protocol.
 
   </details> 
 
