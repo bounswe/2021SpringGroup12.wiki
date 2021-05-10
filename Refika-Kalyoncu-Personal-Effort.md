@@ -314,7 +314,7 @@ My weekly efforts are given below.
   - **Duration:** 20 mins
   - **Type of Work:** Organization  
 
-## Week #5 (27.04.2021 - 03.05.2021)
+## Week #6 (27.04.2021 - 03.05.2021)
 
 - 1.
 
@@ -401,7 +401,7 @@ My weekly efforts are given below.
   - **Type of Work:** Organization
 
 
-## Week #6 (04.05.2021 - 10.05.2021)
+## Week #7 (04.05.2021 - 10.05.2021)
 
 - 1.
 
