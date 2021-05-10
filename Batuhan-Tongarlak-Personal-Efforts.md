@@ -222,3 +222,7 @@
 >  - **Duration:** 1 hour
 >  - **Type of Work:** Meeting
 
+## Week #7 (04.05.2021 - 10.05.2021)
+
+
+
