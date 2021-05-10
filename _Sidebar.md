@@ -105,6 +105,8 @@
 * [Class Diagram](https://github.com/bounswe/2021SpringGroup12/wiki/Class-Diagram)
 * [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup12/wiki/Sequence-Diagrams)
 
+## Milestone Reports
+* [Milestone 1](https://github.com/bounswe/2021SpringGroup12/blob/master/deliverables/M1-Group12.pdf)
 
 
 [gitasvcs]: https://github.com/bounswe/2021SpringGroup12/wiki/Git-as-a-Version-Management-System
