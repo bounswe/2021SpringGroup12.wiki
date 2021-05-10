@@ -401,6 +401,73 @@ My weekly efforts are given below.
   - **Type of Work:** Organization
 
 
+## Week #6 (04.05.2021 - 10.05.2021)
+
+- 1.
+
+  - **Task:** Project Plan Part 1
+  - **Duration:** 1 hour
+  - **Type of Work:** Task
+
+- 2.
+
+  - **Task:** Preparing and Revising Evaluation of Tools and Processes
+  - **Duration:** 1 hour
+  - **Type of Work:** Task
+
+- 3.
+
+  - **Task:** Revising List and status of deliverables
+  - **Duration:** 20 mins
+  - **Type of Work:** Organization and Task
+
+- 4.
+
+  - **Task:** Revising the evaluation of status of deliverables
+  - **Duration:** 15 mins
+  - **Type of Work:** Organization
+
+- 5.
+
+  - **Task:** Adding the resource names to all Project Plan
+  - **Duration:** 1 hour
+  - **Type of Work:** Task
+
+- 6.
+
+  - **Task:** Reviewing and giving feedback to the Project Plan Part 2
+  - **Duration:** 30 mins
+  - **Type of Work:** Organization
+
+- 7.
+
+  - **Task:** Reviewing the RAM and giving feedback
+  - **Duration:** 30 mins
+  - **Type of Work:** Organization
+
+- 8.
+
+  - **Task:** Reviewing the Design and layout of the Milestone Report and giving feedbacks
+  - **Duration:** 30 mins
+  - **Type of Work:** Organization
+
+- 9.
+
+  - **Task:** Editing the "Personal work done" table
+  - **Duration:** 15 mins
+  - **Type of Work:** Task
+
+- 10.
+
+  - **Task:** Communication with the TA for the milestoe report and delivering the feedbacks to the corresponding team members
+  - **Duration:** 15 mins
+  - **Type of Work:** Communication
+
+- 11.
+
+  - **Task:** Uploading and compressing the Milestone Report multiple times
+  - **Duration:** 15 mins
+  - **Type of Work:** Task
 
 
 
