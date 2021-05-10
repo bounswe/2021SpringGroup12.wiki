@@ -53,7 +53,10 @@ Here is what I've done week by week.
 [#110](https://github.com/bounswe/2021SpringGroup12/issues/110), [#112](https://github.com/bounswe/2021SpringGroup12/issues/112), [#118](https://github.com/bounswe/2021SpringGroup12/issues/118)
 
 ### - Summary: 
+Wow, we come this far in the blink of an eye. Here is the milestone 1. My main task was merging project plan. At first I sent project plan to everybody with just tasks in it, without predecessors and resources. They sent me those parts and I merged all these into a single plan with adding estimated durations and start dates.
 
+I also, revised evaluation parts of milestone report and made necessary changes. Let's Be - A - Bee.
+ 
 
 ## Week #6 (27.04.2021 - 03.05.2021)
 
@@ -147,9 +150,9 @@ Here is what I've done week by week.
 [#93](https://github.com/bounswe/2021SpringGroup12/issues/93), [#104](https://github.com/bounswe/2021SpringGroup12/issues/107), [#104](https://github.com/bounswe/2021SpringGroup12/issues/107)
 
 ### - Summary: 
-I can split this week into two: diagrams and planning. I worked on diagrams until friday. Added sub use case diagram of scenario #2 and merged the whole picture. After that I drawn sequence diagram #2. Also I worked on class diagram since it was not completed in deadline day. 
+I can split this week into two: diagrams and planning. I worked on diagrams until friday. Added sub use case diagram of scenario #2 and merged the whole picture. Then, I drawn sequence diagram #2. Also, I worked on class diagram since it was incomplete in deadline day. 
 
-After Friday we had a meeting to split the work. Refika & I, as we are well aware of the status of the project, are assigned creating RAM and project table until Milestone #1. Deciding and classifying tasks needed much investigation. Thanks to our thorough wiki page, we found what we needed to fill the RAM and table.
+After Friday, we held a meeting to split the work. Refika & I, as we are well aware of the status of the project, are assigned creating RAM and project table until Milestone #1. Deciding and classifying tasks needed much investigation. Thanks to our thorough wiki page, we found what we needed to fill the RAM and table.
 
 Lastly, today we had another status meeting and splitted further work.
 
