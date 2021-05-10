@@ -1,15 +1,10 @@
-# Welcome to our Wiki Page!
-
-We are the Group 12 of the 2021 Spring CmpE352 class. 
-
-Here in this Wiki Page you can find all the necessary information about our group and our schedule, meeting notes etc.
-
-Also in the future you will be able to find all the information of our upcoming project. 
-
-You can reach all the pages via sidebar.
+# Welcome to our Wiki Page! 
+We are the Group 12 of the 2021 Spring CmpE352 class. <br>
+Here in this Wiki Page you can find all the necessary information about our group and our schedule, meeting notes etc. <br>
+You can reach all the pages via sidebar as well. <br>
 
 ---
-# About Us 
+
 ## Group Members 🏃 🏃  
 * [**Refika Kalyoncu**][refika] - [Personal Effort][refikaeffort]
 * [**Adalet Veyis Turgut**][veyis] - [Personal Effort][veyiseffort]
@@ -42,6 +37,7 @@ You can reach all the pages via sidebar.
 [batueffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Batuhan-Tongarlak-Personal-Efforts
 [berkeffort]: https://github.com/bounswe/2021SpringGroup12/wiki/K%C3%BCr%C5%9Fat-Talha-Berk-Yamano%C4%9Flu-Personal-Effort
 
+---
 
 ## Communication Plan 📞
 * [Communication Plan][complan]
@@ -70,7 +66,7 @@ You can reach all the pages via sidebar.
 * [Project Requirements](https://github.com/bounswe/2021SpringGroup12/wiki/Requirements) 
 * [Questions](https://github.com/bounswe/2021SpringGroup12/wiki/Questions-to-be-clarified-by-customer)
 
-# Scenarios and Mockups
+## Scenarios and Mockups
 * [Scenarios and Mockups](https://github.com/bounswe/2021SpringGroup12/wiki/Scenarios-and-Mockups)
   * [Scenario #1](https://github.com/bounswe/2021SpringGroup12/wiki/Scenario-%231)
   * [Scenario #2](https://github.com/bounswe/2021SpringGroup12/wiki/Scenario-%232)
