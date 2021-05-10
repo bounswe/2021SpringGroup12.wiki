@@ -83,6 +83,8 @@ You can reach all the pages via sidebar.
 * [Class Diagram](https://github.com/bounswe/2021SpringGroup12/wiki/Class-Diagram)
 * [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup12/wiki/Sequence-Diagrams)
 
+## Milestone Reports
+* [Milestone 1](https://github.com/bounswe/2021SpringGroup12/blob/master/deliverables/M1-Group12.pdf)
 
 [Meeting1]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%231-(26.03.2021)
 [Meeting2]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%232(30.03.2021)
