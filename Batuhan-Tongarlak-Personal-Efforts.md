@@ -203,19 +203,19 @@
 >  - **Type of Work:** Meeting
 
 >- 5.
->   - **Task:** Finding some ideas about name of the project.
->   - **Duration:** 30 mins
->   - **Type of Work:** Thinking 
+>  - **Task:** Finding some ideas about name of the project.
+>  - **Duration:** 30 mins
+>  - **Type of Work:** Thinking 
 
 >- 6.
->   - **Task:** Improving draft of Milestone#1 Report.[Issue#109](https://github.com/bounswe/2021SpringGroup12/issues/109)
->   - **Duration:** 40 mins
->   - **Type of Work:** Milestone#1 Report
+>  - **Task:** Improving draft of Milestone#1 Report.[Issue#109](https://github.com/bounswe/2021SpringGroup12/issues/109)
+>  - **Duration:** 40 mins
+>  - **Type of Work:** Milestone#1 Report
 
 >- 7.
->   - **Task:** Meeting with İhsan to create a general draft for Milestone#1 Report.[Issue#109](https://github.com/bounswe/2021SpringGroup12/issues/109)
->   - **Duration:** 120 mins
->   - **Type of Work:** Milestone#1 Report
+>  - **Task:** Meeting with İhsan to create a general draft for Milestone#1 Report.[Issue#109](https://github.com/bounswe/2021SpringGroup12/issues/109)
+>  - **Duration:** 120 mins
+>  - **Type of Work:** Milestone#1 Report
 
 >- 8.
 >  - **Task:** Meeting for the remaining parts of Project Plan
