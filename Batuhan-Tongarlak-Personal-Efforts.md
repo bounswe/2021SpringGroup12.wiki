@@ -177,3 +177,48 @@
 >  - **Type of Work:** Meeting
 
 
+
+## Week #6 (27.04.2021 - 03.05.2021)
+
+
+>- 1.
+>  - **Task:** Created Sequence diagram 6
+>  - **Duration:** 60 mins
+>  - **Type of Work:** Task
+
+
+>- 2.
+>  - **Task:** Milestone research and writing the main topics to be able to share tasks easily in the meeting
+>  - **Duration:** 1 hour
+>  - **Type of Work:** Organization
+
+>- 3.
+>  - **Task:** Personal table of work
+>  - **Duration:** 20 mins
+>  - **Type of Work:** Task
+
+>- 4.
+>  - **Task:** Meeting for milestone
+>  - **Duration:** 1 hour
+>  - **Type of Work:** Meeting
+
+>- 5.
+>   - **Task:** Finding some ideas about name of the project.
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Thinking 
+
+>- 6.
+>   - **Task:** Improving draft of Milestone#1 Report.[Issue#109](https://github.com/bounswe/2021SpringGroup12/issues/109)
+>   - **Duration:** 40 mins
+>   - **Type of Work:** Milestone#1 Report
+
+>- 7.
+>   - **Task:** Meeting with İhsan to create a general draft for Milestone#1 Report.[Issue#109](https://github.com/bounswe/2021SpringGroup12/issues/109)
+>   - **Duration:** 120 mins
+>   - **Type of Work:** Milestone#1 Report
+
+>- 8.
+>  - **Task:** Meeting for the remaining parts of Project Plan
+>  - **Duration:** 1 hour
+>  - **Type of Work:** Meeting
+
