@@ -6,7 +6,53 @@ Here is what I've done week by week.
 - [Week #4](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-4-13042021---19042021)
 - [Week #5](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-5-20042021---26042021)
 - [Week #6](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-6-27042021---03052021)
+- [Week #7](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-7-04052021---10052021)
 
+
+## Week #7 (04.05.2021 - 10.05.2021)
+
+> - 1.
+>   - **Task:** Writing the "Personal work done" for milestone.
+>   - **Date and Time:** 04.05.2021, 20:00 - 20:30
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Documentation, Milestone
+
+> - 2.
+>   - **Task:** Revising "Evaluation of the Status of Deliverables". [Issue](https://github.com/bounswe/2021SpringGroup12/issues/110)
+>   - **Date and Time:** 07.05.2021, 00:00 - 01:30
+>   - **Duration:** 90 mins
+>   - **Type of Work:** Review, Milestone
+
+> - 3.
+>   - **Task:** Rewriting "Evaluation of Tools and Processes". [Issue](https://github.com/bounswe/2021SpringGroup12/issues/112)
+>   - **Date and Time:** 07.05.2021, 01:30 - 03:00
+>   - **Duration:** 90 mins
+>   - **Type of Work:** Review, Milestone
+
+> - 4.
+>   - **Task:** Merging project table.
+>   - **Date and Time:** 08.05.2021, 00:00 - 01:00
+>   - **Duration:** 60 mins
+>   - **Type of Work:** Milestone, Project plan
+
+> - 5.
+>   - **Task:** Merging project table.
+>   - **Date and Time:** 08.05.2021, 13:00 - 15:00
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Milestone, Project plan
+
+> - 6.
+>   - **Task:** Reviewing the Design and layout of the Milestone Report and giving feedbacks. [Issue](https://github.com/bounswe/2021SpringGroup12/issues/118)
+>   - **Date and Time:** 09.05.2021, 18:30 - 19:00
+>   - **Duration:** 30 mins 
+>   - **Type of Work:** Review, Milestone
+
+>   - Total: 7 hours
+
+### - Related Issues : 
+[#110](https://github.com/bounswe/2021SpringGroup12/issues/110), [#112](https://github.com/bounswe/2021SpringGroup12/issues/112), [#118](https://github.com/bounswe/2021SpringGroup12/issues/118)
+
+### - Summary: 
 
 
 ## Week #6 (27.04.2021 - 03.05.2021)
