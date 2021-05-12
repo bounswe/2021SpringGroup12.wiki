@@ -206,3 +206,49 @@
    - **Type of Work:** Wiki - Documentation
 
  - Total: 8 hours
+
+## Week #6 (26.04 - 03.05)
+
+- 1.
+  - **Task:** Sequence diagram #3, 'Getting token for a group goal', prepared on Draw.io
+  - **Duration:** 1.5 hour
+  - **Type of Work:** Task
+
+- 2.
+  - **Task:** Reviewing Class-Diagrams, other Sequence-Diagrams
+  - **Duration:** 30 mins
+  - **Type of Work:** Organization
+
+- 3.
+  - **Task:** Personal table of work
+  - **Duration:** 15 mins
+  - **Type of Work:** Task
+
+- 4.
+  - **Task:** Attend meeting #9, milestone report task sharing
+  - **Duration:** 1 hour
+  - **Type of Work:** Meeting
+
+- 5.
+  - **Task:** Arranging tasks for Cmpe451 for RAM with Gökay
+  - **Duration:** 2 hours
+  - **Type of Work:** Task, Documentation
+
+- 6.
+
+  - **Task:** Attended Meeting #10
+  - **Duration:** 1 hour
+  - **Type of Work:** Meeting
+
+- Total time: 6 hours
+
+## Week #7 (26.04 - 03.05)
+
+- 1.
+  - **Task:** Assigning RAM tasks with Gökay
+  - **Duration:** 60 mins
+  - **Type of Work:** Task, Documentation
+
+Total time: 1 hour
+
+
