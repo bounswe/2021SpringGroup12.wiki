@@ -310,3 +310,17 @@ Total = ~13 hours
 >   - **Type of Work:** Project Plan Table - Review
 
 >   - Total: ~8 hours
+
+
+## Week #7 (26.04.2021 - 03.05.2021)
+
+- 1.
+  - **Task:** Assigning future tasks, arranging their order and filling the RAM table with Ömer
+  - **Duration:** 60 mins
+  - **Type of Work:** Task, Documentation
+- 2.
+  - **Task:** Milestone review before submission
+  - **Duration:** 10 mins
+  - **Type of Work:** Review
+
+
