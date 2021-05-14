@@ -312,7 +312,7 @@ Total = ~13 hours
 >   - Total: ~8 hours
 
 
-## Week #7 (26.04.2021 - 03.05.2021)
+## Week #7 (03.05.2021 - 09.05.2021)
 
 - 1.
   - **Task:** Assigning future tasks, arranging their order and filling the RAM table with Ömer
