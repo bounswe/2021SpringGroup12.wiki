@@ -249,7 +249,7 @@
 >   - **Type of Work:** Milestone#1 Report
 
 >- 9.
->   - **Task:** Attending Meeting#10.
+>   - **Task:** Attending [Meeting#10](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%2310-(03.05.2021)).
 >   - **Duration:** 45 mins
 >   - **Type of Work:** Meeting 
 
@@ -264,4 +264,40 @@
 >   - **Type of Work:** Arrangement
 
 >   - Total: ~9 hours
+</details>
+<details>
+<summary> Week #7 (04.05.2021 - 10.05.2021) </summary>
+
+***
+>- 1.
+>   - **Task:** Writing personal work for milestone 1.
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Documentation
+
+>- 2.
+>   - **Task:** Milestone report jobs.(adding completed parts, formatting, cover design, creating table of contents etc.)[Issue#109](https://github.com/bounswe/2021SpringGroup12/issues/109)
+>   - **Duration:**  180 mins
+>   - **Type of Work:** Documentation
+
+>- 3.
+>   - **Task:** Learning about logo design tools and trying some logo ideas.
+>   - **Duration:** 120 mins
+>   - **Type of Work:** Design
+
+>- 4.
+>   - **Task:** Updating Milestone Report according to feedbacks.
+>   - **Duration:** 40 mins
+>   - **Type of Work:** Revision 
+
+>- 5.
+>   - **Task:** Meeting with Batuhan to create last revision of Milestone Report.
+>   - **Duration:** 90 mins
+>   - **Type of Work:** Documentation 
+
+> - 6.
+>   - **Task:** Updating [personal effort](https://github.com/bounswe/2021SpringGroup12/wiki/%C4%B0hsan-G%C3%B6kc%C3%BCl-Personal-Effort) page.[Issue#120](https://github.com/bounswe/2021SpringGroup12/issues/120)
+>   - **Duration:** 20 mins
+>   - **Type of Work:** Arrangement
+
+>   - Total: ~8 hours
 </details>
