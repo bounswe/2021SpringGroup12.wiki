@@ -9,6 +9,23 @@ Here is what I've done week by week.
 - [Week #7](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-7-04052021---10052021)
 
 
+## Week #8 -- Spring Break(11.05.2021 - 17.05.2021)
+
+> - 1.
+>   - **Task:** Revising requirements to remove redundancy
+>   - **Date and Time:** 11.05.2021, 00:00 - 02:00
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Documentation, Requirements
+
+>   - Total: 2 hours
+
+### - Related Issues : 
+https://github.com/bounswe/2021SpringGroup12/issues/115
+
+### - Summary: 
+This week was spring break. So, I finally had a chance to revise requirements. I recharged my battery for the rest of the semester.
+
+
 ## Week #7 (04.05.2021 - 10.05.2021)
 
 > - 1.
