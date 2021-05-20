@@ -132,3 +132,37 @@
 >   - **Task:** Sequence Diagram For User Search and Follow a User
 >   - **Duration:** 90 mins
 >   - **Type of Work:** Sequence Diagram Design.
+
+# Week #6 (27.04.2021-03.05.2021)
+
+> - 1. 
+>   - **Task:** Reviewing Other Class Diagrams
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Review.
+
+> - 2. 
+>   - **Task:** Attended Milestone #1 Meeting, Task Sharing
+>   - **Duration:** 60 mins
+>   - **Type of Work:** Meeting.
+
+> - 3. 
+>   - **Task:** Personal Work Table
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Milestone.
+
+> - 4. 
+>   - **Task:** Wrote 'Evalution of Status of the Deliverables'
+>   - **Duration:** 90 mins
+>   - **Type of Work:** Milestone
+
+> - 5. 
+>   - **Task:** Attended Meeting #10
+>   - **Duration:** 60 mins
+>   - **Type of Work:** Milestone Meeting.
+
+# Week #7 (04.05.2021 - 11.05.2021)
+
+> - 1. 
+>   - **Task:** Planning the Future Events For the Next Semester For Milestone
+>   - **Duration:** 120 mins
+>   - **Type of Work:** Milestone Report Future Planning.
