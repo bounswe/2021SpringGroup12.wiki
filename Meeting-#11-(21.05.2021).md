@@ -7,7 +7,7 @@
 - [x] Berk
 - [x] Refika
 - [x] Batuhan
-- [x] Burakcan
+- [] Burakcan
 - [x] İhsan 
 - [x] Gökay
 - [x] Ömer
