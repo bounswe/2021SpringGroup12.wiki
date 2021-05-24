@@ -7,7 +7,65 @@ Here is what I've done week by week.
 - [Week #5](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-5-20042021---26042021)
 - [Week #6](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-6-27042021---03052021)
 - [Week #7](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-7-04052021---10052021)
+- [Week #8](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-8----spring-break11052021---17052021)
+- [Week #9](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-9-18052021---24052021)
 
+## Week #9 (18.05.2021 - 24.05.2021)
+
+> - 1.
+>   - **Task:** Attended git Ps.
+>   - **Date and Time:** 21.05.2021 15:00 - 16:30
+>   - **Duration:** 90 mins
+>   - **Type of Work:** Lecture 
+
+> - 2.
+>   - **Task:** Attended [meeting #11][meeting11]. I was late, just reached to the conclusion part.
+>   - **Date and Time:** 21.05.2021 22:30 - 22:45
+>   - **Duration:** 15 mins
+>   - **Type of Work:** Meeting
+
+> - 3.
+>   - **Task:** Research the stuff mentioned in [meeting #11][meeting11]
+>   - **Date and Time:** 22.05.2021 12:00 - 15:00
+>   - **Duration:** 180 mins
+>   - **Type of Work:** Research - study
+
+> - 4.
+>   - **Task:** Attended [meeting #12][meeting12]
+>   - **Date and Time:** 23.05.2021 21:30 - 22:15
+>   - **Duration:** 45 mins
+>   - **Type of Work:** Meeting
+
+> - 5.
+>   - **Task:** Attended git Ps.
+>   - **Date and Time:** 24.05.2021 11:00 - 12:00
+>   - **Duration:** 60 mins
+>   - **Type of Work:** Lecture 
+
+> - 6.
+>   - **Task:** Wrote base code for practice-app and created pull request. [#122](https://github.com/bounswe/2021SpringGroup12/issues/122) - [#123](https://github.com/bounswe/2021SpringGroup12/pull/123)
+>   - **Date and Time:** 24.05.2021 12:30 - 15:00
+>   - **Duration:** 150 mins
+>   - **Type of Work:** Coding - practice-app
+
+> - 7.
+>   - **Task:** Documenting meeting [11][meeting11]-[12][meeting12] notes and uploading to Wiki page.
+>   - **Date and Time:** 24.05.2021 15:30 - 16:00
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Meeting - documentation
+
+> - 8.
+>   - **Task:** Wrote [documentation of /books/ endpoint](https://github.com/bounswe/2021SpringGroup12/wiki/Practice-app-Documentation#1-get-books) of practice-app. [#123](https://github.com/bounswe/2021SpringGroup12/pull/123)
+>   - **Date and Time:** 24.05.2021 17:00 - 17:30
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Documentation - practice-app
+
+>   - Total: 11.5 hours
+
+### - Related Issues and Pulls: 
+[#122](https://github.com/bounswe/2021SpringGroup12/issues/122), [#123](https://github.com/bounswe/2021SpringGroup12/pull/123)
+### - Summary: 
+Finally we are coding 🎉. I am very happy to code first endpoint of our practice-app and experience working on Github as a team( branching-pushing-etc). Hope this will be beginning of something beatiful. 
 
 ## Week #8 -- Spring Break(11.05.2021 - 17.05.2021)
 
@@ -20,11 +78,11 @@ Here is what I've done week by week.
 >   - Total: 2 hours
 
 ### - Related Issues : 
-https://github.com/bounswe/2021SpringGroup12/issues/115
+[#115](https://github.com/bounswe/2021SpringGroup12/issues/115)
 
 ### - Summary: 
-This week was spring break. So, I finally had a chance to revise requirements. I recharged my battery for the rest of the semester.
 
+### - References:
 
 ## Week #7 (04.05.2021 - 10.05.2021)
 
@@ -582,4 +640,6 @@ I was expecting much work this week to be honest. Fortunately that was not the c
 [Customer2]: https://github.com/bounswe/2021SpringGroup12/wiki/Customer-Meeting-%232
 [Meeting8]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%238-(25.04.2021)
 [Meeting9]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%239-(01.05.2021)
-
+[Meeting10]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%2310-(03.05.2021)
+[meeting11]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%2311-(21.05.2021)
+[meeting12]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%2312-(23.05.2021)
