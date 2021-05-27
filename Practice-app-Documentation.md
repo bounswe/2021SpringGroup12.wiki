@@ -3,23 +3,23 @@
   * #### Definition:
     * Users can get the information of the books of an author. Information includes review url, publication date, summary, isbn numbers, etc. 
     * [NYTimes API](https://developer.nytimes.com/apis) is used to get data. Then those data stored in our database for further reference.
-  #### Query Parameters
-  * name : Put space between words. Some examples:
-    * stephen King 👍🏼 
-    * Stephen king 👍🏼 
-    * stephen king 👍🏼 
-    * Stephen King 👍🏼 
-    * stephenking 👎🏼 
-    * yuval noah harari 👍🏼 
-    * victorh ugo 👎🏼 
+  * #### Query Parameters
+    * name : Put space between words. Some examples:
+      * stephen King 👍🏼 
+      * Stephen king 👍🏼 
+      * stephen king 👍🏼 
+      * Stephen King 👍🏼 
+      * stephenking 👎🏼 
+      * yuval noah harari 👍🏼 
+      * victorh ugo 👎🏼 
 
     * no_copyright: This is optional. You may not want to see the long copyright text. You can set this to 1 in that case.
     * max_results : This is optional. You may want to limit the number of books you want to get, this comes handy if that's the case.
-    ####  Example Usages: 
+  * ####  Example Usages: 
     * http://127.0.0.1:5000/books/?name=stephen%20king&max_results=1&no_copyright=1
     * http://127.0.0.1:5000/books/?name=yuval%20noah%20harari&max_results=5
     * http://127.0.0.1:5000/books/?name=yuval%20noah%20harari
-    ####  Example Return:
+  * ####  Example Return:
     * `{
         "books": [
             {
@@ -81,11 +81,11 @@
     }`
 
 * ### [POST] 
-* #### Definition:
+  * #### Definition:
     * Users can post the information of the books. Information includes title, author, review url, publication date, summary, isbn numbers, etc. 
     * Title and author must be supplied! Other fields are optional.
 
-  #### Request Body
+  * #### Request Body
     * book_title:           string,
     * book_author:          string
     * url:                  string
@@ -94,7 +94,7 @@
     * uuid:                 string,
     * uri:                  string,
     * isbn13:               list of strings
-  ####  Example Usages: 
+  * ####  Example Usages: 
     * `POST /books/ HTTP/1.1`
 `Host: 127.0.0.1:5000`
 `Content-Type: application/json`
@@ -107,3 +107,5 @@
         `"485"`
     `]`
 `}`
+  * ####  Example Return:
+    * `Book added succesfully!`
