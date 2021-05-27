@@ -225,4 +225,34 @@
 ## Week #7 (04.05.2021 - 10.05.2021)
 
 
+>- 1.
+>   - **Task:** Writing personal work for milestone 1.
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Documentation
+
+>- 2.
+>   - **Task:** Milestone report jobs.(adding completed parts, formatting, cover design, creating table of contents etc.)[Issue#109](https://github.com/bounswe/2021SpringGroup12/issues/109)
+>   - **Duration:**  180 mins
+>   - **Type of Work:** Documentation
+
+>- 3.
+>  - **Task:** Creating the "Personal work done" table. [Personal Works for Milestone](https://github.com/bounswe/2021SpringGroup12/wiki/Personal-Works-for-Milestone1)
+>  - **Duration:** 60 mins
+>  - **Type of Work:** Task
+
+>- 4.
+>   - **Task:** Updating Milestone Report according to feedbacks.
+>   - **Duration:** 40 mins
+>   - **Type of Work:** Revision 
+
+>- 5.
+>   - **Task:** Meeting with İhsan to create last revision of Milestone Report.
+>   - **Duration:** 90 mins
+>   - **Type of Work:** Documentation 
+
+>- 6.
+>  - **Task:** Uploading the Milestone Report
+>  - **Duration:** 15 mins
+>  - **Type of Work:** Task
+
 
