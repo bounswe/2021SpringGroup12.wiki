@@ -169,7 +169,15 @@
 
 # Week #8 (12.05.2021 - 19.05.2021)
 
-# Week #8 (20.05.2021 - 27.05.2021)
+# Week #9 (20.05.2021 - 27.05.2021)
+
+
+> - 1. 
+>   - **Task:** Meeting about API Implementation
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Meeting.
+
+# Week #10 (28.05.2021 - 04.06.2021)
 
 
 > - 1. 
