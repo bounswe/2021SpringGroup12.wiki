@@ -118,7 +118,7 @@
     * Users can get the information of the daily currency exchange rate. Information includes date, currencies, exchange rate, calculated amount of given money.
     * [exchangerate.host API](https://exchangerate.host/#/) is used to get data. Then the data stored in our database for further reference.
   * #### Query Parameters
-    * from :  Default is EUR. If you enter a non-existing it uses EUR data
+    * from :  Default is EUR. If you enter a non-existing currency it uses EUR data
       * USD 👍🏼 
       * EUR 👍🏼 
       * TRY 👍🏼 
