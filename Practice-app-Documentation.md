@@ -109,3 +109,80 @@
 `}`
   * ####  Example Return:
     * `Book added succesfully!`
+
+
+
+## 2: /convert/
+* ### [GET] 
+  * #### Definition:
+    * Users can get the information of the daily currency exchange rate. Information includes date, currencies, exchange rate, isbn numbers, etc. 
+    * [exchangerate.host API](https://exchangerate.host/#/) is used to get data. Then the data stored in our database for further reference.
+  * #### Query Parameters
+    * from :  Default is EUR. If you enter a non-existing it uses EUR data
+      * USD 👍🏼 
+      * EUR 👍🏼 
+      * TRY 👍🏼 
+      * BTC 👍🏼 
+
+    * to: Must be given correctly.
+    * amount : This is optional. You may want to calculate the amount of your money in other currency.
+  * ####  Example Usages: 
+    * http://127.0.0.1:5000/convert/?from=USD&to=TRY&amount=5
+    * http://127.0.0.1:5000/convert/?from=USD&to=TRY
+    * http://127.0.0.1:5000/convert/?from=EUR&to=USD
+  * ####  Example Return:
+    * `{
+    "date": "2021-05-28",
+    "info": {
+        "rate": 8.50186
+    },
+    "query": {
+        "amount": 1,
+        "from": "USD",
+        "to": "TRY"
+    },
+    "result": 42.5093,
+    "success": true
+}`
+    * `{
+    "date": "2021-05-28",
+    "info": {
+        "rate": 8.50186
+    },
+    "query": {
+        "amount": 1,
+        "from": "USD",
+        "to": "TRY"
+    },
+    "result": 8.50186,
+    "success": true
+}`
+    * '{
+    "date": "2021-05-28",
+    "info": {
+        "rate": 1.21882
+    },
+    "query": {
+        "amount": 1,
+        "from": "EUR",
+        "to": "USD"
+    },
+    "result": 1.21882,
+    "success": true
+}'
+
+* ### [POST] 
+  * #### Definition:
+    * Users can post a exchange rate value for a specific date for two currencies.
+    * Date, rate and two currency name must be given.
+
+  * #### Request Body
+    * date:           string,
+    * from:           string,
+    * to:             string,
+    * rate:           float
+
+  * ####  Example Usages: 
+    * ``
+  * ####  Example Return:
+    * ``
