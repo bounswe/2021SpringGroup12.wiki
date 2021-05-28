@@ -183,6 +183,17 @@
     * rate:           float
 
   * ####  Example Usages: 
-    * ``
+    *   POST /convert/ HTTP/1.1
+Host: 127.0.0.1:5000
+Content-Type: application/json
+Content-Length: 86
+
+{
+    "from": "USD",
+    "to":   "TRY",
+    "date": "2016-01-09",
+    "rate": 3.2
+} 
+
   * ####  Example Return:
-    * ``
+    * `You have successfully inserted your data to db`
