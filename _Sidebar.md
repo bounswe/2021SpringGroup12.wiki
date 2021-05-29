@@ -45,6 +45,7 @@
 * [Meeting #10][meeting10]
 * [Meeting #11][meeting11]
 * [Meeting #12][meeting12]
+* [Meeting #13][meeting13]
 
 [meetingtemplate]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-Template
 [meeting1]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%231-(26.03.2021)
@@ -61,6 +62,7 @@
 [meeting10]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%2310-(03.05.2021)
 [meeting11]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%2311-(21.05.2021)
 [meeting12]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%2312-(23.05.2021)
+[meeting13]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%2313-(28.05.2021)
 
 # Personal Efforts
 * [Refika Kalyoncu][refikaeffort]
