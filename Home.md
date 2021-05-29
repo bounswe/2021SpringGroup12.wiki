@@ -11,10 +11,11 @@ You can reach all the pages via sidebar as well. <br>
 * [**Ömer Yılmaz**][omer] - [Personal Effort][omereffort]
 * [**İhsan Gökcül**][ihsan] - [Personal Effort][ihsaneffort]
 * [**Gökay Yıldız**][gokay] - [Personal Effort][gokayeffort]
-* [**Doğukan Türksoy**][dogukan] - [Personal Effort][dogukaneffort]
 * [**Burakcan Kazım Yeşil**][burakcan] - [Personal Effort][burakcaneffort]
 * [**Batuhan Tongarlak**][batu] - [Personal Effort][batueffort]
 * [**Kürşat Talha Berk Yamanoğlu**][berk] - [Personal Effort][berkeffort]
+### Old Members
+* [**Doğukan Türksoy**][dogukan] - [Personal Effort][dogukaneffort]
 
 [refika]: https://github.com/bounswe/2021SpringGroup12/wiki/Refika-Kalyoncu
 [veyis]: https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut
