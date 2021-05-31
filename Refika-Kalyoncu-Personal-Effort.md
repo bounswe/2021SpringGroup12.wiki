@@ -523,7 +523,11 @@ My weekly efforts are given below.
   - **Duration:** 30 mins
   - **Type of Work:** Review
 
+- 4.
 
+  - **Task:** Meeting with Veyis to discuss backend practices.
+  - **Duration:** 30 mins
+  - **Type of Work:** Meeting
 
 
 
