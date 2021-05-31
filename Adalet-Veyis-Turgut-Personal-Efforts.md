@@ -9,11 +9,83 @@ Here is what I've done week by week.
 - [Week #7](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-7-04052021---10052021)
 - [Week #8](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-8----spring-break11052021---17052021)
 - [Week #9](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-9-18052021---24052021)
+- [Week #10](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts/_edit#week-10-25052021---31052021)
+
+## Week #10 (25.05.2021 - 31.05.2021)
+
+> - 1.
+>   - **Task:** Worked on post /books endpoint, added database support.
+>   - **Date and Time:** 27.05.2021, 12:30 - 15:30
+>   - **Duration:** 3 hours
+>   - **Type of Work:**  Coding
+
+> - 2.
+>   - **Task:** Attended Docker PS.
+>   - **Date and Time:** 28.05.2021, 15:00 - 16:00
+>   - **Duration:** 60 mins
+>   - **Type of Work:** Lecture 
+
+> - 3.
+>   - **Task:** Meeting with İhsan to discuss backend practices.
+>   - **Date and Time:** 28.05.2021,19:00 - 19:30
+>   - **Duration:** 30 mins
+>   - **Type of Work:**  Meeting
+
+> - 4.
+>   - **Task:** Meeting with Refika to discuss backend practices.
+>   - **Date and Time:** 28.05.2021, 19:30 - 20:00
+>   - **Duration:** 30 mins
+>   - **Type of Work:**  Meeting
+
+> - 5.
+>   - **Task:** Attended [group meeting #13][meeting13].
+>   - **Date and Time:** 28.05.2021, 21:30 - 22:00
+>   - **Duration:** 30 mins
+>   - **Type of Work:**  Meeting
+
+> - 6.
+>   - **Task:** Reviewing Refika's and İhsan's pull requests.
+>   - **Date and Time:** 29.05.2021, 11:00 - 11:40
+>   - **Duration:** 40 mins
+>   - **Type of Work:**  Code review 
+
+> - 7.
+>   - **Task:** Uploading [meeting #13 notes][meeting13].
+>   - **Date and Time:** 29.05.2021, 11:45 - 12:00
+>   - **Duration:** 15 mins
+>   - **Type of Work:**  Documentation
+
+> - 8.
+>   - **Task:** Reviewing and testing Berk's and Gökay's pull request.
+>   - **Date and Time:** 30.05.2021, 13:00 - 13:30
+>   - **Duration:** 30 mins
+>   - **Type of Work:**  Code review 
+
+> - 9.
+>   - **Task:** Reviewing Batuhan's and Ömer's pull request.
+>   - **Date and Time:** 30.05.2021 22:00 - 22:30
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Code review 
+
+> - 10.
+>   - **Task:** Organized my endpoints, divided code into different functions. [Pull request](https://github.com/bounswe/2021SpringGroup12/pull/138)
+>   - **Date and Time:** 31.05.2021, 20:00 - 21:00
+>   - **Duration:** 60 mins
+>   - **Type of Work:** Coding
+
+>   - Total: 8.5 hours
+
+### - Related Issues and Pulls: 
+[#135](https://github.com/bounswe/2021SpringGroup12/issues/135), [#138](https://github.com/bounswe/2021SpringGroup12/pull/138)
+
+### - Summary: 
+Continued on backend, modularized code, held meetings with members to highlight key points, need to start frontend immediately.
+
 
 ## Week #9 (18.05.2021 - 24.05.2021)
 
 > - 1.
->   - **Task:** Attended git Ps.
+>   - **Task:** Attended git PS.
 >   - **Date and Time:** 21.05.2021 15:00 - 16:30
 >   - **Duration:** 90 mins
 >   - **Type of Work:** Lecture 
@@ -643,3 +715,4 @@ I was expecting much work this week to be honest. Fortunately that was not the c
 [Meeting10]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%2310-(03.05.2021)
 [meeting11]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%2311-(21.05.2021)
 [meeting12]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%2312-(23.05.2021)
+[meeting13]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%2313-(28.05.2021)
