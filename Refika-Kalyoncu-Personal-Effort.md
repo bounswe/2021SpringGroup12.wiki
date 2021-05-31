@@ -16,6 +16,60 @@ My weekly efforts are given below.
   - **Duration:** 30 mins
   - **Type of Work:** Organizing
 
+## Week #8 (17.05.2021- 24.05.2021)
+
+- 1.
+
+  - **Task:** Meeting #11 (21.05.2021)
+  - **Duration:** 45 mins
+  - **Type of Work:** Meeting
+
+- 2.
+
+  - **Task:** Research about http request,Postman,Flask framework,restful-api
+  - **Duration:** 1 hour 30 mins
+  - **Type of Work:** Task
+
+- 3.
+
+  - **Task:** Meeting #12 (23.05.2021)
+  - **Duration:** 45 mins
+  - **Type of Work:** Meeting
+
+- 4.
+
+  - **Task:** Finding an appropriate API and undertanding how it works
+  - **Duration:** 30 mins
+  - **Type of Work:** Task
+
+
+## Week #9 (24.05.2021- 31.05.2021)
+
+- 1.
+
+  - **Task:** Meeting #13 (28.05.2021)
+  - **Duration:** 30 mins
+  - **Type of Work:** Organization
+
+- 2.
+
+  - **Task:** Preparing the get and Post method for Movie Review
+  - **Duration:** 3 hours
+  - **Type of Work:** Task
+
+- 3.
+
+  - **Task:** Reading reviews and changing the code according to them
+  - **Duration:** 30 mins
+  - **Type of Work:** Task
+
+- 4.
+
+  - **Task:** Reviewing the Post and get method of Veyis, also the mapper and the tables in createtable.sql tables
+  - **Duration:** 30 mins
+  - **Type of Work:** Review
+
+
 - 4. 
   - **Task:** Repository research: Scikit-Learn and .NET
   
