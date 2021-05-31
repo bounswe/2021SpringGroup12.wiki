@@ -13,10 +13,9 @@
       * yuval noah harari 👍🏼 
       * victorh ugo 👎🏼 
 
-    * no_copyright: This is optional. You may not want to see the long copyright text. You can set this to 1 in that case.
     * max_results : This is optional. You may want to limit the number of books you want to get, this comes handy if that's the case.
   * ####  Example Usages: 
-    * http://127.0.0.1:5000/books/?name=stephen%20king&max_results=1&no_copyright=1
+    * http://127.0.0.1:5000/books/?name=stephen%20king&max_results=1
     * http://127.0.0.1:5000/books/?name=yuval%20noah%20harari&max_results=5
     * http://127.0.0.1:5000/books/?name=yuval%20noah%20harari
   * ####  Example Return:
@@ -46,7 +45,6 @@
                 "uuid": "00000000-0000-0000-0000-000000000000"
             }
         ],
-        "copyright": "",
         "num_results": 1
     }`
     * `{
@@ -76,7 +74,6 @@
                 "uuid": "00000000-0000-0000-0000-000000000000"
             }
         ],
-        "copyright": "Copyright (c) 2021 The New York Times Company.  All Rights Reserved.",
         "num_results": 2
     }`
 
