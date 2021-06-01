@@ -301,3 +301,13 @@
 
 >   - Total: ~8 hours
 </details>
+<details>
+<summary> Week #8 (11.05.2021 - 17.05.2021) </summary>
+
+***
+>- 1.
+>   - **Task:** Review the latest updates of requirements. [Issue#115](https://github.com/bounswe/2021SpringGroup12/issues/115)
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Review
+
+</details>
