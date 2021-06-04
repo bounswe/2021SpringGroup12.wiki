@@ -14,10 +14,11 @@
 * [Ömer Yılmaz][omer]
 * [İhsan Gökcül][ihsan]
 * [Gökay Yıldız][gokay]
-* [Doğukan Türksoy][dogukan]
 * [Burakcan Kazım Yeşil][burakcan]
 * [Batuhan Tongarlak][batu]
 * [Kürşat Talha Berk Yamanoğlu][berk]
+# Old Members
+* [Doğukan Türksoy][dogukan]
 
 [refika]: https://github.com/bounswe/2021SpringGroup12/wiki/Refika-Kalyoncu
 [veyis]: https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut
