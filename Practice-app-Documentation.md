@@ -210,3 +210,59 @@ Content-Length: 86
 
   * ####  Example Return:
     * `You have successfully inserted your data to db`
+
+## 3: /name_information
+
+<details> <summary> [GET] </summary> 
+
+
+  * #### Definition:
+    * Users can get the average age for given name and country fields. The resulting information is the combination of data acquired from agify.io and 
+application database.
+    * [Agify API](https://agify.io) is used to get data.
+  * #### Query Parameters
+    * name : String field with UTF-8
+    * country : This is optional. 
+The data acquired from the agify api is using "ISO 3166-1 alpha-2" protocol for country codes. 
+The data acquired from the database is what users saved so it can be anything.
+  * ####  Example Usages: 
+    * http://127.0.0.1:5000/name_information?name=berk&country=TR
+    * http://127.0.0.1:5000/name_information?name=berk&country=turkey (only uses information from database)
+    * http://127.0.0.1:5000/name_information?name=berk
+  * ####  Example Return:
+    * `{
+        "name": "berk",
+        "age": 32,
+        "count": 12339,
+        "country": "TR"
+    }`
+    * `{
+        "name": "berk",
+        "age": 27,
+        "count": 16000
+    }`
+
+</details>
+
+<details> <summary> [POST]  </summary> 
+
+  * #### Definition:
+    * Users can save new name information to the database to be included later querries. 
+    * All fields denoted below are required.
+
+  * #### Request Body
+    * name:           string
+    * age:            int
+    * country:        string
+  * ####  Example Body: 
+    * `{`
+    `"name": "talha",`
+    `"age": 23,`
+    `"country": "Turkey"`
+`}`
+  * ####  Example Return:
+    * "Your name information has been added to database!", status=200 (Success)
+    * "Your information couldnt be saved! Please try again later!", status=403  (Possible DB connection error)
+    * "Please provide correct information in body as json", status=400  (Bad Request)
+
+</details>
