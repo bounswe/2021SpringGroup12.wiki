@@ -18,11 +18,12 @@
 
     * max_results : This is optional. You may want to limit the number of books you want to get, this comes handy if that's the case.
   * ####  Example Usages: 
-    * http://127.0.0.1:5000/books/?name=stephen%20king&max_results=1
-    * http://127.0.0.1:5000/books/?name=yuval%20noah%20harari&max_results=5
-    * http://127.0.0.1:5000/books/?name=yuval%20noah%20harari
+    * `http://127.0.0.1:5000/books/?name=stephen%20king&max_results=1`
+    * `http://127.0.0.1:5000/books/?name=yuval%20noah%20harari&max_results=5`
+    * `http://127.0.0.1:5000/books/?name=yuval%20noah%20harari`
   * ####  Example Return:
-    * `{
+    * ```http
+      {
         "books": [
             {
                 "book_author": "Stephen King",
@@ -49,8 +50,10 @@
             }
         ],
         "num_results": 1
-    }`
-    * `{
+       }
+       ```
+    *  ```http
+       {
         "books": [
             {
                 "book_author": "Yuval Noah Harari",
@@ -78,7 +81,8 @@
             }
         ],
         "num_results": 2
-    }`
+       }
+       ```
 * ### Screenshots:
   * ![Screenshot from 2021-06-06 13-44-03](https://user-images.githubusercontent.com/47869761/120922125-1273ac80-c6d0-11eb-8c09-e4bfe053f9a6.png)
   * ![Screenshot from 2021-06-06 13-44-43](https://user-images.githubusercontent.com/47869761/120922127-130c4300-c6d0-11eb-803b-14c1ae468eea.png)
@@ -103,18 +107,21 @@
     * uri:                  string,
     * isbn13:               list of strings
   * ####  Example Usages: 
-    * `POST /books/ HTTP/1.1`
-`Host: 127.0.0.1:5000`
-`Content-Type: application/json`
-`Content-Length: 127`
-`{`
-    `"book_title": "50 Soruda Yapay Zeka",`
-    `"book_author": "Cem Say",`
-    `"isbn13": [`
-        `"1234",`
-        `"485"`
-    `]`
-`}`
+    * ```http
+        POST /books/ HTTP/1.1
+        Host: 127.0.0.1:5000
+        Content-Type: application/json
+        Content-Length: 127
+        {
+            "book_title": "50 Soruda Yapay Zeka",
+            "book_author": "Cem Say",
+            "isbn13": [
+                "1234",
+                "485"
+            ]
+        }
+      ```
+
   * ####  Example Return:
     * `Book added succesfully!`
 ### Screenshots
