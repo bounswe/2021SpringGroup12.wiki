@@ -121,7 +121,66 @@
             ]
         }
       ```
+    * ```javascript
+        var axios = require('axios');
+        var data = JSON.stringify({
+          "url": "",
+          "publication_dt": "2018-10-13",
+          "byline": "",
+          "book_title": "50 Soruda Yapay Zeka",
+          "book_author": "Cem Say",
+          "summary": "",
+          "uuid": "00000000-0000-0000-0000-000000000000",
+          "uri": "nyt://book/00000000-0000-0000-0000-000000000000",
+          "isbn13": [
+            "9786055888589"
+          ]
+        });
 
+        var config = {
+          method: 'post',
+          url: 'http://127.0.0.1:5000/books/',
+          headers: { 
+            'Content-Type': 'application/json'
+          },
+          data : data
+        };
+
+        axios(config)
+        .then(function (response) {
+          console.log(JSON.stringify(response.data));
+        })
+        .catch(function (error) {
+          console.log(error);
+        });
+      ```
+    * ```python
+          import requests
+          import json
+
+          url = "http://127.0.0.1:5000/books/"
+
+          payload = json.dumps({
+            "url": "",
+            "publication_dt": "2018-10-13",
+            "byline": "",
+            "book_title": "50 Soruda Yapay Zeka",
+            "book_author": "Cem Say",
+            "summary": "",
+            "uuid": "00000000-0000-0000-0000-000000000000",
+            "uri": "nyt://book/00000000-0000-0000-0000-000000000000",
+            "isbn13": [
+              "9786055888589"
+            ]
+          })
+          headers = {
+            'Content-Type': 'application/json'
+          }
+
+          response = requests.request("POST", url, headers=headers, data=payload)
+
+          print(response.text)
+      ```
   * ####  Example Return:
     * `Book added succesfully!`
 ### Screenshots
