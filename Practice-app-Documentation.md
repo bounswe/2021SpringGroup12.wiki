@@ -1,5 +1,8 @@
 ## 1: /books/
-* ### [GET] 
+
+<details> <summary> [GET] </summary> 
+
+
   * #### Definition:
     * Users can get the information of the books of an author. Information includes review url, publication date, summary, isbn numbers, etc. 
     * [NYTimes API](https://developer.nytimes.com/apis) is used to get data. Then those data stored in our database for further reference.
@@ -76,8 +79,16 @@
         ],
         "num_results": 2
     }`
+* ### Screenshots:
+  * ![Screenshot from 2021-06-06 13-44-03](https://user-images.githubusercontent.com/47869761/120922125-1273ac80-c6d0-11eb-8c09-e4bfe053f9a6.png)
+  * ![Screenshot from 2021-06-06 13-44-43](https://user-images.githubusercontent.com/47869761/120922127-130c4300-c6d0-11eb-803b-14c1ae468eea.png)
+ 
 
-* ### [POST] 
+
+</details>
+
+<details> <summary> [POST]  </summary> 
+
   * #### Definition:
     * Users can post the information of the books. Information includes title, author, review url, publication date, summary, isbn numbers, etc. 
     * Title and author must be supplied! Other fields are optional.
@@ -106,7 +117,12 @@
 `}`
   * ####  Example Return:
     * `Book added succesfully!`
+### Screenshots
+  * ![Screenshot from 2021-06-06 13-56-34](https://user-images.githubusercontent.com/47869761/120922130-13a4d980-c6d0-11eb-8bf0-db947c1f4383.png)
+  * ![Screenshot from 2021-06-06 13-55-04](https://user-images.githubusercontent.com/47869761/120922128-13a4d980-c6d0-11eb-8121-0e7432577a22.png)
 
+
+</details>
 
 
 ## 2: /convert/
