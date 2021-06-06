@@ -21,6 +21,22 @@
     * `http://127.0.0.1:5000/books/?name=stephen%20king&max_results=1`
     * `http://127.0.0.1:5000/books/?name=yuval%20noah%20harari&max_results=5`
     * `http://127.0.0.1:5000/books/?name=yuval%20noah%20harari`
+    * ```javascript
+          var axios = require('axios');
+          var config = {
+            method: 'get',
+            url: 'http://127.0.0.1:5000/books/?name=stephen king',
+            headers: { }
+          };
+
+          axios(config)
+          .then(function (response) {
+            console.log(JSON.stringify(response.data));
+          })
+          .catch(function (error) {
+            console.log(error);
+          });
+       ```
   * ####  Example Return:
     * ```http
       {
