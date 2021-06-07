@@ -6,7 +6,6 @@
 - [x] Veyis
 - [x] Berk
 - [x] Refika
-- [x] Doğukan 
 - [x] Batuhan
 - [x] Burakcan
 - [x]  İhsan 
