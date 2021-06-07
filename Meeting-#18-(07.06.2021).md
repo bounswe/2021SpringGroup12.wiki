@@ -1,7 +1,7 @@
 # Details
 * Location: Discord
-* Date: 
-* Time: 
+* Date: 07.06.21
+* Time: 21.30-23.15
 #### Attendees 
 - [x] Veyis
 - [ ] Berk
