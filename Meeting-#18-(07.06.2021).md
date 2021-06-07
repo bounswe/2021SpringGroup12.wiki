@@ -25,7 +25,7 @@
 * detailed read.me will be prepared by veyis 
 * List and status of deliverables will be done by Refika 
 * evaluation tools and processes will be done by gökay
-* **Practice-app:***
+* **Practice-app:**
 * each member will push what they did
 * Burakcan will prepare dockerizing document for the frontend part 
 
