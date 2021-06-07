@@ -530,6 +530,103 @@ My weekly efforts are given below.
   - **Type of Work:** Meeting
 
 
+## Week #10 (01.06.2021- 07.06.2021)
+
+- 1.
+
+  - **Task:** Meeting #14 01.06
+  - **Duration:** 1 hour
+  - **Type of Work:** Meeting
+
+- 2.
+
+  - **Task:** Taking and uploading meeting notes Meeting#14
+  - **Duration:** 20 minutes
+  - **Type of Work:** Meeting
+
+- 3.
+
+  - **Task:** Meeting #15 (with Suzan üsküdarlı) 03.06
+  - **Duration:** 1 hour
+  - **Type of Work:** Meeting
+
+- 4.
+
+  - **Task:** Taking and uploading meeting notes Meeting#15
+  - **Duration:** 20 minutes
+  - **Type of Work:** Meeting
+
+- 5.
+
+  - **Task:** Meeting #16 (with Suzan üsküdarlı and Emre Bilgili)
+  - **Duration:** 1 hour
+  - **Type of Work:** Meeting
+
+- 6.
+
+  - **Task:** Taking and uploading meeting notes Meeting#16
+  - **Duration:** 20 minutes
+  - **Type of Work:** Meeting
+
+- 7.
+
+  - **Task:** Frontend Part of the code: Trying to make a table using html and css
+  - **Duration:** 2 hours
+  - **Type of Work:** task
+
+- 8.
+
+  - **Task:** Frontend Part of the code: Converting the html files into .vue files and handeling the errors abut connecting backend to frontend
+  - **Duration:** 2 hours
+  - **Type of Work:** task
+
+- 9.
+
+  - **Task:** Meeting #17
+  - **Duration:** 1 hour
+  - **Type of Work:** Meeting
+
+- 10.
+
+  - **Task:** Taking and uploading meeting notes Meeting#17
+  - **Duration:** 20 minutes
+  - **Type of Work:** Meeting
+
+- 11.
+
+  - **Task:** Reaaranging the post and get methods creating new routes.
+  - **Duration:** 2 Hours
+  - **Type of Work:** Task
+
+- 12.
+
+  - **Task:** List of status of deliverables
+  - **Duration:** 20 minutes
+  - **Type of Work:** Task
+
+- 13.
+
+  - **Task:** Preparing Unit tests and handeling the errors
+  - **Duration:** 2 hours
+  - **Type of Work:** Task
+
+- 14.
+
+  - **Task:** Searching, learning and Downloading Docker
+  - **Duration:** 1 hour
+  - **Type of Work:** Task
+
+- 15.
+
+  - **Task:** Meeting #18
+  - **Duration:** 1 hour 40 minutes
+  - **Type of Work:** Meeting
+
+- 16.
+
+  - **Task:** Taking and uploading meeting notes Meeting#18
+  - **Duration:** 20 minutes
+  - **Type of Work:** Meeting
 
 
 
