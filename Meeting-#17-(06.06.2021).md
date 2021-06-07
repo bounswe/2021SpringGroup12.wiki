@@ -10,7 +10,7 @@
 - [ ] Burakcan
 - [ ]  İhsan 
 - [ ]  Gökay
-- [ ] Ömer
+- [x] Ömer
 # Agenda
 * Test cases 
 * Individual Reports
