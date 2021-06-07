@@ -118,7 +118,7 @@ Worked out how to run testcases but not applications fails to run. Worked on it,
 [#140](https://github.com/bounswe/2021SpringGroup12/issues/140), [#155](https://github.com/bounswe/2021SpringGroup12/pull/155), [#156](https://github.com/bounswe/2021SpringGroup12/pull/156), [pull](https://github.com/bounswe/2021SpringGroup12/pull/158)
 
 ### - Summary: 
-I never studied this much in "any" part of my life. 09:00 - 24:00 constant on PC, coding, meeting, reviewing, writing reports, studying. I am pretty sure Elon Musk works lesser than me. Anyways, I finished frontend and unittests. Dockerized the app on my local, then deployed it on AWS. Other could ran it on "http://3.67.99.78:5000/". Now server is down probably. Only dockerized backend, we will dockerize frontend too. Individual report is taking hell of a time. Hope there will be an extension. We should merge branches and finish the coding phase immediately. 
+I never studied this much in "any" part of my life. 09:00 - 24:00 constant on PC, coding, meeting, reviewing, writing reports, studying. I am pretty sure Elon Musk works lesser than me. Anyways, I finished frontend and unittests. Dockerized the app on my local, then deployed it on AWS. Others could ran it on "http://3.67.99.78:5000/". Now server is down probably. Only dockerized backend, we will dockerize frontend too. Individual report is taking hell of a time. Hope there will be an extension. We should merge branches and finish the coding phase immediately. 
 
 
 ## Week #10 (25.05.2021 - 31.05.2021)
