@@ -11,8 +11,8 @@
 - [x]  İhsan 
 - [x]  Gökay
 - [x] Ömer
-- [x] Suzan
-- [x] Emre
+- [x] Suzan Üsküdarlı
+- [x] Emre Bilgili
 # Agenda
 * Milestone 1 Feedback
 * What we did in pravtice app, what should we do in the following process
