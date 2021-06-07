@@ -10,6 +10,116 @@ Here is what I've done week by week.
 - [Week #8](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-8----spring-break11052021---17052021)
 - [Week #9](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-9-18052021---24052021)
 - [Week #10](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts/_edit#week-10-25052021---31052021)
+- [Week #11](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts/_edit#week-11-01062021---07012021)
+
+
+## Week #11 (01.06.2021 - 07.01.2021)
+
+> - 1.
+>   - **Task:** Attended [Meeting #14][Meeting14].
+>   - **Date and Time:** 01.06.2021, 21:30 - 22:30
+>   - **Duration:** 60 mins
+>   - **Type of Work:** meeting
+
+> - 2.
+>   - **Task:** Attended meeting With Suzan Hoca.
+>   - **Date and Time:** 03.06.2021, 15:00 - 16:00
+>   - **Duration:** 60 mins
+>   - **Type of Work:**  meeting with instructor - status check
+
+> - 3.
+>   - **Task:** Wrote unittests of /books endpoint
+>   - **Date and Time:** 04.06.2021, 13:30 - 15:00
+>   - **Duration:** 90 mins
+>   - **Type of Work:**  Coding - unittesting
+
+> - 4.
+>   - **Task:** Attended Docker-CI/CD Ps.
+>   - **Date and Time:** 04.06.2021, 15:00 - 17:00
+>   - **Duration:** 2 hours
+>   - **Type of Work:**  Lecture
+
+> - 5.
+>   - **Task:** Wrote unittests of helper functions of /books endpoint
+>   - **Date and Time:** 04.06.2021, 17:00 - 19:00
+>   - **Duration:** 2 hours
+>   - **Type of Work:**  Coding - unittesting
+
+> - 6.
+>   - **Task:** Wrote frontend of Books endpoint. It's under books folder under the frontend folder. [issue](https://github.com/bounswe/2021SpringGroup12/issues/140), [pull](https://github.com/bounswe/2021SpringGroup12/pull/158)
+>   - **Date and Time:** 05.06.2021, 14:00 - 19:00
+>   - **Duration:** 3 hours
+>   - **Type of Work:**  Frontend coding
+
+> - 7.
+>   - **Task:** Attended [Meeting #16](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%2316-(06.06.2021)) with Suzan hoca and Emre Hoca.
+>   - **Date and Time:** 06.06.2021, 15.00 - 16:20
+>   - **Duration:** 80 mins
+>   - **Type of Work:**  Meeting with instructor - status check
+
+> - 8.
+>   - **Task:** Opened issues and fixed minor bug about empty author name of book endpoint. [issue](https://github.com/bounswe/2021SpringGroup12/issues/155)
+>   - **Date and Time:** 06.06.2021, 18:00 - 19:00
+>   - **Duration:** 60 mins
+>   - **Type of Work:**  Coding - bug fix
+
+> - 9.
+>   - **Task:** Attended group [meeting #17][].
+>   - **Date and Time:** 06.06.2021, 21:30 - 22:30
+>   - **Duration:** 60 mins
+>   - **Type of Work:**  meeting
+
+> - 10.
+>   - **Task:** One door closes, another one opens... But in reverse order in our case..
+Worked out how to run testcases but not applications fails to run. Worked on it, now both works fine.
+>   - **Date and Time:** 06.06.2021, 22:00 - 23:00
+>   - **Duration:** 60 mins
+>   - **Type of Work:**  Debugging
+
+> - 11.
+>   - **Task:** Started to write individual report. Looks like it will take lots of time. Finished half of the part 1. [issue](https://github.com/bounswe/2021SpringGroup12/issues/156)
+>   - **Date and Time:** 06.06.2021, 00:00 - 02:00
+>   - **Duration:** 2 hours
+>   - **Type of Work:**  Documentation - M2 - individual report
+
+> - 12.
+>   - **Task:** Continued writing individual report. Part 2 is done. Started part 3. [issue](https://github.com/bounswe/2021SpringGroup12/issues/156)
+>   - **Date and Time:** 07.06.2021, 10:00 - 14:00
+>   - **Duration:** 4 hours
+>   - **Type of Work:**   Documentation - M2 - individual report
+
+> - 13.
+>   - **Task:** Studied docker and ran first container. I still can't access it though.
+>   - **Date and Time:** 07.06.2021, 17:15 - 19:45
+>   - **Duration:** 150 minutes
+>   - **Type of Work:**  Docker - study
+
+> - 14.
+>   - **Task:** Attended group [meeting #18]. We dockerized and deployed our application on aws.
+>   - **Date and Time:** 07.06.2021, 21:30 - 23:15
+>   - **Duration:** 105 mins
+>   - **Type of Work:**  Meeting - dockerization - deployment
+
+> - 15.
+>   - **Task:** Meeting with Refika to discuss testcases, running config.
+>   - **Date and Time:** 07.06.2021, 23:15 - 23:30
+>   - **Duration:** 15 mins
+>   - **Type of Work:**  Code convention
+
+> - 16.
+>   - **Task:** Writing this page and opening issues.
+>   - **Date and Time:** 08.06.2021, 00:30 - 01:00
+>   - **Duration:** 30 mins
+>   - **Type of Work:**  documentation
+
+>   - Total: 25 hours
+
+### - Related Issues and Pulls: 
+[#140](https://github.com/bounswe/2021SpringGroup12/issues/140), [#155](https://github.com/bounswe/2021SpringGroup12/pull/155), [#156](https://github.com/bounswe/2021SpringGroup12/pull/156), [pull](https://github.com/bounswe/2021SpringGroup12/pull/158)
+
+### - Summary: 
+I never studied this much in "any" part of my life. 09:00 - 24:00 constant on PC, coding, meeting, reviewing, writing reports, studying. I am pretty sure Elon Musk works lesser than me. Anyways, I finished frontend and unittests. Dockerized the app on my local, then deployed it on AWS. Other could ran it on "http://3.67.99.78:5000/". Now server is down probably. Only dockerized backend, we will dockerize frontend too. Individual report is taking hell of a time. Hope there will be an extension. We should merge branches and finish the coding phase immediately. 
+
 
 ## Week #10 (25.05.2021 - 31.05.2021)
 
@@ -716,3 +826,9 @@ I was expecting much work this week to be honest. Fortunately that was not the c
 [meeting11]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%2311-(21.05.2021)
 [meeting12]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%2312-(23.05.2021)
 [meeting13]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%2313-(28.05.2021)
+[Meeting14]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%2314-(01.06.2021)
+[Meeting15]:
+[Meeting16]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%2316-(06.06.2021)
+[Meeting17]:
+[Meeting18]:
+
