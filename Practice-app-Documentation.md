@@ -100,9 +100,11 @@
        }
        ```
 * ### Screenshots:
-  * ![Screenshot from 2021-06-06 13-44-03](https://user-images.githubusercontent.com/47869761/120922125-1273ac80-c6d0-11eb-8c09-e4bfe053f9a6.png)
-  * ![Screenshot from 2021-06-06 13-44-43](https://user-images.githubusercontent.com/47869761/120922127-130c4300-c6d0-11eb-803b-14c1ae468eea.png)
- 
+
+  * ![Screenshot from 2021-06-08 18-07-19](https://user-images.githubusercontent.com/47869761/121211524-39271400-c885-11eb-9dd7-993cb0b5d56e.png)
+  * ![Screenshot from 2021-06-08 18-07-54](https://user-images.githubusercontent.com/47869761/121211527-39271400-c885-11eb-8b35-6ec77bf007f2.png)
+  * ![Screenshot from 2021-06-08 18-08-14](https://user-images.githubusercontent.com/47869761/121211530-39bfaa80-c885-11eb-8ed0-e06d3b1a9d4c.png)
+  
 
 
 </details>
@@ -200,8 +202,10 @@
   * ####  Example Return:
     * `Book added succesfully!`
 ### Screenshots
-  * ![Screenshot from 2021-06-06 13-56-34](https://user-images.githubusercontent.com/47869761/120922130-13a4d980-c6d0-11eb-8bf0-db947c1f4383.png)
-  * ![Screenshot from 2021-06-06 13-55-04](https://user-images.githubusercontent.com/47869761/120922128-13a4d980-c6d0-11eb-8121-0e7432577a22.png)
+* ![Screenshot from 2021-06-08 18-08-32](https://user-images.githubusercontent.com/47869761/121211532-3af0d780-c885-11eb-898d-9fd6c8fcf4a1.png)
+  * ![Screenshot from 2021-06-08 18-12-05](https://user-images.githubusercontent.com/47869761/121211534-3af0d780-c885-11eb-80a9-ec55a4e601ac.png)
+  * ![Screenshot from 2021-06-08 18-12-15](https://user-images.githubusercontent.com/47869761/121211539-3b896e00-c885-11eb-8e1f-41ace625f1ad.png)
+  * ![Screenshot from 2021-06-08 18-12-27](https://user-images.githubusercontent.com/47869761/121211541-3c220480-c885-11eb-8f10-29dc88f8eeae.png)
 
 
 </details>
