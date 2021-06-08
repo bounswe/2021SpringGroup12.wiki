@@ -52,6 +52,8 @@
 * [Meeting #16][meeting16]
 * [Meeting #17][meeting17]
 * [Meeting #18][meeting18]
+
+
 [meetingtemplate]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-Template
 [meeting1]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%231-(26.03.2021)
 [meeting2]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%232(30.03.2021)
