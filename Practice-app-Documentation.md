@@ -214,6 +214,7 @@
 ## 2: /convert/
 
 <details> <summary> [GET] </summary> 
+
   * #### Definition:
     * Users can get the information of the daily currency exchange rate. Information includes date, currencies, exchange rate, calculated amount of given money.
     * [exchangerate.host API](https://exchangerate.host/#/) is used to get data. Then the data stored in our database for further reference.
@@ -274,6 +275,7 @@
 </details>
 
 <details> <summary> [POST]  </summary>
+
   * #### Definition:
     * Users can post a exchange rate value for a specific date for two currencies.
     * Date, rate and two currency name must be given.
