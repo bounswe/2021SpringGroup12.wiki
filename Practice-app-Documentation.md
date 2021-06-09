@@ -212,7 +212,7 @@
 
 
 ## 2: /convert/
-* ### [GET] 
+<details> <summary> [GET] </summary> 
   * #### Definition:
     * Users can get the information of the daily currency exchange rate. Information includes date, currencies, exchange rate, calculated amount of given money.
     * [exchangerate.host API](https://exchangerate.host/#/) is used to get data. Then the data stored in our database for further reference.
@@ -224,7 +224,7 @@
       * BTC 👍🏼 
 
     * to: Must be given correctly.
-    * amount : This is optional. User may want to calculate the amount of your money in other currency.
+    * amount : This is optional. User may want to calculate the amount of their money in another currency.
   * ####  Example Usages: 
     * http://127.0.0.1:5000/convert/?from=USD&to=TRY&amount=5
     * http://127.0.0.1:5000/convert/?from=USD&to=TRY
@@ -270,7 +270,7 @@
     "success": true
 }`
 
-* ### [POST] 
+<details> <summary> [POST]  </summary>
   * #### Definition:
     * Users can post a exchange rate value for a specific date for two currencies.
     * Date, rate and two currency name must be given.
