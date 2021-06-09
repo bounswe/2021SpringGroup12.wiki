@@ -212,6 +212,7 @@
 
 
 ## 2: /convert/
+
 <details> <summary> [GET] </summary> 
   * #### Definition:
     * Users can get the information of the daily currency exchange rate. Information includes date, currencies, exchange rate, calculated amount of given money.
@@ -270,6 +271,8 @@
     "success": true
 }`
 
+</details>
+
 <details> <summary> [POST]  </summary>
   * #### Definition:
     * Users can post a exchange rate value for a specific date for two currencies.
@@ -296,6 +299,8 @@ Content-Length: 86
 
   * ####  Example Return:
     * `You have successfully inserted your data to db`
+
+</details>
 
 ## 3: /name_information
 
