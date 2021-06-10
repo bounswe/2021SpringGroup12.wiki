@@ -524,7 +524,21 @@ The data acquired from the database is what users saved so it can be anything.
 
 </details>
 
-## 7: /movies/
+
+</details>
+
+## 7 /movies_home/
+<details> <summary> [POST]  </summary> 
+
+  * #### Definition:
+    * Home page for movies which includes 2 options. Add review or Search for keyword.
+    * Redirect the user for a different page according to which button they press.
+### Screenshots
+  * ![image](https://user-images.githubusercontent.com/51854114/121546648-20993400-ca14-11eb-9a6c-c6b1f1a151bb.png)
+</details>
+
+
+## 7.1: /movies/
 <details> <summary> [GET] </summary> 
 
   * #### Definition:
@@ -597,7 +611,7 @@ The data acquired from the database is what users saved so it can be anything.
  
 </details>
 
-## 7: /movies_addReview/
+## 7.2: /movies_addReview/
 <details> <summary> [POST]  </summary> 
 
   * #### Definition:
@@ -687,5 +701,5 @@ The data acquired from the database is what users saved so it can be anything.
   * ![image](https://user-images.githubusercontent.com/51854114/121546063-b08aae00-ca13-11eb-9475-2d85274d372c.png)
 
 
-</details>
+
 
