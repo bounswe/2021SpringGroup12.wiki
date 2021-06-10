@@ -699,7 +699,150 @@ The data acquired from the database is what users saved so it can be anything.
   * ![image](https://user-images.githubusercontent.com/51854114/121545833-876a1d80-ca13-11eb-9f6f-29599b4e882c.png)
   * ![image](https://user-images.githubusercontent.com/51854114/121545892-94870c80-ca13-11eb-8894-b5c7e2ec16a8.png)
   * ![image](https://user-images.githubusercontent.com/51854114/121546063-b08aae00-ca13-11eb-9475-2d85274d372c.png)
+</details>
+
+## 8.1: /download_issues
+<details> <summary> [GET] </summary> 
+  * #### Definition:
+    * Downloads and simplifies the last 100 issues in bounswe/2021SpringGroup12 repo to database.
+  * #### Query Parameters
+    * state: all|closed|open ---- By default it is set to all.
+  * ####  Example Usages: 
+    * `http://127.0.0.1:5000/download_issues?state=all`
+    * `http://127.0.0.1:5000/download_issues`
+  * ####  Example Return:
+     *```20 Issues downloaded. There are total 102 issues in the system```
+</details>
+
+## 8.2: /issues
+<details> <summary> [GET] </summary> 
+  * #### Definition:
+    * Gets all issues currently in db
+  * #### Query Parameters
+    * max_results: integer 
+  * ####  Example Usages: 
+    * `http://127.0.0.1:5000/issues?max_results=5`
+    * `http://127.0.0.1:5000/issues`
+  * ####  Example Return:
+     *```[
+    {
+        "number": 1,
+        "assignees": [
+            "asd"
+        ],
+        "description": "asd",
+        "labels": [
+            "asd"
+        ],
+        "state": "open"
+    },
+    {
+        "number": 12,
+        "assignees": [
+            "asd"
+        ],
+        "description": "asd",
+        "labels": [
+            "asd"
+        ],
+        "state": "open"
+    },
+    {
+        "number": 69,
+        "assignees": [
+            "Refref18"
+        ],
+        "description": "creation of mockup home page",
+        "labels": [
+            "priority: high",
+            "status: in progress"
+        ],
+        "state": "closed"
+    },
+    {
+        "number": 70,
+        "assignees": [
+            "Refref18",
+            "batuhanovski"
+        ],
+        "description": "",
+        "labels": [
+            "priority: high",
+            "status: Review Request"
+        ],
+        "state": "closed"
+    },
+    {
+        "number": 71,
+        "assignees": [
+            "Refref18"
+        ],
+        "description": "Android design of scenario#1 which is setting goals, subgoals and a task ",
+        "labels": [
+            "priority: high",
+            "status: Review Request"
+        ],
+        "state": "closed"
+    }
+]```
+</details>
+
+<details> <summary> [POST]  </summary> 
+
+  * #### Definition:
+    * Users can post the information of the issues. Information includes issue number, assignees, description, labels, state. 
+
+  * #### Request Body
+    * number:           integer,
+    * assignees:          list of strings
+    * description:                  string
+    * labels:       list of strings,
+    * state:              open|closed,
+  * ####  Example Usages: 
+    * ```http
+        POST /issues/ HTTP/1.1
+        Host: 127.0.0.1:5000
+        Content-Type: application/json
+        Content-Length: 127
+        {
+        "assignees": [
+            "deneme"
+        ],
+        "description": "deneme",
+        "labels": [
+            "deneme",
+            "priority: deneme"
+        ],
+        "number": 2,
+        "state": "open"
+    }
+      ```
+    
+  * ####  Example Return:
+    * `There are total 102 issues in the system`
 
 
+</details>
 
-
+## 8.2: /issues/<<issue number>>
+<details> <summary> [GET] </summary> 
+  * #### Definition:
+    * Gets the issue with number from db
+  * #### Query Parameters
+    * None 
+  * ####  Example Usages: 
+    * `http://127.0.0.1:5000/issues/2`
+  * ####  Example Return:
+     *```{
+    "number": 86,
+    "assignees": [
+        "yamanogluberk"
+    ],
+    "description": "Update the customer questions according to TAs feedback to properly reference the initial project description.\r\n-5.3 \r\n-Remove repetition\r\n-Remove unnecessary questions",
+    "labels": [
+        "documentation",
+        "priority: high"
+    ],
+    "state": "closed"
+}```
+</details>
