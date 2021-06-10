@@ -359,3 +359,75 @@ The data acquired from the database is what users saved so it can be anything.
     * "Please provide correct information in body as json", status=400  (Bad Request)
 
 </details>
+
+## 4: /quotes/
+
+<details> <summary> [GET] </summary> 
+
+  * #### Definition:
+    * Users can get quotes of the famous people by subject
+    * [quoteGarden API](https://quote-garden.herokuapp.com/api/v3/quotes) is used to get data. Then the data stored in our database for further reference.
+  * #### Query Parameters
+    * genre: you should provide a genre that is in the list of the genre list of the application. Some examples
+      * age 👍🏼 
+      * beauty 👍🏼 
+      * art 👍🏼 
+      * sports 👍🏼 
+
+  * ####  Example Usages: 
+    * http://127.0.0.1:5000/quotes/?genre=sports
+    * http://127.0.0.1:5000/quotes/?genre=history
+    * http://127.0.0.1:5000/quotes/?genre=music
+  * ####  Example Return:
+    * `{
+  "data": [
+    {
+      "quoteId": "5eb17ab1b69dc744b4e7d144", 
+      "quoteAuthor": "Bob Marley", 
+      "quoteGenre": "music", 
+      "quoteText": "One good thing about music, when it hits you, you feel no pain."
+    }, 
+    {
+      "quoteId": "5eb17ab1b69dc744b4e7d145", 
+      "quoteAuthor": "William Shakespeare", 
+      "quoteGenre": "music", 
+      "quoteText": "If music be the food of love, play on."
+    }, 
+    {
+      "quoteId": "5eb17ab1b69dc744b4e7d146", 
+      "quoteAuthor": "Plato", 
+      "quoteGenre": "music", 
+      "quoteText": "Music is a moral law. It gives soul to the universe, wings to the mind, flight to the imagination, and charm and gaiety to life and to everything."
+    }]
+}`
+    * `{
+  "data": [
+    {
+      "quoteId": "5eb17aadb69dc744b4e71b5d", 
+      "quoteAuthor": "Albert Einstein", 
+      "quoteGenre": "art", 
+      "quoteText": "True art is characterized by an irresistible urge in the creative artist."
+    }, 
+    {
+      "quoteId": "5eb17aadb69dc744b4e71b5e", 
+      "quoteAuthor": "Vincent Van Gogh", 
+      "quoteGenre": "art", 
+      "quoteText": "If you hear a voice within you say 'you cannot paint,' then by all means paint, and that voice will be silenced."
+    }, 
+    {
+      "quoteId": "5eb17aadb69dc744b4e71b5f", 
+      "quoteAuthor": "Abraham Lincoln", 
+      "quoteGenre": "art", 
+      "quoteText": "The highest art is always the most religious, and the greatest artist is always a devout person."
+    }, 
+    {
+      "quoteId": "5eb17aadb69dc744b4e71b60", 
+      "quoteAuthor": "Aristotle", 
+      "quoteGenre": "art", 
+      "quoteText": "The aim of art is to represent not the outward appearance of things, but their inward significance."
+    }]
+}`
+
+
+</details>
+
