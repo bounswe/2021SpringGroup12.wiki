@@ -846,3 +846,139 @@ The data acquired from the database is what users saved so it can be anything.
     "state": "closed"
 }```
 </details>
+
+
+## 9.1: /anime/search/
+
+<details> <summary> [GET] </summary> 
+
+
+  * #### Definition:
+    * Search the MAL Database for given query string and returns limited amount of results 
+    * [Jikan API](https://jikan.docs.apiary.io/) was used to retrieve anime from database of MyAnimeList.
+  * #### Query Parameters
+    * query: A valid string at least three characters long.
+    * limit: A valid integer. Larger values than 50 does not work properly since used API only returns maximum of 50 results.
+  * ####  Example Usages: 
+    * `http://127.0.0.1:5000/anime/search/?query=jojo&limit=2`
+  * ####  Example Return:
+    * ```json
+      [
+        {
+          "title": "JoJo no Kimyou na Bouken", 
+          "image": "https://cdn.myanimelist.net/images/anime/1171/106036.jpg?s=09307fb4b030b5e6f578c6ba6cbf84ab", 
+          "synopsis": "Kujo Jotaro is a normal, popular Japanese high-schooler, until he thinks that he is possessed by a spirit, and locks himself in prison. After seeing his grandfather, Joseph Joestar, and fighting Josep...", 
+          "type": "OVA", 
+          "start_date": "1993-11-19T00:00:00+00:00", 
+          "end_date": "1994-11-18T00:00:00+00:00", 
+          "score": 7.35, 
+          "rating": "R", 
+          "airing": false, 
+          "mal_id": 666
+        }, 
+        {
+          "title": "JoJo no Kimyou na Bouken (TV)", 
+          "image": "https://cdn.myanimelist.net/images/anime/3/40409.jpg?s=eade1f76434383f5af5243cc52d50316", 
+          "synopsis": "In 1868, Dario Brando saves the life of an English nobleman, George Joestar. By taking in Dario's son Dio when the boy becomes fatherless, George hopes to repay the debt he owes to his savior. However...", 
+          "type": "TV", 
+          "start_date": "2012-10-06T00:00:00+00:00", 
+          "end_date": "2013-04-06T00:00:00+00:00", 
+          "score": 7.99, 
+          "rating": "R", 
+          "airing": false, 
+          "mal_id": 14719
+        }
+      ]
+       ```
+* ### Screenshots:
+
+  * ![image](https://user-images.githubusercontent.com/29857043/121572632-10da1980-ca2d-11eb-9d68-b7e86d12fa97.png)
+
+
+</details>
+
+
+
+## 9.2: /anime/<id>
+
+<details> <summary> [GET] </summary> 
+
+
+  * #### Definition:
+    * Get detailed results about one anime. Before responding anime info is posted to database as MalAnime.
+    * [Jikan API](https://jikan.docs.apiary.io/) was used to retrieve anime from database of MyAnimeList.
+  * #### Path Parameters
+    * id: MyAnimeList Id of the anime that are getting retrieved. Must be valid MAL id. So searching before requesting something is advised.
+  * ####  Example Usages: 
+    * `http://127.0.0.1:5000/anime/14719`
+  * ####  Example Return:
+    * ```json
+        {
+            "title": "JoJo no Kimyou na Bouken (TV)",
+            "mal_id": 14719,
+            "episodes": 26,
+            "image": "https://cdn.myanimelist.net/images/anime/3/40409.jpg",
+            "airing": false,
+            "start_date": "2012-10-06T00:00:00+00:00",
+            "end_date": "2013-04-06T00:00:00+00:00",
+            "score": 7.99,
+            "rating": "R - 17+ (violence & profanity)",
+            "type": "TV",
+            "synopsis": "In 1868, Dario Brando saves the life of an English nobleman, George Joestar. By taking in Dario's son Dio when the boy becomes fatherless, George hopes to repay the debt he owes to his savior. However Dio, unsatisfied with his station in life, aspires to seize the Joestar house for his own. Wielding an Aztec stone mask with supernatural properties, he sets out to destroy George and his son, Jonathan \"JoJo\" Joestar, and triggers a chain of events that will continue to echo through the years to come. Half a century later, in New York City, Jonathan's grandson Joseph Joestar discovers the legacy his grandfather left for him. When an archeological dig unearths the truth behind the stone mask, he realizes that he is the only one who can defeat the Pillar Men, mystical beings of immeasurable power who inadvertently began everything. Adapted from the first two arcs of Hirohiko Araki's outlandish manga series, JoJo no Kimyou na Bouken follows the many thrilling expeditions of JoJo and his descendants. Whether it's facing off with the evil Dio, or combatting the sinister Pillar Men, there's always plenty of bizarre adventures in store. [Written by MAL Rewrite]",
+            "duration": 24,
+            "sequel": [
+                "JoJo no Kimyou na Bouken Part 3: Stardust Crusaders",
+                20899
+            ],
+            "prequel": null,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Supernatural",
+                "Vampire",
+                "Shounen"
+            ]
+        }
+       ```
+* ### Screenshot:
+
+  * ![image](https://user-images.githubusercontent.com/29857043/121571788-1d11a700-ca2c-11eb-8828-eed0d686e2fe.png)
+  
+
+
+</details>
+
+
+
+
+## 9.2: /anime/
+
+<details> <summary> [POST] </summary> 
+
+
+  * #### Definition:
+    * Post User defined animes to the database. Animes posted by user may some lack detail.
+  * #### Body Parameters
+    * title: str
+    * episodes: int
+    * image: str
+    * airing: boolean
+    * start_date: Date
+    * end_date: Date
+    * score: int
+    * rating: str
+    * type: str
+    * synopsis: str
+  * ####  Example Usages: 
+    * `http://127.0.0.1:5000/anime/14719`
+  * ####  Example Return:
+    * `Anime added successfully`
+* ### Screenshots:
+
+  * ![image](https://user-images.githubusercontent.com/29857043/121571744-1125e500-ca2c-11eb-8374-14e374a217ba.png)
+  * ![image](https://user-images.githubusercontent.com/29857043/121572613-0b7ccf00-ca2d-11eb-8e73-96052d45ae74.png)
+  * ![image](https://user-images.githubusercontent.com/29857043/121571883-3c103900-ca2c-11eb-8106-1b909d856d89.png)
+  
+
+
+</details>
