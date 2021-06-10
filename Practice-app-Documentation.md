@@ -523,3 +523,169 @@ The data acquired from the database is what users saved so it can be anything.
     * "Please provide the quote", status=400  (Bad Request)
 
 </details>
+
+## 7: /movies/
+<details> <summary> [GET] </summary> 
+
+  * #### Definition:
+    * Users can get the reviews of movies. 
+    * Information includes title of the movie, mpaa rating, critics pick, name of the reviewer, title of the review, short summary of the review and the link of the review. 
+    * [NYTimes API](https://developer.nytimes.com/apis) is used to get data. Then those data stored in our database for further reference.
+  * #### Query Parameters
+    * keyword : Put space between words. Some examples:
+      * love story 👍🏼 
+      * life 👍🏼 
+      * science of 👍🏼  
+      * helloagain👎🏼 
+
+  * ####  Example Usages: 
+    * `http://127.0.0.1:5000/movies/?keyword=life%20of HTTP/1.1`
+    * `http://127.0.0.1:5000/movies/?keyword=hello HTTP/1.1`
+    * ```javascript
+          var axios = require('axios');
+          var config = {
+            method: 'get',
+            url: 'http://127.0.0.1:5000/movies/?keyword=hello HTTP/1.1',
+            headers: { }
+          };
+
+          axios(config)
+          .then(function (response) {
+            console.log(JSON.stringify(response.data));
+          })
+          .catch(function (error) {
+            console.log(error);
+          });
+       ```
+  * ####  Example Return:
+    * ```http
+{
+  "Breaking Boundaries: The Science of Our Planet": {
+    "display_title": "Breaking Boundaries: The Science of Our Planet", 
+    "mpaa_rating": "", 
+    "critics_pick": 0, 
+    "byline": "Calum Marsh", 
+    "headline": "\u2018Breaking Boundaries: The Science of Our Planet\u2019 Review: A Dire Warning", 
+    "summary_short": "We have a lot more than just climate change to worry about, argues this nature doc narrated by Sir David Attenborough.", 
+    "link": "https://www.nytimes.com/2021/06/04/movies/breaking-boundaries-the-science-of-our-planet-review.html"
+  }, 
+  "The Science of Sleep": {
+    "display_title": "The Science of Sleep", 
+    "mpaa_rating": "R", 
+    "critics_pick": 1, 
+    "byline": "By A.O. SCOTT", 
+    "headline": "A Parisian Love Story in Forward, and Sideways, Motion", 
+    "summary_short": "Michel Gondry's beguiling new film is so profoundly idiosyncratic, and so confident in its oddity, that any attempt to describe it is bound to be misleading. ", 
+    "link": "https://www.nytimes.com/2006/09/22/movies/22slee.html"
+  }, 
+  "Thrill Ride: The Science of Fun": {
+    "display_title": "Thrill Ride: The Science of Fun", 
+    "mpaa_rating": "G", 
+    "critics_pick": 0, 
+    "byline": "Lawrence Van Gelder", 
+    "headline": "Thrill Ride: The Science of Fun (Movie)  ", 
+    "summary_short": "", 
+    "link": "https://www.nytimes.com/1997/07/11/movies/ah-terror-the-ecstasy-of-roller-coaster-agony.html"
+  }
+}
+       ```
+* ### Screenshots:
+
+  * ![image](https://user-images.githubusercontent.com/51854114/121544351-52110000-ca12-11eb-92f1-1b8df1516ad2.png)
+  * ![image](https://user-images.githubusercontent.com/51854114/121544463-6b19b100-ca12-11eb-8cfb-00ed0b4bb33e.png)
+
+ 
+</details>
+
+## 7: /movies_addReview/
+<details> <summary> [POST]  </summary> 
+
+  * #### Definition:
+    * Users can post movie reviews.
+    * Information includes title of the movie, mpaa rating, critics pick, name of the reviewer, title of the review, short summary of the review and the link of the review. 
+    * Title, link and the reviewer name must be given.Also, critics pick can only take value 1 or 0
+  * #### Request Body
+    * display_title:        string,
+    * mpaa_rating:          string,
+    * critics_pick:         string,
+    * byline:               string,
+    * headline:             string,
+    * summary_short:        string,
+    * link:                 string
+  * ####  Example Usages: 
+    * ```http
+        POST /books/ HTTP/1.1
+        Host: 127.0.0.1:5000
+        Content-Type: application/json
+        {
+        "display_title": "Apocalypse '45",
+        "mpaa_rating": "",
+        "critics_pick": 0,
+        "byline": "Natalia Winkelman",
+        "headline": "‘Apocalypse ’45’ Review: Graphic Images of Wartime",
+        "summary_short": "Candid testimonies from World War II veterans accompany vivid archival footage in this immersive documentary that showcases the myths we tell ourselves about war.",
+        "link": "https://www.nytimes.com/2021/05/27/movies/apocalypse-45-review.html"
+        }
+      ```
+    * ```javascript
+        var axios = require('axios');
+        var data = JSON.stringify({
+          "display_title": "Apocalypse '45",
+        "mpaa_rating": "",
+        "critics_pick": 0,
+        "byline": "Natalia Winkelman",
+        "headline": "‘Apocalypse ’45’ Review: Graphic Images of Wartime",
+        "summary_short": "Candid testimonies from World War II veterans accompany vivid archival footage in this immersive documentary that showcases the myths we tell ourselves about war.",
+        "link": "https://www.nytimes.com/2021/05/27/movies/apocalypse-45-review.html"
+        });
+
+        var config = {
+          method: 'post',
+          url: 'http://127.0.0.1:5000/movies_addReview/',
+          headers: { 
+            'Content-Type': 'application/json'
+          },
+          data : data
+        };
+
+        axios(config)
+        .then(function (response) {
+          console.log(JSON.stringify(response.data));
+        })
+        .catch(function (error) {
+          console.log(error);
+        });
+      ```
+    * ```python
+          import requests
+          import json
+
+          url = "http://127.0.0.1:5000/books/"
+
+          payload = json.dumps({
+            "display_title": "Apocalypse '45",
+        "mpaa_rating": "",
+        "critics_pick": 0,
+        "byline": "Natalia Winkelman",
+        "headline": "‘Apocalypse ’45’ Review: Graphic Images of Wartime",
+        "summary_short": "Candid testimonies from World War II veterans accompany vivid archival footage in this immersive documentary that showcases the myths we tell ourselves about war.",
+        "link": "https://www.nytimes.com/2021/05/27/movies/apocalypse-45-review.html"
+          })
+          headers = {
+            'Content-Type': 'application/json'
+          }
+
+          response = requests.request("POST", url, headers=headers, data=payload)
+
+          print(response.text)
+      ```
+  * ####  Example Return:
+    * `Book added succesfully!`
+### Screenshots
+  * ![image](https://user-images.githubusercontent.com/51854114/121545833-876a1d80-ca13-11eb-9f6f-29599b4e882c.png)
+  * ![image](https://user-images.githubusercontent.com/51854114/121545892-94870c80-ca13-11eb-8894-b5c7e2ec16a8.png)
+  * ![image](https://user-images.githubusercontent.com/51854114/121546063-b08aae00-ca13-11eb-9475-2d85274d372c.png)
+
+
+</details>
+
