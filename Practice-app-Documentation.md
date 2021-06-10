@@ -824,7 +824,7 @@ The data acquired from the database is what users saved so it can be anything.
 
 </details>
 
-## 6.2: /issues/<<issue number>>
+## 6.3: /issues/<<issue number>>
 <details> <summary> [GET] </summary> 
   * #### Definition:
     * Gets the issue with number from db
@@ -951,7 +951,7 @@ The data acquired from the database is what users saved so it can be anything.
 
 
 
-## 7.2: /anime/
+## 7.3: /anime/
 
 <details> <summary> [POST] </summary> 
 
