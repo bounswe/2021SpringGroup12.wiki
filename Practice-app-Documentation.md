@@ -528,7 +528,7 @@ The data acquired from the database is what users saved so it can be anything.
 </details>
 
 ## 7 /movies_home/
-<details> <summary> [POST]  </summary> 
+<details> <summary> Home Page </summary> 
 
   * #### Definition:
     * Home page for movies which includes 2 options. Add review or Search for keyword.
