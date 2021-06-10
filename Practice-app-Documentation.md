@@ -360,7 +360,7 @@ The data acquired from the database is what users saved so it can be anything.
 
 </details>
 
-## 4: /randomQuotes/
+## 4.1: /randomQuotes/
 
 <details> <summary> [GET] </summary> 
 
@@ -427,7 +427,7 @@ The data acquired from the database is what users saved so it can be anything.
 
 </details>
 
-## 5: /quotes/
+## 4.2: /quotes/
 
 <details> <summary> [GET] </summary> 
 
@@ -498,7 +498,7 @@ The data acquired from the database is what users saved so it can be anything.
 
 </details>
 
-## 6: /addQuotes/
+## 4.3: /addQuotes/
 
 <details> <summary> [POST] </summary> 
 
@@ -538,7 +538,7 @@ The data acquired from the database is what users saved so it can be anything.
 </details>
 
 
-## 7.1: /movies/
+## 5.1: /movies/
 <details> <summary> [GET] </summary> 
 
   * #### Definition:
@@ -611,7 +611,7 @@ The data acquired from the database is what users saved so it can be anything.
  
 </details>
 
-## 7.2: /movies_addReview/
+## 5.2: /movies_addReview/
 <details> <summary> [POST]  </summary> 
 
   * #### Definition:
@@ -701,7 +701,7 @@ The data acquired from the database is what users saved so it can be anything.
   * ![image](https://user-images.githubusercontent.com/51854114/121546063-b08aae00-ca13-11eb-9475-2d85274d372c.png)
 </details>
 
-## 8.1: /download_issues
+## 6.1: /download_issues
 <details> <summary> [GET] </summary> 
   * #### Definition:
     * Downloads and simplifies the last 100 issues in bounswe/2021SpringGroup12 repo to database.
@@ -848,7 +848,7 @@ The data acquired from the database is what users saved so it can be anything.
 </details>
 
 
-## 9.1: /anime/search/
+## 7.1: /anime/search/
 
 <details> <summary> [GET] </summary> 
 
@@ -899,7 +899,7 @@ The data acquired from the database is what users saved so it can be anything.
 
 
 
-## 9.2: /anime/<id>
+## 7.2: /anime/<id>
 
 <details> <summary> [GET] </summary> 
 
@@ -951,7 +951,7 @@ The data acquired from the database is what users saved so it can be anything.
 
 
 
-## 9.2: /anime/
+## 7.2: /anime/
 
 <details> <summary> [POST] </summary> 
 
@@ -984,7 +984,7 @@ The data acquired from the database is what users saved so it can be anything.
 </details>
 
 
-## 10.1: /cocktails/get_cocktails/
+## 8.1: /cocktails/get_cocktails/
 
 <details> <summary> [GET] </summary> 
 
@@ -1043,7 +1043,7 @@ Some examples
 
 </details>
 
-## 10.2: /cocktails/create_cocktail/
+## 8.2: /cocktails/create_cocktail/
 
 <details> <summary> [POST] </summary> 
 
