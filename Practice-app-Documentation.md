@@ -527,7 +527,7 @@ The data acquired from the database is what users saved so it can be anything.
 
 </details>
 
-## 7 /movies_home/
+## 5 /movies_home/
 <details> <summary> Home Page </summary> 
 
   * #### Definition:
