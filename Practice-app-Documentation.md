@@ -714,7 +714,7 @@ The data acquired from the database is what users saved so it can be anything.
      *```20 Issues downloaded. There are total 102 issues in the system```
 </details>
 
-## 8.2: /issues
+## 6.2: /issues
 <details> <summary> [GET] </summary> 
   * #### Definition:
     * Gets all issues currently in db
@@ -824,7 +824,7 @@ The data acquired from the database is what users saved so it can be anything.
 
 </details>
 
-## 8.2: /issues/<<issue number>>
+## 6.2: /issues/<<issue number>>
 <details> <summary> [GET] </summary> 
   * #### Definition:
     * Gets the issue with number from db
