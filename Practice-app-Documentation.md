@@ -1064,7 +1064,7 @@ Some examples
 
 </details>
 
-## 6: /cocktails/create_cocktail/
+## 10.2: /cocktails/create_cocktail/
 
 <details> <summary> [POST] </summary> 
 
