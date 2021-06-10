@@ -680,7 +680,7 @@ The data acquired from the database is what users saved so it can be anything.
           print(response.text)
       ```
   * ####  Example Return:
-    * `Book added succesfully!`
+    * `Movie Review added succesfully!`
 ### Screenshots
   * ![image](https://user-images.githubusercontent.com/51854114/121545833-876a1d80-ca13-11eb-9f6f-29599b4e882c.png)
   * ![image](https://user-images.githubusercontent.com/51854114/121545892-94870c80-ca13-11eb-8894-b5c7e2ec16a8.png)
