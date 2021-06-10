@@ -984,27 +984,6 @@ The data acquired from the database is what users saved so it can be anything.
 </details>
 
 
-## 10: /cocktails/get_cocktails/
-
-<details> <summary> [GET] </summary> 
-
-  * #### Definition:
-    * Users can get the cocktails' ingredients, glass type and the instructions with the keyword
-    * [TheCocktailDB API](https://www.thecocktaildb.com/api.php) is used to get data. Then the data stored in our database for further reference.
-  * #### Query Parameters
-    * 
-
-  * ####  Example Usages: 
-    * http://127.0.0.1:5000/randomQuotes/
-
-  * ####  Example Return:
-    * `{
-  "data": [
-   
-    
-
-</details>
-
 ## 10.1: /cocktails/get_cocktails/
 
 <details> <summary> [GET] </summary> 
