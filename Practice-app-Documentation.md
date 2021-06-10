@@ -982,3 +982,117 @@ The data acquired from the database is what users saved so it can be anything.
 
 
 </details>
+
+
+## 10: /cocktails/get_cocktails/
+
+<details> <summary> [GET] </summary> 
+
+  * #### Definition:
+    * Users can get the cocktails' ingredients, glass type and the instructions with the keyword
+    * [TheCocktailDB API](https://www.thecocktaildb.com/api.php) is used to get data. Then the data stored in our database for further reference.
+  * #### Query Parameters
+    * 
+
+  * ####  Example Usages: 
+    * http://127.0.0.1:5000/randomQuotes/
+
+  * ####  Example Return:
+    * `{
+  "data": [
+   
+    
+
+</details>
+
+## 10.1: /cocktails/get_cocktails/
+
+<details> <summary> [GET] </summary> 
+
+  * #### Definition:
+    * Users can get the cocktails' ingredients, glass type and the instructions with the keyword
+    * [TheCocktailDB API](https://www.thecocktaildb.com/api.php) is used to get data. Then the data stored in our database for further reference.
+  * #### Query Parameters
+    * cocktail_name: user should type a keyword, after this process, the cocktails and the corresponding features including this keyword will return.
+Some examples
+      * margarita 👍🏼 
+      * cosmopolitan 👍🏼 
+      * cosmo 👍🏼 
+      * godmother 👍🏼 
+
+  * ####  Example Usages: 
+    * http://127.0.0.1:5000/cocktails/get_cocktails/?cocktail_name=cosmopolitan
+    * http://127.0.0.1:5000/cocktails/get_cocktails/?cocktail_name=margarita
+    * http://127.0.0.1:5000/cocktails/get_cocktails/?cocktail_name=godmother
+  * ####  Example Return:
+    * `{
+  "cocktails": [
+    {
+      "cocktail_name": "Cosmopolitan", 
+      "ingredient_1": "Absolut Citron", 
+      "ingredient_2": "Lime juice", 
+      "ingredient_3": "Cointreau", 
+      "ingredient_4": "Cranberry juice", 
+      "glass": "Cocktail glass", 
+      "instructions": "Add all ingredients into cocktail shaker filled with ice. Shake well and double strain into large cocktail glass. Garnish with lime wheel."
+    }, 
+    {
+      "cocktail_name": "Cosmopolitan Martini", 
+      "ingredient_1": "Cointreau", 
+      "ingredient_2": "Vodka", 
+      "ingredient_3": "Lime", 
+      "ingredient_4": "Cranberry juice", 
+      "glass": "Cocktail Glass", 
+      "instructions": "Pour all ingredients in mixing glass half filled with ice, shake and strain into chilled Martini glass."
+    }
+  ]
+}`
+    * `{
+  "cocktails": [
+    {
+      "cocktail_name": "Godmother", 
+      "ingredient_1": "Vodka", 
+      "ingredient_2": "Amaretto", 
+      "ingredient_3": "", 
+      "ingredient_4": "", 
+      "glass": "Old-fashioned glass", 
+      "instructions": "Pour vodka and amaretto into an old-fashioned glass over ice and serve."
+    }
+  ]
+}`
+
+
+</details>
+
+## 6: /cocktails/create_cocktail/
+
+<details> <summary> [POST] </summary> 
+
+  * #### Definition:
+    * Users can add cocktails they created.
+
+ * #### Request Body
+    * strDrink:           string
+    * strIngredient1:   string
+    * strIngredient2:    string
+    * strIngredient3:     string
+    * strIngredient4:   string
+    * strGlass:    string
+    * strInstructions:     string
+  * ####  Example Body: 
+    * `{
+    "strDrink": "batuhancocktail",
+    "strIngredient1": "gin",
+    "strIngredient2": "tonic",
+    "strIngredient3": "lemon",
+    "strIngredient4": "blueberry",
+    "strGlass": "visky glass",
+    "strInstructions": "squeeze the lemon and mix them all."
+}`
+  * ####  Example Return:
+    * "Cocktail added successfully!"
+    * "This cocktail name is taken already! Try different cocktail name."
+    * "Please provide the name of the cocktail!", status=400  (Bad Request)
+
+</details>
+
