@@ -1,3 +1,4 @@
+
 ## 1: /books/
 
 <details> <summary> [GET] </summary> 
@@ -703,6 +704,7 @@ The data acquired from the database is what users saved so it can be anything.
 
 ## 6.1: /download_issues
 <details> <summary> [GET] </summary> 
+
   * #### Definition:
     * Downloads and simplifies the last 100 issues in bounswe/2021SpringGroup12 repo to database.
   * #### Query Parameters
@@ -716,6 +718,7 @@ The data acquired from the database is what users saved so it can be anything.
 
 ## 6.2: /issues
 <details> <summary> [GET] </summary> 
+
   * #### Definition:
     * Gets all issues currently in db
   * #### Query Parameters
@@ -824,8 +827,9 @@ The data acquired from the database is what users saved so it can be anything.
 
 </details>
 
-## 6.3: /issues/<<issue number>>
+## 6.3: /issues/:issue number:
 <details> <summary> [GET] </summary> 
+
   * #### Definition:
     * Gets the issue with number from db
   * #### Query Parameters
