@@ -1,3 +1,7 @@
+* Here is the application: http://18.184.69.221/ . You are free to play around.
+* Here is the URI: http://18.184.69.221:5000/api/docs
+
+
 
 ## 1: /books/
 
