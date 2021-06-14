@@ -627,6 +627,102 @@ My weekly efforts are given below.
   - **Task:** Taking and uploading meeting notes Meeting#18
   - **Duration:** 20 minutes
   - **Type of Work:** Meeting
+## Week #10 (08.06.2021- 14.06.2021)
+
+- 1.
+
+  - **Task:** handeling the errors in unit tests by editing the main.py
+  - **Duration:** 2 hours
+  - **Type of Work:** Task
+
+- 2.
+
+  - **Task:** Reviewing pull requests of my team mates and giving feedback via zoom meetings or github conversation
+  - **Duration:** 2 hours
+  - **Type of Work:** Review
+
+- 3.
+
+  - **Task:** Dockerizing the project on my own and handleing errors
+  - **Duration:** 2 hours
+  - **Type of Work:** Task - Dockerizing
+
+- 4.
+
+  - **Task:** Research about deployment and AWS
+  - **Duration:** 1 hour
+  - **Type of Work:** Research
+
+- 5.
+
+  - **Task:** Handling the errors in frontend such as Critics 1 or 0 error and other error messages which were not appering right
+  - **Duration:** 1 hour
+  - **Type of Work:** Error Handling
+
+- 6.
+
+  - **Task:** Repreparing List of status of deliverables
+  - **Duration:** 20 minutes
+  - **Type of Work:** Task
+
+- 7.
+
+  - **Task:** Research about Release Tag
+  - **Duration:** 20 minutes
+  - **Type of Work:** Research
+
+- 8.
+
+  - **Task:** Creating a Release Tag
+  - **Duration:** 10 minutes
+  - **Type of Work:** Task
+
+- 9.
+
+  - **Task:** Review of the Project Plan and giving feedback
+  - **Duration:** 20 mins
+  - **Type of Work:** Review
+
+- 10.
+
+  - **Task:** Review for evaluation of deliverables and giving feedback
+  - **Duration:** 20 mins
+  - **Type of Work:** Review
+
+- 11.
+
+  - **Task:** Review of Milestone 2 report
+  - **Duration:** 20 mins
+  - **Type of Work:** Review
+
+- 12.
+
+  - **Task:** Preparing personal report
+  - **Duration:** 4 hours
+  - **Type of Work:** Task
+
+- 13.
+
+  - **Task:** Preparing essentials such as my code, my work done for milestone 2 report
+  - **Duration:** 2 hours
+  - **Type of Work:** Task
+
+- 14.
+
+  - **Task:** 09.06.2021 22.00 Meeting for Dockerizing
+  - **Duration:** 2 hours
+  - **Type of Work:** Meeting
+
+- 15.
+
+  - **Task:** Meeting for deliverables report before submittion
+  - **Duration:** 30 mins
+  - **Type of Work:** Meeting
+
+- 16.
+  - **Task:** Meeting with the assistant about Milestone 2 12.06.2021 11.00
+  - **Duration:** 1 hour
+  - **Type of Work:** Meeting
 
 
 
