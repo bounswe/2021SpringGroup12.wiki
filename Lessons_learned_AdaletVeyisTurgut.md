@@ -20,3 +20,5 @@
 - Working as a team on GitHub. -- I made few projects on GitHub with my friends before. But we were at most 3 or 4 people and we were not writing conflicting codes, opening pull requests, writing command line arguments. In this course, I experienced and learned how to use git effectively, reviewing others' work, resolving conflicts in a much larger team.
 
 ps: not completed
+
+*selfnote: add issues, and few good things*
