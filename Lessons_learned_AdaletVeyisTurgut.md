@@ -15,7 +15,7 @@
 ## 1.4 What I've learned in this class
 - Defining requirements of a project. Since I defined non-functional requirements and revised functional requirements many times, I believe I experienced and learned a lot.
 - Drawing use case, sequence and class diagrams. I took part in each of these processes, I believe I'm capable of drawing these diagrams.
-- Dockerizing and deploying an application. I already knew implementing a full-stack application on my local, but with this course I participated in other parts as well.
+- Dockerizing and deploying an application. I already knew implementing a full-stack application on my local, but with this course I participated and improved myself in other parts as well.
 - Documenting my efforts and processes I participated. --I must admit I couldn't do it properly until Milestone 1, but I believe I improved myself while writing Milestone 2 report.
 - Working as a team on GitHub. -- I made few projects on GitHub with my friends before. But we were at most 3 or 4 people and we were not writing conflicting codes, opening pull requests, writing command line arguments. In this course, I experienced and learned how to use git effectively, reviewing others' work, resolving conflicts in a much larger team.
 
