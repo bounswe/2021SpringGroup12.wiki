@@ -1,4 +1,4 @@
-<img src="https://user-images.githubusercontent.com/63856065/114992049-fa876580-9ea2-11eb-9ddb-903fec9e2e8a.jpg" width="200">
+
 
 # Introduction
 I am a junior Computer Engineering Student at Bogazici University. I am developing myself in data science and human behavior analysis areas. I am also interested in singing, playing, and creating music.
