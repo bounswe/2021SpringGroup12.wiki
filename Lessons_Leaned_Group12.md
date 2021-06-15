@@ -2,7 +2,6 @@
 * We have discussed and realized that mostly we mentioned to the similar topics. However, since the individual experiences differ from each other, everyone also has a different focus when mentioning the difficulties faced.
 
 ## 2.3 
-* Should we add the links of personal pages?
 * [gokay](https://github.com/bounswe/2021SpringGroup12/wiki/Lessons_learned_GokayYildiz)
 * [batuhan](https://github.com/bounswe/2021SpringGroup12/wiki/Lessons_Learned_BatuhanTongarlak)
 * [veyis](https://github.com/bounswe/2021SpringGroup12/wiki/Lessons_learned_AdaletVeyisTurgut)
