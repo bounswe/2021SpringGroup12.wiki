@@ -5,7 +5,7 @@
 ## 1.2 What went wrong
 - We wrote reports on last one or two days. This put a great deal of pressure on us.
 - We changed the folder structure two times during implementation. This made it hard to keep up for some of us.
-- Apart from practice-app implementation, requirements changed a lot. But that's normal, that might happen frequently in real life, still some smooth experience would be great.
+- Apart from practice-app, requirements of the main project changed a lot. But that's normal, that might happen frequently in real life, still some smooth experience would be great.
 - We couldn't get constructive feedback about our diagrams.
 
 ## 1.3 Actions to improve the process
