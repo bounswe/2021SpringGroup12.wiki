@@ -127,8 +127,11 @@
 * [Milestone 1](https://github.com/bounswe/2021SpringGroup12/blob/master/deliverables/M1-Group12.pdf)
 
 ## Lessons Learned
+* [Group](https://github.com/bounswe/2021SpringGroup12/wiki/Lessons_Leaned_Group12)
 * [Gokay](https://github.com/bounswe/2021SpringGroup12/wiki/Lessons_learned_GokayYildiz)
 * [Batuhan](https://github.com/bounswe/2021SpringGroup12/wiki/Lessons_Learned_BatuhanTongarlak)
+* [Veyis](https://github.com/bounswe/2021SpringGroup12/wiki/Lessons_learned_AdaletVeyisTurgut)
+* [İhsan](https://github.com/bounswe/2021SpringGroup12/wiki/Lessons_learned_%C4%B0hsanG%C3%B6kc%C3%BCl)
 
 
 [gitasvcs]: https://github.com/bounswe/2021SpringGroup12/wiki/Git-as-a-Version-Management-System
