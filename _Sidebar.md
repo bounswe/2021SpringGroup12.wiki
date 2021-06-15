@@ -128,6 +128,7 @@
 
 ## Lessons Learned
 * [Gokay](https://github.com/bounswe/2021SpringGroup12/wiki/Lessons_learned_GokayYildiz)
+* [Batuhan] (https://github.com/bounswe/2021SpringGroup12/wiki/Lessons_Learned_BatuhanTongarlak)
 
 
 [gitasvcs]: https://github.com/bounswe/2021SpringGroup12/wiki/Git-as-a-Version-Management-System
