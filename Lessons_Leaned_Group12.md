@@ -8,6 +8,6 @@
 * [veyis](https://github.com/bounswe/2021SpringGroup12/wiki/Lessons_learned_AdaletVeyisTurgut)
 * [ihsan](https://github.com/bounswe/2021SpringGroup12/wiki/Lessons_learned_%C4%B0hsanG%C3%B6kc%C3%BCl)
 ## 2.4
-1- Design is much more important than we expected.
-2- Defining standards at the beginning also essential.
-3- Writing reports simultaneously with the work done is a more efficient method, writing all the report at the end is such a boring and hard process
+1. Design is much more important than we expected.
+2. Defining standards at the beginning also essential.
+3. Writing reports simultaneously with the work done is a more efficient method, writing all the report at the end is such a boring and hard process
