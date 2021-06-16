@@ -6,6 +6,7 @@
 * [batuhan](https://github.com/bounswe/2021SpringGroup12/wiki/Lessons_Learned_BatuhanTongarlak)
 * [veyis](https://github.com/bounswe/2021SpringGroup12/wiki/Lessons_learned_AdaletVeyisTurgut)
 * [ihsan](https://github.com/bounswe/2021SpringGroup12/wiki/Lessons_learned_%C4%B0hsanG%C3%B6kc%C3%BCl)
+* [Refika](https://github.com/bounswe/2021SpringGroup12/wiki/Lessons_learned_RefikaKalyoncu)
 ## 2.4
 1. Design is much more important than we expected.
 2. Defining standards at the beginning also essential.
