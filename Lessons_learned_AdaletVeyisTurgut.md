@@ -7,7 +7,7 @@
 - We wrote reports on last one or two days. This put a great deal of pressure on us.
 - We changed the folder structure two times during implementation. This made it hard to keep up for some of us.
 - Apart from practice-app, requirements of the main project changed a lot. But that's normal, that might happen frequently in real life, still some smooth experience would be great.
-- We couldn't get constructive feedback about our diagrams.
+- We couldn't get constructive feedback about our diagrams. **Edit:** We did! Last week we discussed diagrams with Suzan Hoca and Emre Hoca separately. They were constructive meetings just before final exam. 
 
 ## **1.3 Actions to improve the process**
 - We should be writing reports earlier. At least independent parts should be completed beforehand.
