@@ -91,6 +91,8 @@ You can reach all the pages via sidebar as well. <br>
 
 ## Milestone Reports
 * [Milestone 1](https://github.com/bounswe/2021SpringGroup12/blob/master/deliverables/M1-Group12.pdf)
+* [Milestone 2](https://github.com/bounswe/2021SpringGroup12/blob/master/deliverables/M2_Report_Group12.pdf)
+
 
 ## Practice-app
 * [Documentation](https://github.com/bounswe/2021SpringGroup12/wiki/Practice-app-Documentation)
