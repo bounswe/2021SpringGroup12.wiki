@@ -17,6 +17,7 @@
 * [Burakcan Kazım Yeşil][burakcan]
 * [Batuhan Tongarlak][batu]
 * [Kürşat Talha Berk Yamanoğlu][berk]
+* [Ahmet Berat Can][berat]
 # Old Members
 * [Doğukan Türksoy][dogukan]
 
@@ -29,6 +30,7 @@
 [burakcan]: https://github.com/bounswe/2021SpringGroup12/wiki/Burakcan-Kaz%C4%B1m-Ye%C5%9Fil
 [batu]: https://github.com/bounswe/2021SpringGroup12/wiki/Batuhan-Tongarlak
 [berk]: https://github.com/bounswe/2021SpringGroup12/wiki/K%C3%BCr%C5%9Fat-Talha-Berk-Yamano%C4%9Flu
+[berat]: https://github.com/bounswe/2021SpringGroup12/wiki/Ahmet-Berat-Can
 
 # 📝 Meeting Notes
 * [Meeting Notes Template][meetingtemplate]
@@ -87,6 +89,7 @@
 * [Burakcan Kazım Yeşil][burakcaneffort]
 * [Batuhan Tongarlak][batueffort]
 * [Kürşat Talha Berk Yamanoğlu][berkeffort]
+* [Ahmet Berat Can][berateffort]
 
 
 [refikaeffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Refika-Kalyoncu-Personal-Effort
@@ -98,6 +101,7 @@
 [burakcaneffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Burakcan-Kaz%C4%B1m-Ye%C5%9Fil-Personal-Effort
 [batueffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Batuhan-Tongarlak-Personal-Efforts
 [berkeffort]: https://github.com/bounswe/2021SpringGroup12/wiki/K%C3%BCr%C5%9Fat-Talha-Berk-Yamano%C4%9Flu-Personal-Effort
+[berateffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Ahmet-Berat-Can-Personal-Effort
 
 # 🔬 Research
 * [Git as a VCS][gitasvcs]
