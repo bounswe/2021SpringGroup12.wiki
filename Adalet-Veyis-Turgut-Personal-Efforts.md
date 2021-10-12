@@ -1,16 +1,29 @@
 Here is what I've done week by week.
 
-- [Week #1](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-1-22032021---29032021)
-- [Week #2](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-2-30032021---05042021)
-- [Week #3](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-3-06042021---12042021)
-- [Week #4](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-4-13042021---19042021)
-- [Week #5](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-5-20042021---26042021)
-- [Week #6](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-6-27042021---03052021)
-- [Week #7](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-7-04052021---10052021)
-- [Week #8](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-8----spring-break11052021---17052021)
-- [Week #9](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-9-18052021---24052021)
-- [Week #10](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts/_edit#week-10-25052021---31052021)
-- [Week #11](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts/_edit#week-11-01062021---07012021)
+**CMPE 451**
+
+## Week #1 (12.10.2021 - 19.10.2021)
+
+> - 1.
+>   - **Task:** Uploaded [meeting notes](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%231-(12.10.2021)) and created necessary issues. [issue #1](https://github.com/bounswe/2021SpringGroup12/pull/215), [issue #2](https://github.com/bounswe/2021SpringGroup12/pull/216), [issue #3](https://github.com/bounswe/2021SpringGroup12/pull/217)
+>   - **Date and Time:** 12.10.2021, 22:00- 22:30
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Documentation
+
+
+**CMPE 352**
+
+  - [Week #1](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-1-22032021---29032021)
+  - [Week #2](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-2-30032021---05042021)
+  - [Week #3](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-3-06042021---12042021)
+  - [Week #4](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-4-13042021---19042021)
+  - [Week #5](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-5-20042021---26042021)
+  - [Week #6](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-6-27042021---03052021)
+  - [Week #7](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-7-04052021---10052021)
+  - [Week #8](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-8----spring-break11052021---17052021)
+  - [Week #9](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-9-18052021---24052021)
+  - [Week #10](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts/_edit#week-10-25052021---31052021)
+  - [Week #11](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts/_edit#week-11-01062021---07012021)
 
 
 ## Week #11 (01.06.2021 - 07.01.2021)
