@@ -18,14 +18,21 @@
 <tr>
 <td>Necessary Team Members</td>
 <td>Slack</td>
-<td>For urgent issues</td>
+<td>For urgent issues.</td>
 <td>When necessary</td>
 </tr>
+
 <tr>
 <td>All Team Members are expected</td>
 <td>Slack</td>
-<td>Weekly progress review</td>
+<td>Weekly progress review.</td>
 <td>Sundays</td>
+</tr>
+<tr>
+<td>Backend Team</td>
+<td>Slack</td>
+<td>Discussing backend development.</td>
+<td>When necessary</td>
 </tr>
 </tbody>
 </table>
