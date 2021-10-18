@@ -1,21 +1,26 @@
 # Welcome to our Wiki Page! 
-We are the Group 12 of the 2021 Spring CmpE352 class. <br>
+We are the Group 12 of the 2021 Spring CmpE451 class. <br>
 Here in this Wiki Page you can find all the necessary information about our group and our schedule, meeting notes etc. <br>
 You can reach all the pages via sidebar as well. <br>
 
 ---
 
 ## Group Members 🏃 🏃  
-* [**Refika Kalyoncu**][refika] - [Personal Effort][refikaeffort]
+### Backend Team
 * [**Adalet Veyis Turgut**][veyis] - [Personal Effort][veyiseffort]
-* [**Ömer Yılmaz**][omer] - [Personal Effort][omereffort]
-* [**İhsan Gökcül**][ihsan] - [Personal Effort][ihsaneffort]
-* [**Gökay Yıldız**][gokay] - [Personal Effort][gokayeffort]
 * [**Burakcan Kazım Yeşil**][burakcan] - [Personal Effort][burakcaneffort]
+### Frontend Team
+* [**Ömer Yılmaz**][omer] - [Personal Effort][omereffort]
 * [**Batuhan Tongarlak**][batu] - [Personal Effort][batueffort]
-* [**Kürşat Talha Berk Yamanoğlu**][berk] - [Personal Effort][berkeffort]
 * [**Ahmet Berat Can**][berat] - [Personal Effort][berateffort]
+### Android Team
+* [**Kürşat Talha Berk Yamanoğlu**][berk] - [Personal Effort][berkeffort]
+* [**Refika Kalyoncu**][refika] - [Personal Effort][refikaeffort]
+* [**İhsan Gökcül**][ihsan] - [Personal Effort][ihsaneffort]
+
+
 ### Old Members
+* [**Gökay Yıldız**][gokay] - [Personal Effort][gokayeffort]
 * [**Doğukan Türksoy**][dogukan] - [Personal Effort][dogukaneffort]
 
 [refika]: https://github.com/bounswe/2021SpringGroup12/wiki/Refika-Kalyoncu
@@ -49,35 +54,8 @@ You can reach all the pages via sidebar as well. <br>
 [complan]: https://github.com/bounswe/2021SpringGroup12/wiki/Communication-Plan
 
 ## Meeting Notes 📋 
-* [Meeting #1 (26.03.2021)][Meeting1]
-* [Meeting #2 (30.03.2021)][Meeting2]
-* [Meeting #3 (02.04.2021)][Meeting3]
-* [Meeting #4 (05.04.2021)][Meeting4]
-* [Customer Meeting #1 (15.04.2021)][customer#1]
-* [Meeting #5 (15.04.2021)][Meeting5]
-* [Meeting #6 (17.04.2021)][Meeting6]
-* [Meeting #7 (21.04.2021)][Meeting7]
-* [Customer Meeting #2 (24.04.2021)][customer#2]
-* [Meeting #8 (25.04.2021)][Meeting8]
-* [Meeting #9 (01.05.2021)][Meeting9]
-* [Meeting #10 (03.05.2021)][Meeting10]
-* [Meeting #11 (21.05.2021)][Meeting11]
-* [Meeting #12 (23.05.2021)][Meeting12]
-* [Meeting #13 (28.05.2021)][Meeting13]
-* [Meeting #14 (01.06.2021)][meeting14]
-* [Meeting #15 (03.06.2021)][meeting15]
-* [Meeting #16 (06.06.2021)][meeting16]
-* [Meeting #17 (06.06.2021)][meeting17]
-* [Meeting #18 (07.06.2021)][meeting18]
+* [Meeting #1 (12.10.2021)][Meeting1]
 
-
-## Research 🔎 
-* [Git as a VCS](https://github.com/bounswe/2021SpringGroup12/wiki/Git-as-a-Version-Management-System)
-* [Favorite Repositories](https://github.com/bounswe/2021SpringGroup12/wiki/Favorite-Repositories)⭐ 
-## Requirements 
-* [Related Software Systems Analysis Table](https://github.com/bounswe/2021SpringGroup12/wiki/Related-Softwares-Tables)
-* [Project Requirements](https://github.com/bounswe/2021SpringGroup12/wiki/Requirements) 
-* [Questions](https://github.com/bounswe/2021SpringGroup12/wiki/Questions-to-be-clarified-by-customer)
 
 ## Scenarios and Mockups
 * [Scenarios and Mockups](https://github.com/bounswe/2021SpringGroup12/wiki/Scenarios-and-Mockups)
@@ -92,7 +70,7 @@ You can reach all the pages via sidebar as well. <br>
 * [Class Diagram](https://github.com/bounswe/2021SpringGroup12/wiki/Class-Diagram)
 * [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup12/wiki/Sequence-Diagrams)
 
-## Milestone Reports
+## Milestone Reports (CMPE352)
 * [Milestone 1](https://github.com/bounswe/2021SpringGroup12/blob/master/deliverables/M1-Group12.pdf)
 * [Milestone 2](https://github.com/bounswe/2021SpringGroup12/blob/master/deliverables/M2_Report_Group12.pdf)
 
@@ -101,23 +79,4 @@ You can reach all the pages via sidebar as well. <br>
 * [Documentation](https://github.com/bounswe/2021SpringGroup12/wiki/Practice-app-Documentation)
 
 
-[Meeting1]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%231-(26.03.2021)
-[Meeting2]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%232(30.03.2021)
-[Meeting3]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%233-(02.04.2021)
-[Meeting4]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%234-(05.04.2021)
-[customer#1]: https://github.com/bounswe/2021SpringGroup12/wiki/Customer-Meeting-%231
-[Meeting5]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%235-(15.04.2021)
-[Meeting6]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%236-(17.04.21)
-[Meeting7]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%237-(21.04.2021)
-[customer#2]:https://github.com/bounswe/2021SpringGroup12/wiki/Customer-Meeting-%232
-[Meeting8]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%238-(25.04.2021)
-[Meeting9]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%239-(01.05.2021)
-[Meeting10]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%2310-(03.05.2021)
-[meeting11]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%2311-(21.05.2021)
-[meeting12]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%2312-(23.05.2021)
-[meeting13]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%2313-(28.05.2021)
-[meeting14]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%2314-(01.06.2021)
-[meeting15]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%2315-(03.06.2021)
-[meeting16]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%2316-(06.06.2021)
-[meeting17]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%2317-(06.06.2021)
-[meeting18]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%2318-(07.06.2021)
+[Meeting1]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%231-(12.10.2021)
