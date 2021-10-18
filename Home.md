@@ -55,8 +55,8 @@ You can reach all the pages via sidebar as well. <br>
 
 ## Meeting Notes 📋 
 * [Meeting #1 (12.10.2021)][Meeting1]
-
-
+## Requirements
+* [Requirements](https://github.com/bounswe/2021SpringGroup12/wiki/Requirements)
 ## Scenarios and Mockups
 * [Scenarios and Mockups](https://github.com/bounswe/2021SpringGroup12/wiki/Scenarios-and-Mockups)
   * [Scenario #1](https://github.com/bounswe/2021SpringGroup12/wiki/Scenario-%231)
