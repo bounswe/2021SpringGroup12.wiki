@@ -11,9 +11,9 @@
 <tbody>
 <tr>
 <td>All Team Members are expected</td>
-<td>Zoom,Discord, Google Meet</td>
+<td>Cmpe451 Ps Zoom Session</td>
 <td>Discussion about tasks and distributing them.</td>
-<td>Wednesday at 21.30 (may change due to availability)</td>
+<td>Tuesday 15:00</td>
 </tr>
 <tr>
 <td>Necessary Team Members</td>
