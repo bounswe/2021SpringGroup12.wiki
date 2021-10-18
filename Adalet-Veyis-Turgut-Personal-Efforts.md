@@ -3,7 +3,7 @@ Here is what I've done week by week.
 ## Week #1 (12.10.2021 - 19.10.2021)
 
 > - 1.
->   - **Task:** Uploaded [meeting notes](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%231-(12.10.2021)) and created necessary issues. [issue #1](https://github.com/bounswe/2021SpringGroup12/pull/215), [issue #2](https://github.com/bounswe/2021SpringGroup12/pull/216), [issue #3](https://github.com/bounswe/2021SpringGroup12/pull/217)
+>   - **Task:** Uploaded [meeting notes](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%231-(12.10.2021)) and created necessary issues. [issue #1](https://github.com/bounswe/2021SpringGroup12/issues/215), [issue #2](https://github.com/bounswe/2021SpringGroup12/issues/216), [issue #3](https://github.com/bounswe/2021SpringGroup12/issues/217)
 >   - **Date and Time:** 12.10.2021, 22:00- 22:30
 >   - **Duration:** 30 mins
 >   - **Type of Work:** Documentation
