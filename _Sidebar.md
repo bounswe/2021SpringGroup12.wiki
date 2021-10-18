@@ -13,13 +13,10 @@
 * [Adalet Veyis Turgut][veyis]
 * [Ömer Yılmaz][omer]
 * [İhsan Gökcül][ihsan]
-* [Gökay Yıldız][gokay]
 * [Burakcan Kazım Yeşil][burakcan]
 * [Batuhan Tongarlak][batu]
 * [Kürşat Talha Berk Yamanoğlu][berk]
 * [Ahmet Berat Can][berat]
-# Old Members
-* [Doğukan Türksoy][dogukan]
 
 [refika]: https://github.com/bounswe/2021SpringGroup12/wiki/Refika-Kalyoncu
 [veyis]: https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut
@@ -32,8 +29,75 @@
 [berk]: https://github.com/bounswe/2021SpringGroup12/wiki/K%C3%BCr%C5%9Fat-Talha-Berk-Yamano%C4%9Flu
 [berat]: https://github.com/bounswe/2021SpringGroup12/wiki/Ahmet-Berat-Can
 
-# 📝 Meeting Notes
+# 📝 Meeting Notes (CMPE451)
 * [Meeting Notes Template][meetingtemplate]
+* [Meeting #1 (12.10.2021)][Meeting1]
+
+[Meeting1]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%231-(12.10.2021)
+
+# Personal Efforts
+* [Refika Kalyoncu][refikaeffort]
+* [Adalet Veyis Turgut][veyiseffort]
+* [Ömer Yılmaz][omereffort]
+* [İhsan Gökcül][ihsaneffort]
+* [Burakcan Kazım Yeşil][burakcaneffort]
+* [Batuhan Tongarlak][batueffort]
+* [Kürşat Talha Berk Yamanoğlu][berkeffort]
+* [Ahmet Berat Can][berateffort]
+
+
+[refikaeffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Refika-Kalyoncu-Personal-Effort
+[veyiseffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts
+[omereffort]: https://github.com/bounswe/2021SpringGroup12/wiki/%C3%96mer-Y%C4%B1lmaz-Personal-Efforts
+[ihsaneffort]: https://github.com/bounswe/2021SpringGroup12/wiki/%C4%B0hsan-G%C3%B6kc%C3%BCl-Personal-Effort
+[gokayeffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Mehmet-G%C3%B6kay-Y%C4%B1ld%C4%B1z-Personal-Efforts
+[dogukaneffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Do%C4%9Fukan-T%C3%BCrksoy-Personal-Efforts
+[burakcaneffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Burakcan-Kaz%C4%B1m-Ye%C5%9Fil-Personal-Effort
+[batueffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Batuhan-Tongarlak-Personal-Efforts
+[berkeffort]: https://github.com/bounswe/2021SpringGroup12/wiki/K%C3%BCr%C5%9Fat-Talha-Berk-Yamano%C4%9Flu-Personal-Effort
+[berateffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Ahmet-Berat-Can-Personal-Effort
+
+
+# Requirements
+* [Related Software Systems Analysis Table](https://github.com/bounswe/2021SpringGroup12/wiki/Related-Softwares-Tables)
+* [Requirements](https://github.com/bounswe/2021SpringGroup12/wiki/Requirements) 
+* [Questions](https://github.com/bounswe/2021SpringGroup12/wiki/Questions-to-be-clarified-by-customer)
+
+# Scenarios and Mockups
+* [Scenarios and Mockups](https://github.com/bounswe/2021SpringGroup12/wiki/Scenarios-and-Mockups)
+  * [Scenario #1](https://github.com/bounswe/2021SpringGroup12/wiki/Scenario-%231)
+  * [Scenario #2](https://github.com/bounswe/2021SpringGroup12/wiki/Scenario-%232)
+  * [Scenario #3.1](https://github.com/bounswe/2021SpringGroup12/wiki/Scenario-%233.1:-Creating-Group-Goal)
+  * [Scenario #3.2](https://github.com/bounswe/2021SpringGroup12/wiki/Scenario-%233.2-Web:-Joining-Group-Goal)
+  * [Scenario #4](https://github.com/bounswe/2021SpringGroup12/wiki/Scenario-%234)
+
+
+# Diagrams
+* [Use Case Diagram](https://github.com/bounswe/2021SpringGroup12/wiki/Use-Case-Diagram)
+* [Class Diagram](https://github.com/bounswe/2021SpringGroup12/wiki/Class-Diagram)
+* [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup12/wiki/Sequence-Diagrams)
+
+# Milestone Reports (CMPE352)
+* [Milestone 1](https://github.com/bounswe/2021SpringGroup12/blob/master/deliverables/M1-Group12.pdf)
+* [Milestone 2](https://github.com/bounswe/2021SpringGroup12/blob/master/deliverables/M2_Report_Group12.pdf)
+
+# 🔬 Research (CMPE352)
+* [Git as a VCS][gitasvcs]
+* [Favorite Repositories][favrepos]
+
+## Lessons Learned (CMPE352)
+* [Group](https://github.com/bounswe/2021SpringGroup12/wiki/Lessons_Leaned_Group12)
+* [Gokay](https://github.com/bounswe/2021SpringGroup12/wiki/Lessons_learned_GokayYildiz)
+* [Batuhan](https://github.com/bounswe/2021SpringGroup12/wiki/Lessons_Learned_BatuhanTongarlak)
+* [Veyis](https://github.com/bounswe/2021SpringGroup12/wiki/Lessons_learned_AdaletVeyisTurgut)
+* [İhsan](https://github.com/bounswe/2021SpringGroup12/wiki/Lessons_learned_%C4%B0hsanG%C3%B6kc%C3%BCl)
+
+
+[gitasvcs]: https://github.com/bounswe/2021SpringGroup12/wiki/Git-as-a-Version-Management-System
+[favrepos]: https://github.com/bounswe/2021SpringGroup12/wiki/Favorite-Repositories
+
+
+# 📝 Meeting Notes (CMPE352)
 * [Meeting #1][meeting1]
 * [Meeting #2][meeting2]
 * [Meeting #3][meeting3]
@@ -79,65 +143,3 @@
 [meeting18]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%2318-(07.06.2021)
 
 
-# Personal Efforts
-* [Refika Kalyoncu][refikaeffort]
-* [Adalet Veyis Turgut][veyiseffort]
-* [Ömer Yılmaz][omereffort]
-* [İhsan Gökcül][ihsaneffort]
-* [Gökay Yıldız][gokayeffort]
-* [Doğukan Türksoy][dogukaneffort]
-* [Burakcan Kazım Yeşil][burakcaneffort]
-* [Batuhan Tongarlak][batueffort]
-* [Kürşat Talha Berk Yamanoğlu][berkeffort]
-* [Ahmet Berat Can][berateffort]
-
-
-[refikaeffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Refika-Kalyoncu-Personal-Effort
-[veyiseffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts
-[omereffort]: https://github.com/bounswe/2021SpringGroup12/wiki/%C3%96mer-Y%C4%B1lmaz-Personal-Efforts
-[ihsaneffort]: https://github.com/bounswe/2021SpringGroup12/wiki/%C4%B0hsan-G%C3%B6kc%C3%BCl-Personal-Effort
-[gokayeffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Mehmet-G%C3%B6kay-Y%C4%B1ld%C4%B1z-Personal-Efforts
-[dogukaneffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Do%C4%9Fukan-T%C3%BCrksoy-Personal-Efforts
-[burakcaneffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Burakcan-Kaz%C4%B1m-Ye%C5%9Fil-Personal-Effort
-[batueffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Batuhan-Tongarlak-Personal-Efforts
-[berkeffort]: https://github.com/bounswe/2021SpringGroup12/wiki/K%C3%BCr%C5%9Fat-Talha-Berk-Yamano%C4%9Flu-Personal-Effort
-[berateffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Ahmet-Berat-Can-Personal-Effort
-
-# 🔬 Research
-* [Git as a VCS][gitasvcs]
-* [Favorite Repositories][favrepos]
-
-# Requirements
-* [Related Software Systems Analysis Table](https://github.com/bounswe/2021SpringGroup12/wiki/Related-Softwares-Tables)
-* [Requirements](https://github.com/bounswe/2021SpringGroup12/wiki/Requirements) 
-* [Questions](https://github.com/bounswe/2021SpringGroup12/wiki/Questions-to-be-clarified-by-customer)
-
-# Scenarios and Mockups
-* [Scenarios and Mockups](https://github.com/bounswe/2021SpringGroup12/wiki/Scenarios-and-Mockups)
-  * [Scenario #1](https://github.com/bounswe/2021SpringGroup12/wiki/Scenario-%231)
-  * [Scenario #2](https://github.com/bounswe/2021SpringGroup12/wiki/Scenario-%232)
-  * [Scenario #3.1](https://github.com/bounswe/2021SpringGroup12/wiki/Scenario-%233.1:-Creating-Group-Goal)
-  * [Scenario #3.2](https://github.com/bounswe/2021SpringGroup12/wiki/Scenario-%233.2-Web:-Joining-Group-Goal)
-  * [Scenario #4](https://github.com/bounswe/2021SpringGroup12/wiki/Scenario-%234)
-
-
-
-## Diagrams
-* [Use Case Diagram](https://github.com/bounswe/2021SpringGroup12/wiki/Use-Case-Diagram)
-* [Class Diagram](https://github.com/bounswe/2021SpringGroup12/wiki/Class-Diagram)
-* [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup12/wiki/Sequence-Diagrams)
-
-## Milestone Reports
-* [Milestone 1](https://github.com/bounswe/2021SpringGroup12/blob/master/deliverables/M1-Group12.pdf)
-* [Milestone 2](https://github.com/bounswe/2021SpringGroup12/blob/master/deliverables/M2_Report_Group12.pdf)
-
-## Lessons Learned
-* [Group](https://github.com/bounswe/2021SpringGroup12/wiki/Lessons_Leaned_Group12)
-* [Gokay](https://github.com/bounswe/2021SpringGroup12/wiki/Lessons_learned_GokayYildiz)
-* [Batuhan](https://github.com/bounswe/2021SpringGroup12/wiki/Lessons_Learned_BatuhanTongarlak)
-* [Veyis](https://github.com/bounswe/2021SpringGroup12/wiki/Lessons_learned_AdaletVeyisTurgut)
-* [İhsan](https://github.com/bounswe/2021SpringGroup12/wiki/Lessons_learned_%C4%B0hsanG%C3%B6kc%C3%BCl)
-
-
-[gitasvcs]: https://github.com/bounswe/2021SpringGroup12/wiki/Git-as-a-Version-Management-System
-[favrepos]: https://github.com/bounswe/2021SpringGroup12/wiki/Favorite-Repositories
