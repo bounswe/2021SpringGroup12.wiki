@@ -65,6 +65,9 @@ You can reach all the pages via sidebar as well. <br>
   * [Scenario #3.2](https://github.com/bounswe/2021SpringGroup12/wiki/Scenario-%233.2-Web:-Joining-Group-Goal)
   * [Scenario #4](https://github.com/bounswe/2021SpringGroup12/wiki/Scenario-%234)
 
+## Project Plan
+
+ *  [Project Plan](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts)
 ## Diagrams
 * [Use Case Diagram](https://github.com/bounswe/2021SpringGroup12/wiki/Use-Case-Diagram)
 * [Class Diagram](https://github.com/bounswe/2021SpringGroup12/wiki/Class-Diagram)
