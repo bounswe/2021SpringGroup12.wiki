@@ -26,5 +26,11 @@ Here is what I've done week by week.
 >   - **Duration:** 15 mins
 >   - **Type of Work:** Documentation, Wiki
 
-> Total: 2.5 hours
+> - 5.
+>   - **Task:** Updating project plan.
+>   - **Date and Time:** 19.10.2021, 13:00- 14:00
+>   - **Duration:** 1 hour
+>   - **Type of Work:** Documentation, Wiki
+
+> Total: 3.5 hours
 
