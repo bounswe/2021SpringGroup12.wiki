@@ -34,6 +34,12 @@
 <td>Discussing backend development.</td>
 <td>When necessary</td>
 </tr>
+<tr>
+<td>Android Team</td>
+<td>Zoom</td>
+<td>Discussing android development.</td>
+<td>Every Thursday 15.00</td>
+</tr>
 </tbody>
 </table>
 
