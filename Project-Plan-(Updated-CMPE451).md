@@ -8,8 +8,7 @@
 ![Cmpe 451 - Group12-5](https://user-images.githubusercontent.com/47869761/137893681-45f42d87-535a-4314-870f-5d08584ece14.png)
 ![Cmpe 451 - Group12-6](https://user-images.githubusercontent.com/47869761/137893722-a0d86b95-3a3b-4011-a81e-3492983213e7.png)
 
-![Cmpe 451 - Group12-7](https://user-images.githubusercontent.com/47869761/137893739-1a6f294c-4c31-4c86-879f-
-6a767a3b6f63.png)
+![Cmpe 451 - Group12-7](https://user-images.githubusercontent.com/47869761/137893739-1a6f294c-4c31-4c86-879f-6a767a3b6f63.png)
 
 ![Cmpe 451 - Group12-8](https://user-images.githubusercontent.com/47869761/137893743-4e512f96-5582-4069-b599-f77da25a54fd.png)
 
