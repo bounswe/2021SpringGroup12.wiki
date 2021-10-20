@@ -13,7 +13,7 @@
 - [x] Ömer
 
 # Meeting Notes
-* In Requirements, 1.1.1.1 and 1.1.1.2 will be removed.
+* In Requirements, 1.1.1.1 will be removed.
 * There will be no mail authentication for the register.
 * No private profiles.
 * Explain 1.1.3.7 better. It might be misleading.
