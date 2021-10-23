@@ -68,7 +68,7 @@ You can reach all the pages via sidebar as well. <br>
 
 ## Project Plan
 
- *  [Project Plan](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts)
+ *  [Project Plan](https://github.com/bounswe/2021SpringGroup12/wiki/Project-Plan-(Updated-CMPE451))
 ## Diagrams
 * [Use Case Diagram](https://github.com/bounswe/2021SpringGroup12/wiki/Use-Case-Diagram)
 * [Class Diagram](https://github.com/bounswe/2021SpringGroup12/wiki/Class-Diagram)
