@@ -29,3 +29,4 @@ Git hooks can be found in `./.git/hooks` folder of every git repository you crea
 ## References
 - [GitHooks](https://githooks.com/)
 - [Git Scm - Git Hooks](https://www.git-scm.com/docs/githooks)
+- [Group Wiki Commit Messages Page](https://github.com/bounswe/2021SpringGroup12/wiki/Commit-Message-Convention)
