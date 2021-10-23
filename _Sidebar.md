@@ -86,7 +86,9 @@
 # 🔬 Research (CMPE352)
 * [Git as a VCS][gitasvcs]
 * [Favorite Repositories][favrepos]
+* [Commit Messages][commitmsg]
 * [Git Hooks][githooks]
+
 ## Lessons Learned (CMPE352)
 * [Group](https://github.com/bounswe/2021SpringGroup12/wiki/Lessons_Leaned_Group12)
 * [Gokay](https://github.com/bounswe/2021SpringGroup12/wiki/Lessons_learned_GokayYildiz)
@@ -97,6 +99,7 @@
 
 [gitasvcs]: https://github.com/bounswe/2021SpringGroup12/wiki/Git-as-a-Version-Management-System
 [favrepos]: https://github.com/bounswe/2021SpringGroup12/wiki/Favorite-Repositories
+[commitmsg]: https://github.com/bounswe/2021SpringGroup12/wiki/Commit-Message-Convention
 [githooks]: https://github.com/bounswe/2021SpringGroup12/wiki/Git-Hooks
 
 
