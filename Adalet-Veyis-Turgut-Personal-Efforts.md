@@ -3,34 +3,79 @@ Here is what I've done week by week.
 ## Week #1 (12.10.2021 - 19.10.2021)
 
 > - 1.
->   - **Task:** Uploaded [meeting notes](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%231-(12.10.2021)) and created necessary issues. [issue #1](https://github.com/bounswe/2021SpringGroup12/issues/215), [issue #2](https://github.com/bounswe/2021SpringGroup12/issues/216), [issue #3](https://github.com/bounswe/2021SpringGroup12/issues/217)
+>   - **Task:** Attending group meeting at lab session.
+>   - **Date and Time:** 12.10.2021, 15:00- 17:00
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Meeting
+
+> - 2.
+>   - **Task:** Uploaded [meeting notes](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%231-(12.10.2021)) and created necessary issues. [issue #215](https://github.com/bounswe/2021SpringGroup12/issues/215), [issue #216](https://github.com/bounswe/2021SpringGroup12/issues/216), [issue #217](https://github.com/bounswe/2021SpringGroup12/issues/217)
 >   - **Date and Time:** 12.10.2021, 22:00- 22:30
 >   - **Duration:** 30 mins
 >   - **Type of Work:** Documentation
 
-> - 2.
->   - **Task:** Reviewed the requirements, diagrams, design and plan. [issue](https://github.com/bounswe/2021SpringGroup12/issues/219)
+> - 3.
+>   - **Task:** Reviewed the requirements, diagrams, design and plan. [issue #219](https://github.com/bounswe/2021SpringGroup12/issues/219)
 >   - **Date and Time:** 15.10.2021, 21:00- 22:00
 >   - **Duration:** 1 hour
 >   - **Type of Work:** Assignment, Review
 
-> - 3.
->   - **Task:** Updated [Wiki sidebar](https://github.com/bounswe/2021SpringGroup12/wiki/_Sidebar/_edit),  [wiki home](https://github.com/bounswe/2021SpringGroup12/wiki/Home/_edit), [coms plan](https://github.com/bounswe/2021SpringGroup12/wiki/Communication-Plan) pages. Since we are done with Cmpe352 and now dealing with Cmpe451. [issue](https://github.com/bounswe/2021SpringGroup12/issues/217)
+> - 4.
+>   - **Task:** Updated [Wiki sidebar](https://github.com/bounswe/2021SpringGroup12/wiki/_Sidebar/_edit),  [wiki home](https://github.com/bounswe/2021SpringGroup12/wiki/Home/_edit), [coms plan](https://github.com/bounswe/2021SpringGroup12/wiki/Communication-Plan) pages. Since we are done with Cmpe352 and now dealing with Cmpe451. [issue #217](https://github.com/bounswe/2021SpringGroup12/issues/217)
 >   - **Date and Time:** 18.10.2021, 21:00- 21:45
 >   - **Duration:** 45 mins
 >   - **Type of Work:** Wiki
 
-> - 4.
+> - 5.
 >   - **Task:** Written this page and organized personal wiki page.
 >   - **Date and Time:** 18.10.2021, 21:45- 22:00
 >   - **Duration:** 15 mins
 >   - **Type of Work:** Documentation, Wiki
 
-> - 5.
+> - 6.
 >   - **Task:** Updating project plan.
 >   - **Date and Time:** 19.10.2021, 13:00- 14:00
 >   - **Duration:** 1 hour
->   - **Type of Work:** Documentation, Wiki
+>   - **Type of Work:** Documentation, Wiki, Planning
 
-> Total: 3.5 hours
+> Total: 5.5 hours
 
+## Week #2 (19.10.2021 - 26.10.2021)
+
+> - 1.
+>   - **Task:** Attending [group meeting](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%232-(19.10.2021)) at lab session.
+>   - **Date and Time:** 19.10.2021, 15:00- 17:00
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Meeting
+
+> - 2.
+>   - **Task:** Updating project plan on Project Libre thoroughly regarding feedbacks from last lab session. [Issue #219](https://github.com/bounswe/2021SpringGroup12/issues/219)
+>   - **Date and Time:** 21.10.2021, 22:00- 23:30
+>   - **Duration:** 1.5 hours
+>   - **Type of Work:** Documentation, Wiki, Planning
+
+> - 3.
+>   - **Task:** Updating project requirements thoroughly regarding feedbacks from last lab session. [Issue #219](https://github.com/bounswe/2021SpringGroup12/issues/219)
+>   - **Date and Time:** 23.10.2021, 14:30- 15:00
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Documentation, Wiki, Planning
+
+> - 4.
+>   - **Task:** Updating project class diagram regarding feedbacks from last lab session. [Issue #219](https://github.com/bounswe/2021SpringGroup12/issues/219)
+>   - **Date and Time:** 23.10.2021, 15:00- 15:20
+>   - **Duration:** 20 mins
+>   - **Type of Work:** Documentation, Wiki, Planning
+
+> - 5.
+>   - **Task:** Meeting with Ömer Arslan and İhsan Gökcül. We reviewed others work and gave feedback. Told Berk and Batuhan and speed up.
+>   - **Date and Time:** 24.10.2021, 20:00- 20:20
+>   - **Duration:** 20 mins
+>   - **Type of Work:** Meeting, Review, Planning
+
+> - 6.
+>   - **Task:** Initialized backend server and uploaded to github. [Issue #229](https://github.com/bounswe/2021SpringGroup12/issues/229)
+>   - **Date and Time:** 26.10.2021, 01:00- 01:40
+>   - **Duration:** 40 mins
+>   - **Type of Work:** Coding
+
+> Total: 5.5 hours
