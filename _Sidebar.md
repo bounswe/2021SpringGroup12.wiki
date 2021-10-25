@@ -3,6 +3,11 @@
 
 [home]: https://github.com/bounswe/2021SpringGroup12/wiki/Home
 
+## Repo Rules 
+* [Git Usage (Branching, Merging)][gitusage]
+
+[gitusage]: https://github.com/bounswe/2021SpringGroup12/wiki/Git-Usage-Rules-(Branching,-Merging)
+
 # Course Related
 * [Communication Plan][complan]
 
