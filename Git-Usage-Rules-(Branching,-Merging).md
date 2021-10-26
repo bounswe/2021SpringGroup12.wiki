@@ -17,9 +17,17 @@ These branches are for each team to have their stable releases. The code here ma
 - Pull requests for this branch must be approved by all of the subteam members before merge.
 
 ### `subteam/dev` Branches;
-This is the ongoing development branch. Most of the prs will be merged into this branch thus it may not be always stable. As other in-subteam members keep using the code in here, it will be slowly tested and fixed. 
+This is the ongoing development branch that is collective to the subteam. Most of the prs will be merged into this branch thus it may not be always stable. As other in-subteam members keep using the code in here, it will be slowly tested and fixed. 
 
 - These branches are for development cycles and should only be used by the related teams members.
 - Any new feature should be implemented on a new branch based on this branch and then should be merged into this branch using a pr.
 - Pull requests for this branch must be approved by at least 1 other subteam member before merge.
 - When the subteam decides a new stable version is reached, a new pr should be created to merge this branch into `subteam/main`
+
+
+### `subteam/<branchname>` Branches;
+This is the ongoing development branch for each feature. Once the implementation is done, a pr should be opened to merge this branch into `subteam/dev`. 
+
+- <branchname> should be concise and should contain information about the feature to be implemented.
+- This branch should be based on 'subteam/dev'.
+- When the owner decides it is ready for review, they should create a pr from this branch into the dev branch.
