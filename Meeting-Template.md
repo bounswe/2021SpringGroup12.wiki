@@ -6,11 +6,10 @@
 - [ ] Veyis
 - [ ] Berk
 - [ ] Refika
-- [ ] Doğukan 
 - [ ] Batuhan
 - [ ] Burakcan
 - [ ]  İhsan 
-- [ ]  Gökay
+- [ ]  Berat
 - [ ] Ömer
 # Agenda
 *
