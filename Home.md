@@ -49,13 +49,15 @@ You can reach all the pages via sidebar as well. <br>
 ---
 
 ## Communication Plan 📞
-* [Communication Plan][complan]
+* [Communication Plan](https://github.com/bounswe/2021SpringGroup12/wiki/Communication-Plan)
 
-[complan]: https://github.com/bounswe/2021SpringGroup12/wiki/Communication-Plan
 
 ## Meeting Notes 📋 
 * [Meeting #1 (12.10.2021)][Meeting1]
 * [Meeting #2 (19.10.2021)][Meeting2]
+* [Meeting #3 (26.10.2021)][Meeting3]
+
+
 ## Requirements
 * [Requirements](https://github.com/bounswe/2021SpringGroup12/wiki/Requirements)
 ## Scenarios and Mockups
@@ -69,7 +71,8 @@ You can reach all the pages via sidebar as well. <br>
 ## Project Plan
 
  *  [Project Plan](https://github.com/bounswe/2021SpringGroup12/wiki/Project-Plan-(Updated-CMPE451))
-## Diagrams
+
+## Design
 * [Use Case Diagram](https://github.com/bounswe/2021SpringGroup12/wiki/Use-Case-Diagram)
 * [Class Diagram](https://github.com/bounswe/2021SpringGroup12/wiki/Class-Diagram)
 * [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup12/wiki/Sequence-Diagrams)
@@ -82,7 +85,6 @@ You can reach all the pages via sidebar as well. <br>
 ## Practice-app
 * [Documentation](https://github.com/bounswe/2021SpringGroup12/wiki/Practice-app-Documentation)
 
-
-
 [Meeting1]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%231-(12.10.2021)
 [Meeting2]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%232-(19.10.2021)
+[Meeting3]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%233-(26.10.2021)
