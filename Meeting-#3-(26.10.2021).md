@@ -13,8 +13,8 @@
 - [x] Ömer
 - [x] Zeynep Hoca
 # Agenda
-* Rewieving Zeynep Hoca's feedback about wiki.
-* Deciding implemention of login pages.
+* Reviewing Zeynep Hoca's feedback about wiki.
+* Deciding implementation of login pages.
 
 # Meeting Notes
 * Studying W3C standarts is not a work to underestimate, so it should be added to the project plan.
