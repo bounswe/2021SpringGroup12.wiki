@@ -1,9 +1,11 @@
 ## 1. Creating a New Goal 
 ![image](https://user-images.githubusercontent.com/51854114/116730620-62849280-a9f1-11eb-88e5-27e4ceaa92c1.png)
 
-## 2. Joining a Group With Invitation Code
+## 2. Joining a Group With Invitation Code 
 ![image](https://user-images.githubusercontent.com/47869761/116735330-03298100-a9f7-11eb-9e9f-4afa08c7052e.png)
+
 `"Invitation Code" and "Token" words are interchangeable. They both represent the same thing.`
+//veyis
 
 ## 3. Getting token for a group goal
 ![image](https://user-images.githubusercontent.com/38630218/116580246-db191f80-a91b-11eb-9bc0-f4aea84e5b21.png)
