@@ -80,7 +80,7 @@
   * [Scenario #4](https://github.com/bounswe/2021SpringGroup12/wiki/Scenario-%234)
 
 
-# Diagrams
+# Design
 * [Use Case Diagram](https://github.com/bounswe/2021SpringGroup12/wiki/Use-Case-Diagram)
 * [Class Diagram](https://github.com/bounswe/2021SpringGroup12/wiki/Class-Diagram)
 * [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup12/wiki/Sequence-Diagrams)
