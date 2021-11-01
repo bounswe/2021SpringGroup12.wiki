@@ -70,7 +70,10 @@
   * 1.1.3.14 Users shall be able to add entities.
     * 1.1.3.14.1 They shall be able to add standalone entities.
     * 1.1.3.14.2 They shall be able to add entities under other items.
-  * 1.1.3.15 Users shall be able to edit and search entities.
+  * 1.1.3.15 Users shall be able to search entities.
+  * 1.1.3.16 Users should be able to mute or enable notifications.
+  * 1.1.3.17 Users shall give feedback their about goals / subgoals.
+
 
 * 1.1.4 Groups
   * 1.1.4.1 Users shall be able to invite others using the invitation code (token).
@@ -85,10 +88,7 @@
 * 1.1.5 Interaction Between Users
   * 1.1.5.1 Users shall be able to visit others' personal page if their visibiliy is set to public, and see their public goals and analytics.
   * 1.1.5.2 Users shall be able to follow other users.
-  * 1.1.5.3 Users should be able to take notifications about the users they follow.
-    * 1.1.5.3.2 These notifications should be about their new goals, feedbacks, entities.
-    * 1.1.5.3.2 Users should be able to mute or enable these notifications.
-
+  
 
 * 1.1.6 User Interface
   * 1.1.6.1 Users shall be able to track their progress over time. They should see their weekly and monthly completion rate.
@@ -100,9 +100,8 @@
     <summary> 1.2 System Requirements </summary>
 
   * 1.2.1 Goals / Subgoals
-    * 1.2.1.1 The system shall take feedback from users about goals / subgoals.
-    * 1.2.1.2 The system shall provide resources section under goals / subgoals. This section should takes text, photo or question-answer as input. 
-    * 1.2.1.3 The system shall not allow guests to be group members.
+    * 1.2.1.1 The system shall provide resources section under goals / subgoals. This section should takes text, photo or question-answer as input. 
+    * 1.2.1.2 The system shall not allow guests to be group members.
 
   * 1.2.2 Searching
     * 1.2.2.1 The system shall support semantic search, which provides users to find semantically similar goals.
@@ -113,6 +112,9 @@
     * 1.2.3.1 The system shall send notifications.
     * 1.2.3.2 The system shall notify users regarding development with respect to a plan or others' in case of collaborative contexts. 
     * 1.2.3.3 The system shall notify users 1 hour before the start time of their tasks and routines.
+    * 1.2.3.4 The system should notify users about users they follow.
+      * 1.2.3.4.1 These notifications should be about their new goals, feedbacks, entities.
+   
 
   * 1.2.4 Analytics
     * 1.2.4.1 The system shall provide analytics about activities those have common lifetimes.
@@ -125,6 +127,9 @@
   * 1.2.6 Questions / Reflections
     * 1.2.6.1 The system shall let users to set reminders for questions.
     * 1.2.6.2 The system shall let users to mark questions as resolved.
+ 
+  * 1.2.7 Login / Account Management
+    * 1.2.7.1 The system should use confirmation mail upon password resetting.
 
   </details> 
 
@@ -142,8 +147,7 @@
     <summary> 2.2 Security </summary>
 
    * 2.2.1 User passwords shall be encrypted before storing in database using md5 or better hashing algorithms.
-   * 2.2.2 The system should use confirmation mail upon password resetting.
-   * 2.2.3 The System shall use HTTPS protocol.
+   * 2.2.2 The System shall use HTTPS protocol.
 
   </details> 
 
@@ -151,7 +155,15 @@
     <summary> 2.3 Portability </summary>
 
    * 2.3.1 The system should support modern web browsers.
+      * 2.3.1.1 Chrome version >= 89
+      * 2.3.1.2 Opera version >= 75
+      * 2.3.1.3 Safari version >= 14
+      * 2.3.1.4 Firefox version >= 85
+      * 2.3.4.5 Edge version >= 89
    * 2.3.2 Android application should support mid-tier mobile phones.
+      * 2.3.2.1 Android version >= 10
+      * 2.3.2.2 Free storage >= 1 GB
+      * 2.3.2.3 RAM >= 4 GB
 
   </details>
   
