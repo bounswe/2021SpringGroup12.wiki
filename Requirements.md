@@ -43,10 +43,11 @@
 * 1.1.1 Guests
   * 1.1.1.1 Guests shall enter their e-mail, name, surname, username and a password in order to sign up.
   * 1.1.1.2 Guests should be able to sign up using their Google accounts.
-  * 1.1.1.3 Guests shall be able to search for both public goals and users using marketplace.
+  * 1.1.1.3 Guests shall be able to search for users by their username.
+  * 1.1.1.4 Guests shall be able to search for public goals using the search functionality mentioned (1.2.2).
 
 * 1.1.2 Login
-  * 1.1.2.1 Users shall be able to login by using their credentials.
+  * 1.1.2.1 Users shall be able to login using their credentials.
   * 1.1.2.2 Users should be able to login using their Google accounts.
   * 1.1.2.3 Users shall be able to reset their passwords in case of forgetting. Confirmation mail should be used in this process.
 
@@ -72,7 +73,7 @@
     * 1.1.3.14.2 They shall be able to add entities under other items.
   * 1.1.3.15 Users shall be able to search entities.
   * 1.1.3.16 Users should be able to mute or enable notifications.
-  * 1.1.3.17 Users shall give feedback their about goals / subgoals.
+  * 1.1.3.17 Users shall be able to give feedback about their goals / subgoals.
 
 
 * 1.1.4 Groups
@@ -161,7 +162,7 @@
       * 2.3.1.4 Firefox version >= 85
       * 2.3.4.5 Edge version >= 89
    * 2.3.2 Android application should support mid-tier mobile phones.
-      * 2.3.2.1 Android version >= 10
+      * 2.3.2.1 Android version >= 21
       * 2.3.2.2 Free storage >= 1 GB
       * 2.3.2.3 RAM >= 4 GB
 
