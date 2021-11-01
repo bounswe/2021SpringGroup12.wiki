@@ -42,7 +42,7 @@
 # Actions
 | Person | Action | Deadline |
 |--------|--------|----------|
-Veyis and ..|Revising requirements|01.11.2021<br />@23.59
+Veyis and Berk|Revising requirements|01.11.2021<br />@23.59
 Everyone| Updatigng sequence diagrams|01.11.2021<br />@23.59
 Veyis and Batuhan|Adding "studying W3C standarts" to project plan.|01.11.2021<br />@23.59
 Zeynep Hoca| Sending us a correct version (UI-less) of sequence diagram.|29.10.2021<br />@23.59
