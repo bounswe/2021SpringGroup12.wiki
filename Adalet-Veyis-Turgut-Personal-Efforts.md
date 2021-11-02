@@ -79,3 +79,32 @@ Here is what I've done week by week.
 >   - **Type of Work:** Coding
 
 > Total: 5.5 hours
+
+
+## Week #3 (26.10.2021 - 02.11.2021)
+
+> - 1.
+>   - **Task:** Attending [group meeting](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%233-(26.10.2021)) at lab session.
+>   - **Date and Time:** 26.11.2021, 15:00- 17:00
+>   - **Duration:** 1 hour
+>   - **Type of Work:** Meeting
+
+> - 2.
+>   - **Task:** Documenting and uploading meeting notes.
+>   - **Date and Time:** 28.10.2021, 14:00- 14:45
+>   - **Duration:** 45 Mins
+>   - **Type of Work:** Meeting, Wiki, Documentation
+
+> - 3.
+>   - **Task:** Revising requirements. [issue #235](https://github.com/bounswe/2021SpringGroup12/issues/235)
+>   - **Date and Time:** 01.11.2021, 09:00 - 09:45
+>   - **Duration:** 45 Mins
+>   - **Type of Work:** Meeting, Wiki, Documentation
+
+> - 4.
+>   - **Task:** [Adding the "study for W3C standarts" to project plan.](https://github.com/bounswe/2021SpringGroup12/issues/236)
+>   - **Date and Time:** 01.11.2021, 09:45- 10:00
+>   - **Duration:** 15 Mins
+>   - **Type of Work:** Meeting, Wiki, Documentation
+
+> Total: 2.5 hours
