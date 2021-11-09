@@ -1,6 +1,6 @@
 # Details
 * Location: Zoom
-* Date: 12.10.2021
+* Date: 02.11.2021
 * Time: 15:00 - 17:00
 #### Attendees 
 - [x] Veyis
