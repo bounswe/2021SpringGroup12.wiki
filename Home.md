@@ -3,6 +3,9 @@ We are the Group 12 of the 2021 Spring CmpE451 class. <br>
 Here in this Wiki Page you can find all the necessary information about our group and our schedule, meeting notes etc. <br>
 You can reach all the pages via sidebar as well. <br>
 
+## Beabee
+![BeABee (6)](https://user-images.githubusercontent.com/63856065/140909377-5c06921c-47af-4740-ab62-d79fe2111321.JPEG)
+
 ---
 
 ## Group Members 🏃 🏃  
