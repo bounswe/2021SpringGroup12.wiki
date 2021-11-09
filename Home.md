@@ -60,6 +60,9 @@ You can reach all the pages via sidebar as well. <br>
 * [Meeting #2 (19.10.2021)][Meeting2]
 * [Meeting #3 (26.10.2021)][Meeting3]
 * [Meeting #4 (02.11.2021)][Meeting4]
+* [Meeting #5 (09.11.2021)][Meeting5]
+
+[Meeting5]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%235-(09.11.2021)
 
 ## Requirements
 * [Requirements](https://github.com/bounswe/2021SpringGroup12/wiki/Requirements)
@@ -92,3 +95,4 @@ You can reach all the pages via sidebar as well. <br>
 [Meeting2]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%232-(19.10.2021)
 [Meeting3]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%233-(26.10.2021)
 [Meeting4]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%234-(02.11.2021)
+[Meeting5]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%235-(09.11.2021)
