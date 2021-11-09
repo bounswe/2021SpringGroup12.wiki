@@ -80,12 +80,11 @@ Here is what I've done week by week.
 
 > Total: 5.5 hours
 
-
 ## Week #3 (26.10.2021 - 02.11.2021)
 
 > - 1.
 >   - **Task:** Attending [group meeting](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%233-(26.10.2021)) at lab session.
->   - **Date and Time:** 26.11.2021, 15:00- 17:00
+>   - **Date and Time:** 26.11.2021, 15:00- 16:00
 >   - **Duration:** 1 hour
 >   - **Type of Work:** Meeting
 
@@ -108,3 +107,44 @@ Here is what I've done week by week.
 >   - **Type of Work:** Meeting, Wiki, Documentation
 
 > Total: 2.5 hours
+
+
+## Week #4 (02.11.2021 - 09.11.2021)
+
+> - 1.
+>   - **Task:** Attending [group meeting](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%234-(02.11.2021)) at lab session.
+>   - **Date and Time:** 02.11.2021, 15:00- 16:00
+>   - **Duration:** 1 hour
+>   - **Type of Work:** Meeting
+
+> - 2.
+>   - **Task:** Uploading [notes of group meeting](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%234-(02.11.2021)).
+>   - **Date and Time:** 02.11.2021, 19:00- 19:15
+>   - **Duration:** 15 mins
+>   - **Type of Work:** Meeting, Wiki, Documentation
+
+> - 3.
+>   - **Task:** Coding security and login parts of backend. [issue #240](https://github.com/bounswe/2021SpringGroup12/issues/240), [commit](https://github.com/bounswe/2021SpringGroup12/pull/225/commits/e7c1539c7cf7f095fc6ed5793b7946dd6f528588)
+>   - **Date and Time:** 02.11.2021, 22:00 - 01:00
+>   - **Duration:** 3 hour
+>   - **Type of Work:** Coding
+> 
+> - 4.
+>   - **Task:** Meeting with Burakcan to discuss backend structure.
+>   - **Date and Time:** 06.11.2021, 19:00- 19:30
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Meeting
+
+> - 5.
+>   - **Task:** Fixing security parts and coding sign up, swagger parts of backend. [issue #242](https://github.com/bounswe/2021SpringGroup12/issues/242), [commit](https://github.com/bounswe/2021SpringGroup12/pull/241/commits/9fe3012814c466987c2f63748a14ce5e1e72c702)
+>   - **Date and Time:** 06.11.2021, 20:00 - 23:00
+>   - **Duration:** 3 hour
+>   - **Type of Work:** Coding
+
+> - 6.
+>   - **Task:** Rewieving [Burakcan's pull request](https://github.com/bounswe/2021SpringGroup12/pull/245) and merging it. [issue #244](https://github.com/bounswe/2021SpringGroup12/issues/244), [commit](https://github.com/bounswe/2021SpringGroup12/pull/245/commits/5177e452e2eec3fd4fa29eaf3314679438a15ec9)
+>   - **Date and Time:** 08.11.2021, 18:00 - 18:30
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Code Review
+
+> Total: 8 hours
