@@ -148,3 +148,56 @@ Here is what I've done week by week.
 >   - **Type of Work:** Code Review
 
 > Total: 8 hours
+
+## Week #5 (09.11.2021 - 16.11.2021)
+
+> - 1.
+>   - **Task:** Attending [group meeting](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%235-(09.11.2021)) at lab session.
+>   - **Date and Time:** 09.11.2021, 15:00- 17:00
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Meeting
+
+> - 2.
+>   - **Task:** Implementing password reset feature. [commit](https://github.com/bounswe/2021SpringGroup12/pull/250/commits/902ecc291c2e728ce89d04fad5fdccedf918b1cf), [issue #249](https://github.com/bounswe/2021SpringGroup12/issues/249)
+>   - **Date and Time:** 09.11.2021, 19:00- 21:00
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Coding
+
+> - 3.
+>   - **Task:** Documenting and uploading [meeting note of this week](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%235-(09.11.2021)). [issue #249](https://github.com/bounswe/2021SpringGroup12/issues/249)
+>   - **Date and Time:** 09.11.2021, 21:00- 21:30
+>   - **Duration:** 30 mins 
+>   - **Type of Work:** Meeting, Wiki, Documentation
+
+> - 4.
+>   - **Task:** Implementing goalspace feature [commit](https://github.com/bounswe/2021SpringGroup12/pull/255/commits/490eeadf28318c4971c85985099f81c20f039a35), [issue #256](https://github.com/bounswe/2021SpringGroup12/issues/256)
+>   - **Date and Time:** 09.11.2021, 22:00 - 01:00 + 10.11.2021, 22:00 - 01:00
+>   - **Duration:** 6 hours
+>   - **Type of Work:** Coding
+
+> - 5.
+>   - **Task:** Continued implementing goalspace feature [commit](https://github.com/bounswe/2021SpringGroup12/pull/255/commits/333007afc0e1a557d4b61a58fd39812e50dd8042), [issue #256](https://github.com/bounswe/2021SpringGroup12/issues/256)
+>   - **Date and Time:** 11.11.2021, 18:00 - 22:00
+>   - **Duration:** 4 hours
+>   - **Type of Work:** Coding
+
+> - 6.
+>   - **Task:** Written unittests of service classes [commit](https://github.com/bounswe/2021SpringGroup12/pull/271/commits/ceec75dd5034fcd391332a24e297d273d73b9a8c)
+>   - **Date and Time:** 15.11.2021, 09:00 - 11:00
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Coding, Unittest
+
+> - 7.
+>   - **Task:** Squashed bugs mentioned in [#257](https://github.com/bounswe/2021SpringGroup12/issues/257), [#268](https://github.com/bounswe/2021SpringGroup12/issues/268), [#273](https://github.com/bounswe/2021SpringGroup12/issues/273), [#283](https://github.com/bounswe/2021SpringGroup12/issues/283).  [related pr #276](https://github.com/bounswe/2021SpringGroup12/pull/276), [related pr #277](https://github.com/bounswe/2021SpringGroup12/pull/277), [related pr #284](https://github.com/bounswe/2021SpringGroup12/pull/284), [relate commit](https://github.com/bounswe/2021SpringGroup12/commit/c103683c794d9a6b5688a93bde0b7a248bdd9dcb), [relate commit](https://github.com/bounswe/2021SpringGroup12/commit/0360957f18ecf1d8f2b81222945a92988f1ea8d0)
+>   - **Date and Time:** 15.11.2021, 18:30 - 19:00 // 20:30 - 21:00 // 16.11.2021, 01:00 - 01:30 // 07:30 - 08:00
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Coding, Bugfix
+
+> - 8.
+>   - **Task:** Worked on deployment of frontend with Burakcan.
+>   - **Date and Time:** 16.11.2021, 11:30 - 13:00 
+>   - **Duration:** 90 mins
+>   - **Type of Work:** Deployment
+
+
+> Total: 20 hours
