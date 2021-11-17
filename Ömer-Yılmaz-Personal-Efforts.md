@@ -251,4 +251,49 @@
 
 Total time: 1 hour
 
+## Week #5 (09.11.2021 - 16.11.2021)
 
+> - 1.
+>   - **Task:** Attending [group meeting](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%235-(09.11.2021)) at lab session.
+>   - **Date and Time:** 09.11.2021
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Meeting
+
+> - 2.
+>   - **Task:** Implementing Goal Pages for Frontend [issue #259](https://github.com/bounswe/2021SpringGroup12/issues/259), [pr #269](https://github.com/bounswe/2021SpringGroup12/pull/265)
+>   - **Date and Time:** 12.11.2021 - 14.11.2021
+>   - **Duration:** 16 hours
+>   - **Type of Work:** Coding
+
+> - 3.
+>   - **Task:** Meeting with Frontend team, organizing structure.
+>   - **Date and Time:** 13.11.2021
+>   - **Duration:** 3 hours
+>   - **Type of Work:** Meeting
+
+> - 4.
+>   - **Task:** Helping Batuhan for Creating entity pages [issue](https://github.com/bounswe/2021SpringGroup12/issues/286)
+>   - **Date and Time:** 15.11.2021
+>   - **Duration:** 4 hour
+>   - **Type of Work:** Coding, Review
+
+> - 5.
+>   - **Task:** Reviewing and Merging Frontend Teams works [pr 275](https://github.com/bounswe/2021SpringGroup12/pull/275), [pr 269](https://github.com/bounswe/2021SpringGroup12/pull/269), [pr 289](https://github.com/bounswe/2021SpringGroup12/pull/289), [pr 291](https://github.com/bounswe/2021SpringGroup12/pull/291)
+>   - **Date and Time:** 15.11.2021
+>   - **Duration:** 3 hour
+>   - **Type of Work:** Review, Merging
+
+> - 7.
+>   - **Task:** Warned the Backend team about some bugs or missing features. [#268](https://github.com/bounswe/2021SpringGroup12/issues/268), [#273](https://github.com/bounswe/2021SpringGroup12/issues/273), [#287](https://github.com/bounswe/2021SpringGroup12/issues/287) and some more that we communicated on slack for faster work to catch the milestone.
+>   - **Date and Time:** 14-16.11.2021
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Bug report, Feature request report
+
+> - 8.
+>   - **Task:** Worked on scenario with the team.
+>   - **Date and Time:** 16.11.2021
+>   - **Duration:** 1 hour
+>   - **Type of Work:** Presentation
+
+
+> Total: 29 hours
