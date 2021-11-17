@@ -1,199 +1,130 @@
-## Week #1 (22.03.2021 - 29.03.2021)
-***
-- 1.
-  - **Task:** Team Meeting
-  - **Date and Time:** 26 March 2021, 21:30 - 22:10
-  - **Duration:** 40 mins
-  - **Type of Work:** Discussion and job splitting
+## Week #1 (12.10.2021 - 19.10.2021)
 
-- 2.
-  - **Task:** Git Research
-  - **Date and Time:** 28 March 2021, 13:00 - 14:00
-  - **Duration:** 60 mins
-  - **Type of Work:** Research
+> - 1.
+>   - **Task:** Attending group meeting at lab session.
+>   - **Date and Time:** 12.10.2021
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Meeting
 
-- 3.
-  - **Task:** Personal Wiki Page
-  - **Date and Time:** 28 March 2021, 15:00 - 15:30
-  - **Duration:** 30 mins
-  - **Type of Work:** Arrangement
+> - 2.
+>   - **Task:** Reviewed what has been done previous semester.
+>   - **Date and Time:** 15.10.2021
+>   - **Duration:** 30 hour
+>   - **Type of Work:** Assignment, Review
 
-- 4. 
-  - **Task:** Repository Research
-  - **Date and Time:** 28 March  2021, 22:00 - 23:00
-  - **Duration:** 60 mins
-  - **Type of Work:** Research
+> Total: 2.5 hours
 
-- 5. 
-  - **Task:** Creating this page
-  - **Date and Time:** 28 March 2021, 23:00 - 23:15
-  - **Duration:** 15 mins
-  - **Type of Work:** Arrangement
+## Week #2 (19.10.2021 - 26.10.2021)
 
-- 6. 
-  - **Task:** Adding Custom Side Bar to Wiki
-  - **Date and Time:** 28 March 2021, 23:30 - 00:15
-  - **Duration:** 45 mins
-  - **Type of Work:** Arrangement
-- Total: 4 hours 10 mins
-***
+> - 1.
+>   - **Task:** Attending [group meeting](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%232-(19.10.2021)) at lab session.
+>   - **Date and Time:** 19.10.2021
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Meeting
 
-## Week #2 (29.03 — 05.04)
-***
-- 1.
-  - **Task:** Inspecting the project options to get prepared for team meeting
-  - **Duration:** 30 mins
-  - **Type of Work:** Analysis
+> - 2.
+>   - **Task:** Prepare Repo structure as folders and Branches [Issue #226](https://github.com/bounswe/2021SpringGroup12/issues/226)
+>   - **Date and Time:** 24.10.2021
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Project Repo
+https://github.com/bounswe/2021SpringGroup12/wiki/Git-Usage-Rules-(Branching,-Merging)
 
-- 2.​
-  - **Task:** Discord meeting for project selection
-  - **Duration:** 45 mins
-  - **Type of Work:** Organization
-​
-- 3.
-  - **Task:** Meeting for the assignment 2 Task sharing an time management
-  - **Duration:** 30 mins
-  - **Type of Work:** Task Sharing, Organization
-​
-- 4.
-  - **Task:** Analysing improvee.io
-  - **Duration:** 20 mins
-  - **Type of Work:** Analysis
+> - 3.
+>   - **Task:** Prepare [wiki page](https://github.com/bounswe/2021SpringGroup12/wiki/Git-Usage-Rules-(Branching,-Merging))
+>   - **Date and Time:** 24.10.2021
+>   - **Duration:** 1 hours
+>   - **Type of Work:** Documentation, Project Repo
 
-- 5.
-  - **Task:** Preparing draft questions for requirements, to discuss further with team
-  - **Duration:** 30 mins
-  - **Type of Work:** Analysis
-​​
-- 6.
-  - **Task:** Meeting for the requirement review
-  - **Duration:** 90 mins
-  - **Type of Work:** Organization and Task Sharing
+> Total: 5 hours
 
-- Total time 4 hours 5 mins
-***
+## Week #3 (26.10.2021 - 02.11.2021)
 
-## Week #3 (05.04 - 12.04)
-***
-- 1.
-  - **Task:** Reviewing requirement questions
-  - **Duration:** 60 mins
-  - **Type of Work:** Analysis
+> - 1.
+>   - **Task:** Attending [group meeting](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%233-(26.10.2021)) at lab session.
+>   - **Date and Time:** 26.11.2021
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Meeting
 
-- 2.
-  - **Task:** Meeting with Refika about the Client Questions
-  - **Duration:** 30 mins
-  - **Type of Work:** Review
+> - 2.
+>   - **Task:** Init Android Repo[issue #230](https://github.com/bounswe/2021SpringGroup12/issues/230) with pr [#231](https://github.com/bounswe/2021SpringGroup12/pull/231)
+>   - **Date and Time:** 29.10.2021
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Coding
 
-- 3.
-  - **Task:** Finalizing Questions to the client
-  - **Duration:** 20 mins
-  - **Type of Work:** Review
+> - 3.
+>   - **Task:** Reviewing and editing requirements and Veyis's work on it [issue #235](https://github.com/bounswe/2021SpringGroup12/issues/235)
+>   - **Date and Time:** 01.11.2021
+>   - **Duration:** 1 hour
+>   - **Type of Work:** Wiki, Documentation
 
-- Total time: 1 hour 50 min
-***
+> Total: 5 hours
 
-## Week #4 (12.04 - 19.04)
-***
-- 1.
-  - **Task:** Meeting with client
-  - **Duration:** 90 min 
-  - **Type of Work:** Meeting
 
-- 2.
-  - **Task:** Attended Meeting 5
-  - **Duration:** 60 min
-  - **Type of Work:** Meeting
+## Week #4 (02.11.2021 - 09.11.2021)
 
-- 3.
-  - **Task:** Preparing Scenarios For Mockup
-  - **Duration:** 45 min
-  - **Type of Work:** Analysis
+> - 1.
+>   - **Task:** Attending [group meeting](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%234-(02.11.2021)) at lab session.
+>   - **Date and Time:** 02.11.2021
+>   - **Duration:** 2 hour
+>   - **Type of Work:** Meeting
 
-- 4.
-  - **Task:** Attended meeting 6
-  - **Duration:** 2.5 Hours
-  - **Type of Work:** Meeting
+> - 3.
+>   - **Task:** Coding Android Login Page with Android team, teach them on the way [issue #246](https://github.com/bounswe/2021SpringGroup12/issues/246), [pr](https://github.com/bounswe/2021SpringGroup12/pull/261)
+>   - **Date and Time:** 07.11.2021
+>   - **Duration:** 5 hour
+>   - **Type of Work:** Coding
 
-- 5.
-  - **Task:** Prepared Android Mockup for scenario 3.1 & 3.2
-  - **Duration:** 4 Hours
-  - **Type of Work:** Design-Mockup
+> Total: 7 hours
 
-- 6.
-  - **Task:** Contributed Wiki pages for scenario 3.1 & 3.2
-  - **Duration:** 45 min
-  - **Type of Work:** Wiki
+## Week #5 (09.11.2021 - 16.11.2021)
 
-- Total time: 10 hours 30 mins
-***
+> - 1.
+>   - **Task:** Attending [group meeting](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%235-(09.11.2021)) at lab session.
+>   - **Date and Time:** 09.11.2021
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Meeting
 
-## Week #5 (19.04 - 26.04)
-- 1.
-  - **Task:** Attended meeting with Suzan Hoca.
-  - **Duration:** 75 mins
-  - **Type of Work:** Meeting - discussion
+> - 2.
+>   - **Task:** Implementing Home Page Structure  [issue #263](https://github.com/bounswe/2021SpringGroup12/issues/263), [pr #265](https://github.com/bounswe/2021SpringGroup12/pull/265)
+>   - **Date and Time:** 09.11.2021
+>   - **Duration:** 4 hours
+>   - **Type of Work:** Coding
 
-- 2.
-  - **Task:** Attended Meeting 7
-  - **Duration:** 30 mins
-  - **Type of Work:** meeting - job sharing
+> - 3.
+>   - **Task:** Meeting with Android team, working on their problems. Teaching them the structure.
+>   - **Date and Time:** 12.11.2021
+>   - **Duration:** 3 hours
+>   - **Type of Work:** Meeting
 
-- 3.
-  - **Task:** Revised requirement questions
-  - **Duration:**  20 mins
-  - **Type of Work:** Documentation - wiki - requirements
+> - 4.
+>   - **Task:** Implementing Goals Page [issue](https://github.com/bounswe/2021SpringGroup12/issues/280), [pr #285](https://github.com/bounswe/2021SpringGroup12/pull/285)
+>   - **Date and Time:** 09.11.2021
+>   - **Duration:** 1 hour
+>   - **Type of Work:** Coding
 
-- 4.
-  - **Task:** Contribute to the collective use case diagram.
-  - **Duration:** 45 mins
-  - **Type of Work:** Use case diagram - documentation
+> - 5.
+>   - **Task:** Reviewing Android teams works [pr1](https://github.com/bounswe/2021SpringGroup12/pull/279), [pr2](https://github.com/bounswe/2021SpringGroup12/pull/282)
+>   - **Date and Time:** 15.11.2021
+>   - **Duration:** 1 hour
+>   - **Type of Work:** Review
 
-- 5.
-  - **Task:** Attended Customer Meeting #2 with Suzan Hoca and Serdar Hoca.
-  - **Duration:**  1 hour
-  - **Type of Work:** Meeting - requirements
+> - 6.
+>   - **Task:** Merging Android teams work for the milestone, [pr1](https://github.com/bounswe/2021SpringGroup12/pull/279), [pr2](https://github.com/bounswe/2021SpringGroup12/pull/282) and my branch for issue [issue](https://github.com/bounswe/2021SpringGroup12/issues/280) are merged in the [pull request](https://github.com/bounswe/2021SpringGroup12/pull/285) for the [issue](https://github.com/bounswe/2021SpringGroup12/issues/281)
+>   - **Date and Time:** 15-16.11.2021
+>   - **Duration:** 12 hours
+>   - **Type of Work:** Coding, Merging
 
-- 6.
-  - **Task:** Attended Meeting #8.
-  - **Duration:**  1 hour
-  - **Type of Work:** meeting
+> - 7.
+>   - **Task:** Warned the Backend team about some bugs or missing features. [#278](https://github.com/bounswe/2021SpringGroup12/issues/278), [#283](https://github.com/bounswe/2021SpringGroup12/issues/283) and some more that we communicated on slack for faster work to catch the milestone.
+>   - **Date and Time:** 15-16.11.2021
+>   - **Duration:** 1 hours
+>   - **Type of Work:** Bug report, Feature request report
 
-- Total time: 4 hours 50 mins
-***
+> - 8.
+>   - **Task:** Worked on scenario with the team.
+>   - **Date and Time:** 16.11.2021
+>   - **Duration:** 1 hour
+>   - **Type of Work:** Presentation
 
-## Week #6 (26.04 - 03.05)
 
-- 1.
-  - **Task:** Sequence diagram #7, 'Rate a Completed Task', prepared on Draw.io
-  - **Duration:** 1 hour
-  - **Type of Work:** Task
-
-- 2.
-  - **Task:** Reviewing Class-Diagrams, other Sequence-Diagrams
-  - **Duration:** 45 mins
-  - **Type of Work:** Organization
-
-- 3.
-  - **Task:** Personal table of work
-  - **Duration:** 15 mins
-  - **Type of Work:** Task
-
-- 4.
-  - **Task:** Attend meeting #9, milestone report task sharing
-  - **Duration:** 1 hour
-  - **Type of Work:** Meeting
-
-- 5.
-  - **Task:** Preparing Executive Project Summary
-  - **Duration:** 2 hours 30 mins
-  - **Type of Work:** Task, Documentation
-
-- 6.
-
-  - **Task:** Attended Meeting #10, milestone report 2. task sharing
-  - **Duration:** 1 hour
-  - **Type of Work:** Meeting
-
-- Total time: 6 hours 30 mins
-***
+> Total: 25 hours
