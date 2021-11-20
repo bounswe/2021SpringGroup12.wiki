@@ -36,13 +36,13 @@
 </tr>
 <tr>
 <td>Android Team</td>
-<td>Zoom</td>
+<td>Discord</td>
 <td>Discussing android development.</td>
 <td>Every Thursday 15.00</td>
 </tr>
 <tr>
 <td>Frontend Team</td>
-<td>Zoom</td>
+<td>Discord</td>
 <td>Discussing frontend development.</td>
 <td>Every Thursday 15.00</td>
 </tr>
