@@ -28,8 +28,15 @@
 # Actions
 | Person | Action | Deadline |
 |--------|--------|----------|
-Executive summary|null|20.11.2021<br />@23.59
-Executive summary|null|20.11.2021<br />@23.59
-Executive summary|null|20.11.2021<br />@23.59
+Executive summary|Berk|20.11.2021<br />@23.59
+List of status and deliverables|Veyis|20.11.2021<br />@23.59
+Evaluation of the status of deliverables|Burakcan, Berk ve Refika|20.11.2021<br />@23.59
+Evaluation of tools and process|Veyis, Ömer and Berk |20.11.2021<br />@23.59
+The requirements addressed in this milestone|Veyis|20.11.2021<br />@23.59
+summary of work performed|Everyone|20.11.2021<br />@23.59
+API documentation|Veyis|20.11.2021<br />@23.59
+Scenarios and Mockups|Ömer and İhsan|20.11.2021<br />@23.59
+RAM |Batuhan|20.11.2021<br />@23.59
+Merging All|Batuhan and Refika|20.11.2021<br />@23.59
 null|null|-.-.2021<br />@23.59
 null|null|-.-.2021<br />@23.59
