@@ -30,7 +30,7 @@
 </tr>
 <tr>
 <td>Backend Team</td>
-<td>Slack</td>
+<td>whatsapp,Slack</td>
 <td>Discussing backend development.</td>
 <td>When necessary</td>
 </tr>
