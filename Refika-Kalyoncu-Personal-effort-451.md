@@ -12,7 +12,13 @@
 >   - **Duration:** 30 hour
 >   - **Type of Work:** Assignment, Review
 
-> Total: 2.5 hours
+> - 3.
+>   - **Task:** Watching Android Studio tutorial 
+>   - **Date and Time:** 15.10.2021
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Learning
+
+> Total: 4.5 hours
 
 ## Week #2 (19.10.2021 - 26.10.2021)
 
@@ -22,7 +28,15 @@
 >   - **Duration:** 2 hours
 >   - **Type of Work:** Meeting
 
-> Total: 2 hours
+
+> - 2.
+>   - **Task:** Watching Android Studio tutorial 
+>   - **Date and Time:** 20.10.2021
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Learning
+
+
+> Total: 4 hours
 
 ## Week #3 (26.10.2021 - 02.11.2021)
 
@@ -32,7 +46,14 @@
 >   - **Duration:** 2 hours
 >   - **Type of Work:** Meeting
 
-> Total: 2 hours
+
+> - 2.
+>   - **Task:** Watching Android Studio tutorial 
+>   - **Date and Time:** 1.11.2021
+>   - **Duration:** 1 hour
+>   - **Type of Work:** Learning
+
+> Total: 3 hours
 
 
 ## Week #4 (02.11.2021 - 09.11.2021)
@@ -66,9 +87,9 @@
 >   - **Type of Work:** Meeting
 
 > - 4.
->   - **Task:** Implementing Goal and Sub goal Pages and Tag entity 
+>   - **Task:** Implementing Goal and Sub goal Pages and Tag entity [https://github.com/bounswe/2021SpringGroup12/pull/282]
 >   - **Date and Time:** 09.11.2021
->   - **Duration:** 2 hour
+>   - **Duration:** 5 hour
 >   - **Type of Work:** Coding
 
 > - 5.
