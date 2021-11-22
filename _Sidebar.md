@@ -59,7 +59,7 @@
 * [Ahmet Berat Can][berateffort]
 
 
-[refikaeffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Refika-Kalyoncu-Personal-Effort
+[refikaeffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Refika-Kalyoncu-Personal-effort-451
 [veyiseffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts
 [omereffort]: https://github.com/bounswe/2021SpringGroup12/wiki/%C3%96mer-Y%C4%B1lmaz-Personal-Efforts
 [ihsaneffort]: https://github.com/bounswe/2021SpringGroup12/wiki/%C4%B0hsan-G%C3%B6kc%C3%BCl-Personal-Effort
