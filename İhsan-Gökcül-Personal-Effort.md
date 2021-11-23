@@ -56,7 +56,7 @@
 >   - **Task:** Berk taught us about Android in the meeting, he coded Android Login and Signup Page in this meeting to show us how the things work. [issue #246](https://github.com/bounswe/2021SpringGroup12/issues/246), [pr#261](https://github.com/bounswe/2021SpringGroup12/pull/261)
 >   - **Date and Time:** 07.11.2021
 >   - **Duration:** 5 hour
->   - **Type of Work:** Coding
+>   - **Type of Work:** Coding, Meeting
 
 > Total: 7 hours
 
@@ -79,13 +79,13 @@
 >   - **Task:** Meeting with Berk Yamanoğlu, showing my work done. Improving the layout pages with him and learning more android.
 >   - **Date and Time:** 11.11.2021
 >   - **Duration:** 1.5 hours
->   - **Type of Work:** Meeting
+>   - **Type of Work:** Meeting, Coding
 
 > - 4.
 >   - **Task:** Meeting with Android team, asking Berk our problems. Learning the app structure.
 >   - **Date and Time:** 12.11.2021
 >   - **Duration:** 3 hours
->   - **Type of Work:** Meeting
+>   - **Type of Work:** Meeting, Coding
 
 > - 5.
 >   - **Task:** Implementing Task, Routine, Question, Reflection Pages [issue#258](https://github.com/bounswe/2021SpringGroup12/issues/258), [pr#279](https://github.com/bounswe/2021SpringGroup12/pull/279), [pr#285](https://github.com/bounswe/2021SpringGroup12/pull/285)
@@ -98,7 +98,7 @@
 >   - **Task:** Prepared the scenario for the customer meeting then talked about it with the team.
 >   - **Date and Time:** 16.11.2021
 >   - **Duration:** 1 hour
->   - **Type of Work:** Presentation
+>   - **Type of Work:** Documentation
 
 
 > Total: 21.5 hours
