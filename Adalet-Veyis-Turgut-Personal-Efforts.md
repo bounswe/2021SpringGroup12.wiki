@@ -201,3 +201,51 @@ Here is what I've done week by week.
 
 
 > Total: 20 hours
+
+
+## Week #6 (16.11.2021 - 23.11.2021)
+
+> - 1.
+>   - **Task:** Attending  customer presentation and taking notes.
+>   - **Date and Time:** 16.11.2021, 13:00 - 17:00
+>   - **Duration:** 4 hours
+>   - **Type of Work:** Presentation
+
+> - 2.
+>   - **Task:** Writing individual milestone report.
+>   - **Date and Time:** 19.11.2021, 19:00 - 24:00
+>   - **Duration:** 5 hours
+>   - **Type of Work:** Milestone report
+
+> - 3.
+>   - **Task:** Created "list of status of deliverables table" for milestone. [issue #299](https://github.com/bounswe/2021SpringGroup12/issues/299)
+>   - **Date and Time:** 20.11.2021, 09:00 - 09:30
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Milestone report, Documentation
+
+> - 4.
+>   - **Task:** Written backend part of the "evaluation of tools and processes we used to manage project" of milestone report. [issue #301](https://github.com/bounswe/2021SpringGroup12/issues/301)
+>   - **Date and Time:** 20.11.2021, 10:00 - 11:00
+>   - **Duration:** 1 hour
+>   - **Type of Work:** Milestone report, Documentation
+
+> - 5.
+>   - **Task:** Written "requirements addressed in this milestone" partf of the milestone report. [issue #302](https://github.com/bounswe/2021SpringGroup12/issues/302)
+>   - **Date and Time:** 20.11.2021, 11:00 - 11:30
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Milestone report, Documentation
+
+> - 6.
+>   - **Task:** Creating API documentation for milestone report of backend documentation. [issue #304](https://github.com/bounswe/2021SpringGroup12/issues/304)
+>   - **Date and Time:** 20.11.2021, 11:30 - 12:30
+>   - **Duration:** 1 hour
+>   - **Type of Work:** Milestone report, Documentation
+
+> - 7.
+>   - **Task:** Merging milestone report documentation. [issue #305](https://github.com/bounswe/2021SpringGroup12/issues/305)
+>   - **Date and Time:** 20.11.2021, 19:30 - 22:30
+>   - **Duration:** 3 hours
+>   - **Type of Work:** Milestone report, Documentation
+
+
+> Total: 15 hours
