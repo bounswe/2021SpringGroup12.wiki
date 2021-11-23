@@ -3,7 +3,7 @@ Here is what I've done week by week.
 * [Week 1](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-1-12102021---19102021)
 * [Week 2](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-2-19102021---26102021)
 * [Week 3](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-3-26102021---02112021)
-* [Week 4](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-4-02112021---0911021)
+* [Week 4](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-4-02112021---09112021)
 * [Week 5](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-5-09112021---16112021)
 * [Week 6](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-6-16112021---23112021)
 
