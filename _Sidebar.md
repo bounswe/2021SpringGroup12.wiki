@@ -72,6 +72,8 @@
 [berkeffort]: https://github.com/bounswe/2021SpringGroup12/wiki/K%C3%BCr%C5%9Fat-Talha-Berk-Yamano%C4%9Flu-Personal-Effort
 [berateffort]: https://github.com/bounswe/2021SpringGroup12/wiki/Ahmet-Berat-Can-Personal-Effort
 
+## Milestone Reports (CMPE451)
+* [Milestone 1](https://github.com/bounswe/2021SpringGroup12/blob/master/deliverables/CM1-Group12.pdf)
 
 # Requirements
 * [Related Software Systems Analysis Table](https://github.com/bounswe/2021SpringGroup12/wiki/Related-Softwares-Tables)
