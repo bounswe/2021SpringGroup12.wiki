@@ -114,6 +114,6 @@
 # Week #7 (23.11.2021 - 30.11.2021)
 > - 1.
 >   - **Task:** Implementing Group Goal in Backend Application.
->   - **Date:** 18.00 - 20.00 27.11, 20.00 - 24.00 28.11, 12.00-13.00 29.11
+>   - **Date:** 18.00 - 20.00 27.11, 20.00 - 24.00 28.11, 12.00-13.00 29.11 [#325](https://github.com/bounswe/2021SpringGroup12/pull/325)[#324](https://github.com/bounswe/2021SpringGroup12/issues/324)
 >   - **Time:** 7 hr
 >   - **Type of Work:** Coding (Backend)
