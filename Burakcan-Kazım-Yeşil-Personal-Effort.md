@@ -91,3 +91,29 @@
 >   - **Date:** 11.30 - 12.30 / 13.00 - 15.30 16.11
 >   - **Time:** 3.5hrs
 >   - **Type of Work:** Deployment
+
+# Week #6 (16.11.2021 - 23.11.2021)
+> - 1.
+>   - **Task:** Customer presentations.
+>   - **Date:** 13.00 - 17.00 16.11
+>   - **Time:** 4hr
+>   - **Type of Work:** Presentation
+
+> - 2.
+>   - **Task:** Writing Evaluation of Status of Deliverables for Backend.
+>   - **Date:** 17.00 - 20.00 19.11
+>   - **Time:** 3hr
+>   - **Type of Work:** Documentation and Milestone
+
+> - 3.
+>   - **Task:** Writing Work Done by Me for the Milestone Report
+>   - **Date:** 20.00 - 21.00 19.11
+>   - **Time:** 1hr
+>   - **Type of Work:** Documentation and Milestone
+
+# Week #7 (23.11.2021 - 30.11.2021)
+> - 1.
+>   - **Task:** Implementing Group Goal in Backend Application.
+>   - **Date:** 18.00 - 20.00 27.11, 20.00 - 24.00 28.11, 12.00-13.00 29.11
+>   - **Time:** 7 hr
+>   - **Type of Work:** Coding (Backend)
