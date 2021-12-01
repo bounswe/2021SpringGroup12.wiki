@@ -256,3 +256,58 @@
 >  - **Type of Work:** Task
 
 
+**451**
+
+## Week #4 (02.11.2021 - 09.11.2021)
+
+> - 1.
+>   - **Task:** Created Issue Template for Feature Request.
+>   - **Duration:** 2 hour
+>   - **Type of Work:** Implementation, Documentation
+
+> - 2.
+>   - **Task:** Updated and Re-organized the Project plan
+>   - **Duration:** 1 hour
+>   - **Type of Work:** Documentation
+
+> - 3.
+>   - **Task:** Created and designed a Logo
+>   - **Duration:** 3 hour
+>   - **Type of Work:** Designing
+
+> - 4.
+>   - **Task:** Got used to the Concepts of Frontend
+>   - **Duration:** 3 hour
+>   - **Type of Work:** Self-improvement and catch-up
+
+
+## Week #5 (09.11.2021 - 16.11.2021)
+
+> - 1.
+>   - **Task:** Attending [group meeting](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%235-(09.11.2021)) at lab session.
+>   - **Date and Time:** 09.11.2021
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Meeting
+
+> - 2.
+>   - **Task:** Implementing Entity Pages for Frontend [issue #259](https://github.com/bounswe/2021SpringGroup12/issues/286), [pr #289](https://github.com/bounswe/2021SpringGroup12/pull/289)
+>   - **Date and Time:** 12.11.2021 - 14.11.2021
+>   - **Duration:** 16 hours
+>   - **Type of Work:** Coding
+
+> - 3.
+>   - **Task:** Meeting with Frontend team, organizing structure.
+>   - **Date and Time:** 13.11.2021
+>   - **Duration:** 3 hours
+>   - **Type of Work:** Meeting
+
+> - 4.
+>   - **Task:** Worked on scenario with the team.
+>   - **Date and Time:** 16.11.2021
+>   - **Duration:** 1 hour
+>   - **Type of Work:** Presentation
+
+
+> Total: 29 hours
+
+
