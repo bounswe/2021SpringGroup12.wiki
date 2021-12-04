@@ -62,6 +62,7 @@ You can reach all the pages via sidebar as well. <br>
 * [Meeting #4 (02.11.2021)][Meeting4]
 * [Meeting #5 (09.11.2021)][Meeting5]
 * [Meeting #6 (23.11.2021)][Meeting6]
+* [Meeting #7 (30.11.2021)][Meeting7]
 
 ## Milestone Reports (CMPE451)
 * [Milestone 1](https://github.com/bounswe/2021SpringGroup12/blob/master/deliverables/CM1-Group12.pdf)
@@ -100,3 +101,4 @@ You can reach all the pages via sidebar as well. <br>
 [Meeting4]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%234-(02.11.2021)
 [Meeting6]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%236-(23.11.2021)
 [Meeting5]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%235-(09.11.2021)
+[Meeting7]: https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%237--(30.11.2021)
