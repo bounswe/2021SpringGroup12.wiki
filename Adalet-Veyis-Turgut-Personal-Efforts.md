@@ -255,5 +255,26 @@ Here is what I've done week by week.
 >   - **Duration:** 3 hours
 >   - **Type of Work:** Milestone report, Documentation
 
+> Total: 15 hours
+
+## Week #7 (23.11.2021 - 30.11.2021)
+
+> - 1.
+>   - **Task:** Attending [group meeting](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%236-(23.11.2021)) at lab session.
+>   - **Date and Time:** 23.11.2021, 15:00 - 17:00
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Meeting
+
+> - 2.
+>   - **Task:** Revising previous code. [issue #319](https://github.com/bounswe/2021SpringGroup12/issues/319), [pr #320](https://github.com/bounswe/2021SpringGroup12/pull/320)
+>   - **Date and Time:** 27.11.2021, 19:00 - 02:00
+>   - **Duration:** 7 hours
+>   - **Type of Work:** Coding, reviewing
+
+> - 3.
+>   - **Task:** Revising previous code. [issue #321](https://github.com/bounswe/2021SpringGroup12/issues/321), [pr #322](https://github.com/bounswe/2021SpringGroup12/pull/322)
+>   - **Date and Time:** 28.11.2021, 14:00 - 19:00
+>   - **Duration:** 3 hours
+>   - **Type of Work:** Coding
 
 > Total: 15 hours
