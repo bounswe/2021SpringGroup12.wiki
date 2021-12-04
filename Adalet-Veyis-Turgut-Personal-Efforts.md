@@ -277,4 +277,4 @@ Here is what I've done week by week.
 >   - **Duration:** 3 hours
 >   - **Type of Work:** Coding
 
-> Total: 15 hours
+> Total: 12 hours
