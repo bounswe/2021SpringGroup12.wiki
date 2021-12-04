@@ -6,6 +6,7 @@ Here is what I've done week by week.
 * [Week 4](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-4-02112021---09112021)
 * [Week 5](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-5-09112021---16112021)
 * [Week 6](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-6-16112021---23112021)
+* [Week 7](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-7-23112021---30112021)
 
 
 ## Week #1 (12.10.2021 - 19.10.2021)
@@ -269,12 +270,18 @@ Here is what I've done week by week.
 >   - **Task:** Revising previous code. [issue #319](https://github.com/bounswe/2021SpringGroup12/issues/319), [pr #320](https://github.com/bounswe/2021SpringGroup12/pull/320)
 >   - **Date and Time:** 27.11.2021, 19:00 - 02:00
 >   - **Duration:** 7 hours
->   - **Type of Work:** Coding, reviewing
+>   - **Type of Work:** Coding
 
 > - 3.
 >   - **Task:** Revising previous code. [issue #321](https://github.com/bounswe/2021SpringGroup12/issues/321), [pr #322](https://github.com/bounswe/2021SpringGroup12/pull/322)
 >   - **Date and Time:** 28.11.2021, 14:00 - 19:00
 >   - **Duration:** 3 hours
 >   - **Type of Work:** Coding
+
+> - 4.
+>   - **Task:** Reviewing Burakcan's pull request about groupgoal functionality. [pr #325](https://github.com/bounswe/2021SpringGroup12/pull/325)
+>   - **Date and Time:** 29.11.2021, 14:30 - 15:00
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Code review
 
 > Total: 12 hours
