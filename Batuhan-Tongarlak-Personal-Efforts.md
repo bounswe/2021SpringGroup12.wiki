@@ -304,5 +304,17 @@
 >   - **Type of Work:** Presentation
 
 
+## Week #5 (17.11.2021 - 24.11.2021)
 
+
+> - 1.
+>   - **Task:** Attending [group meeting](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%236-(09.11.2021)) at lab session.
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Meeting
+
+
+> - 2.
+>   - **Task:** Research and self-study about connecting the backend and frontend
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Coding
 
