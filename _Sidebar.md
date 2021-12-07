@@ -81,6 +81,7 @@
 * [Related Software Systems Analysis Table](https://github.com/bounswe/2021SpringGroup12/wiki/Related-Softwares-Tables)
 * [Requirements](https://github.com/bounswe/2021SpringGroup12/wiki/Requirements) 
 * [Questions](https://github.com/bounswe/2021SpringGroup12/wiki/Questions-to-be-clarified-by-customer)
+* [Used Technologies](https://github.com/bounswe/2021SpringGroup12/wiki/Used-Technologies)
 
 # Scenarios and Mockups
 * [Scenarios and Mockups](https://github.com/bounswe/2021SpringGroup12/wiki/Scenarios-and-Mockups)
