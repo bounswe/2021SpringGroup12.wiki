@@ -7,6 +7,7 @@ Here is what I've done week by week.
 * [Week 5](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-5-09112021---16112021)
 * [Week 6](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-6-16112021---23112021)
 * [Week 7](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-7-23112021---30112021)
+* [Week 8](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-8-30112021---07122021)
 
 
 ## Week #1 (12.10.2021 - 19.10.2021)
@@ -285,3 +286,32 @@ Here is what I've done week by week.
 >   - **Type of Work:** Code review
 
 > Total: 12 hours
+
+## Week #8 (30.11.2021 - 07.12.2021)
+
+> - 1.
+>   - **Task:** Coding analytics feature. [issue #323](https://github.com/bounswe/2021SpringGroup12/issues/323), [pr #336](https://github.com/bounswe/2021SpringGroup12/pull/336)
+>   - **Date and Time:** 05.11.2021, 22:00 - 03:00
+>   - **Duration:** 5 hours
+>   - **Type of Work:** Coding
+
+> - 2.
+>   - **Task:** Helping Berk to run backend on local.
+>   - **Date and Time:** 05.11.2021, 21:00 - 21:30
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Meeting, help
+
+> - 3.
+>   - **Task:** Helping Batuhan to run backend on local.
+>   - **Date and Time:** 06.11.2021, 23:30 - 00:00
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Meeting, help
+
+> - 4.
+>   - **Task:** Writing unittest. [issue #327](https://github.com/bounswe/2021SpringGroup12/issues/327).
+>   - **Date and Time:** 06.11.2021, 22:00 - 23:30; 00:30 - 02:00
+>   - **Duration:** 3 hours
+>   - **Type of Work:** Coding
+
+
+> Total: 9 hours
