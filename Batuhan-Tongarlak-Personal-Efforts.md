@@ -366,6 +366,12 @@
 >   - **Duration:** 2 hours
 >   - **Type of Work:** Research, Study
 
+> - 2.
+>   - **Task:** Tried to implement the hooks (useState(), useEffect(), useParams()) by myself
+>   - **Duration:** 3 hours
+>   - **Type of Work:** Research, Study
+
+
 </details>
 
 ## Week #9 (6.12.2021 - 12.12.2021)
