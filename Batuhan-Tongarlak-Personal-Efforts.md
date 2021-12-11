@@ -345,9 +345,15 @@
 >   - **Duration:** 2 hours
 >   - **Type of Work:** Meeting
 
-> - 2.Meeting with Veyis about running backend in local
+> - 2. 
+>   - **Task:** Meeting with Veyis about running backend in local
 >   - **Duration:** 1 hours
 >   - **Type of Work:** Meeting, Coding
+
+> - 3. 
+>   - **Task:** Starting the implementation of the Resources [issue #331](https://github.com/bounswe/2021SpringGroup12/issues/331)
+>   - **Duration:** 3 hours
+>   - **Type of Work:** Coding
 
 ## Week #10 (17.11.2021 - 24.11.2021)
 
