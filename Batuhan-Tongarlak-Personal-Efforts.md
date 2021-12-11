@@ -1,7 +1,9 @@
+**352**
+
 ## Week #1 (22.03.2021 - 29.03.2021)
 <details>
   <summary>Click to expand!</summary>
-***
+
 > - 1.
 >   - **Task:** Team meeting.
 >   - **Date and Time:** 26 March 2021, 21:30 - 22:10
@@ -50,14 +52,13 @@
 >   - **Duration:** 30 mins
 >   - **Type of Work:** Organizing - wiki (Git as a VCS Research).
 
-
 - Total: 6-7 hours
 
 </details>
 
-***
+
 ## Week #2 (30.03.2021 - 05.04.2021)
-***
+
 <details>
   <summary>Click to expand!</summary>
 > - 1.
@@ -86,9 +87,8 @@
 
 </details>
 
-***
+
 ## Week #3 (06.04.2021 - 13.04.2021)
-***
 
 <details>
   <summary>Click to expand!</summary>
@@ -271,8 +271,10 @@
 >  - **Type of Work:** Task
 
 
-**451**
+
 </details>
+
+**451**
 
 ## Week #4 (01.11.2021 - 07.11.2021)
 <details>
