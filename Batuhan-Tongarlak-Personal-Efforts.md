@@ -258,7 +258,7 @@
 
 **451**
 
-## Week #4 (02.11.2021 - 09.11.2021)
+## Week #4 (01.11.2021 - 07.11.2021)
 
 > - 1.
 >   - **Task:** Created Issue Template for Feature Request.
@@ -281,7 +281,7 @@
 >   - **Type of Work:** Self-improvement and catch-up
 
 
-## Week #5 (09.11.2021 - 16.11.2021)
+## Week #5 (08.11.2021 - 14.11.2021)
 
 > - 1.
 >   - **Task:** Attending [group meeting](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%235-(09.11.2021)) at lab session.
@@ -304,7 +304,7 @@
 >   - **Type of Work:** Presentation
 
 
-## Week #6 (17.11.2021 - 24.11.2021)
+## Week #6 (15.11.2021 - 21.11.2021)
 
 
 > - 1.
@@ -318,3 +318,51 @@
 >   - **Duration:** 2 hours
 >   - **Type of Work:** Coding
 
+## Week #7 (22.11.2021 - 28.11.2021)
+
+> - 1.
+>   - **Task:** Attending group meeting at lab session.
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Meeting
+
+> - 2.
+>   - **Task:** Meeting with frontend team
+>   - **Duration:** 1 hours
+>   - **Type of Work:** Meeting
+
+## Week #8 (29.12.2021 - 5.12.2021)
+
+> - 1.
+>   - **Task:** Research and study about React Hooks
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Research, Study
+
+
+## Week #9 (6.12.2021 - 12.12.2021)
+
+> - 1.
+>   - **Task:** Attending group meeting at lab session.
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Meeting
+
+> - 2.Meeting with Veyis about running backend in local
+>   - **Duration:** 1 hours
+>   - **Type of Work:** Meeting, Coding
+
+## Week #10 (17.11.2021 - 24.11.2021)
+
+
+> - 1.
+>   - **Task:** Attending group meeting at lab session.
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Meeting
+
+> - 2.
+>   - **Task:** Updating the entity pages for the new backend endpoints
+>   - **Duration:** 4 hours
+>   - **Type of Work:** Coding
+
+> - 3.
+>   - **Task:** Meeting with Ömer to clear the entity-goal structure
+>   - **Duration:** 1 hours
+>   - **Type of Work:** Meeting
