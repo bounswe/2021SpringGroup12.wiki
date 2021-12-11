@@ -1,4 +1,6 @@
 ## Week #1 (22.03.2021 - 29.03.2021)
+<details>
+  <summary>Click to expand!</summary>
 ***
 > - 1.
 >   - **Task:** Team meeting.
@@ -51,10 +53,13 @@
 
 - Total: 6-7 hours
 
+</details>
+
 ***
 ## Week #2 (30.03.2021 - 05.04.2021)
 ***
-
+<details>
+  <summary>Click to expand!</summary>
 > - 1.
 >   - **Task:** Research about similar projects
 >   - **Date and Time:** 1 April, 20.00 - 20.30
@@ -79,10 +84,14 @@
 >   - **Duration:** 90 mins
 >   - **Type of Work:** Research 
 
+</details>
+
 ***
 ## Week #3 (06.04.2021 - 13.04.2021)
 ***
 
+<details>
+  <summary>Click to expand!</summary>
 > - 2.
 >   - **Task:** Creating Glossary for [Requirements](https://github.com/bounswe/2021SpringGroup12/wiki/Requirements) page
 >   - **Duration:** 60 mins
@@ -92,10 +101,11 @@
 >   - **Task:** Reviewing Requirements Page
 >   - **Duration:** 30 min
 >   - **Type of Work:** Review
-
+</details>
 
 ## Week #4 (13.04.2021 - 19.04.2021)
-
+<details>
+  <summary>Click to expand!</summary>
 > - 1.
 >  - **Task:** Watching the recording of Customer meeting
 >  - **Duration:** 1 hour 45 mins
@@ -140,10 +150,11 @@
 >  - **Task:** Reviewing other mockup designs 
 >  - **Duration:** 1 hour 30 mins
 >  - **Type of Work:** Organization
-
+</details>
 
 ## Week #5 (20.04.2021 - 26.04.2021)
-
+<details>
+  <summary>Click to expand!</summary>
 > - 1.
 >  - **Task:** Attended meeting with Suzan Hoca
 >  - **Duration:** 20.04.2021, 22:00 - 23:15 75 mins
@@ -177,9 +188,11 @@
 >  - **Type of Work:** Meeting
 
 
+</details>
 
 ## Week #6 (27.04.2021 - 03.05.2021)
-
+<details>
+  <summary>Click to expand!</summary>
 
 >- 1.
 >  - **Task:** Created Sequence diagram 6
@@ -221,9 +234,11 @@
 >  - **Task:** Meeting for the remaining parts of Project Plan
 >  - **Duration:** 1 hour
 >  - **Type of Work:** Meeting
+</details>
 
 ## Week #7 (04.05.2021 - 10.05.2021)
-
+<details>
+  <summary>Click to expand!</summary>
 
 >- 1.
 >   - **Task:** Writing personal work for milestone 1.
@@ -257,9 +272,11 @@
 
 
 **451**
+</details>
 
 ## Week #4 (01.11.2021 - 07.11.2021)
-
+<details>
+  <summary>Click to expand!</summary>
 > - 1.
 >   - **Task:** Created Issue Template for Feature Request.
 >   - **Duration:** 2 hour
@@ -280,9 +297,11 @@
 >   - **Duration:** 3 hour
 >   - **Type of Work:** Self-improvement and catch-up
 
+</details>
 
 ## Week #5 (08.11.2021 - 14.11.2021)
-
+<details>
+  <summary>Click to expand!</summary>
 > - 1.
 >   - **Task:** Attending [group meeting](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%235-(09.11.2021)) at lab session.
 >   - **Duration:** 2 hours
@@ -303,9 +322,11 @@
 >   - **Duration:** 1 hour
 >   - **Type of Work:** Presentation
 
+</details>
 
 ## Week #6 (15.11.2021 - 21.11.2021)
-
+<details>
+  <summary>Click to expand!</summary>
 
 > - 1.
 >   - **Task:** Attending [group meeting](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%236-(09.11.2021)) at lab session.
@@ -317,8 +338,11 @@
 >   - **Task:** Research and self-study about connecting the backend and frontend
 >   - **Duration:** 2 hours
 >   - **Type of Work:** Coding
+</details>
 
 ## Week #7 (22.11.2021 - 28.11.2021)
+<details>
+  <summary>Click to expand!</summary>
 
 > - 1.
 >   - **Task:** Attending group meeting at lab session.
@@ -329,16 +353,22 @@
 >   - **Task:** Meeting with frontend team
 >   - **Duration:** 1 hours
 >   - **Type of Work:** Meeting
+</details>
 
 ## Week #8 (29.12.2021 - 5.12.2021)
+<details>
+  <summary>Click to expand!</summary>
 
 > - 1.
 >   - **Task:** Research and study about React Hooks
 >   - **Duration:** 2 hours
 >   - **Type of Work:** Research, Study
 
+</details>
 
 ## Week #9 (6.12.2021 - 12.12.2021)
+<details>
+  <summary>Click to expand!</summary>
 
 > - 1.
 >   - **Task:** Attending group meeting at lab session.
@@ -359,9 +389,11 @@
 >   - **Task:** Study on linking system of entities
 >   - **Duration:** 2 hours
 >   - **Type of Work:** Coding
+</details>
 
 ## Week #10 (17.11.2021 - 24.11.2021)
-
+<details>
+  <summary>Click to expand!</summary>
 
 > - 1.
 >   - **Task:** Attending group meeting at lab session.
