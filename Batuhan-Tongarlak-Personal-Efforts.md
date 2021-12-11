@@ -355,6 +355,11 @@
 >   - **Duration:** 3 hours
 >   - **Type of Work:** Coding
 
+> - 4.
+>   - **Task:** Study on linking system of entities
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Coding
+
 ## Week #10 (17.11.2021 - 24.11.2021)
 
 
@@ -372,3 +377,14 @@
 >   - **Task:** Meeting with Ömer to clear the entity-goal structure
 >   - **Duration:** 1 hours
 >   - **Type of Work:** Meeting
+
+> - 4.
+>   - **Task:** Updating the entity-goal oriented pages
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Coding
+
+> - 5.
+>   - **Task:** Creating the linking system of entities from beginning
+>   - **Duration:** 4 hours
+>   - **Type of Work:** Coding
+
