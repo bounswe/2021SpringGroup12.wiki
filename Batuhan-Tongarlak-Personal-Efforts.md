@@ -430,12 +430,12 @@
 
 
 > - 6.
->   - **Task:** Creating the a proper date picker input for corresponding entities
+>   - **Task:** Creating the a proper date picker input and for corresponding entities
 >   - **Duration:** 3 hours
 >   - **Type of Work:** Coding
 
 > - 7.
->   - **Task:** Transforming the entity pages to a form which are compatible with the changed backend endpoints [there are the steps and more explanations](https://github.com/bounswe/2021SpringGroup12/issues/362)
+>   - **Task:** Transforming the entity pages to a form which are compatible with the changed backend endpoints [there are the steps and more explanations -> #362](https://github.com/bounswe/2021SpringGroup12/issues/362)
 >   - **Duration:** 2 hours
 >   - **Type of Work:** Coding
 
