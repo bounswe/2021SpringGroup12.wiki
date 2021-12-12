@@ -430,7 +430,7 @@
 
 
 > - 6.
->   - **Task:** Dealing with the a proper date picker input for corresponding entities (which has deadline)
+>   - **Task:** Dealing with the a proper date picker input for corresponding entities (which has deadlines)
 >   - **Duration:** 3 hours
 >   - **Type of Work:** Coding
 
