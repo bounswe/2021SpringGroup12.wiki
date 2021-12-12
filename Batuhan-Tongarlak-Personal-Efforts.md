@@ -428,3 +428,9 @@
 >   - **Duration:** 4 hours
 >   - **Type of Work:** Coding
 
+
+> - 6.
+>   - **Task:** Creating the a proper date picker input for corresponding entities
+>   - **Duration:** 3 hours
+>   - **Type of Work:** Coding
+
