@@ -439,3 +439,8 @@
 >   - **Duration:** 2 hours
 >   - **Type of Work:** Coding
 
+
+> - 7.
+>   - **Task:**  Changing the resource adding feature and moving it into the entity page
+>   - **Duration:** 1 hour
+>   - **Type of Work:** Coding
