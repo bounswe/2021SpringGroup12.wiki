@@ -277,4 +277,10 @@ https://github.com/bounswe/2021SpringGroup12/wiki/Git-Usage-Rules-(Branching,-Me
 >   - **Duration:** 2 hour
 >   - **Type of Work:** Coding
 
-> Total: 18 hours
+> - 10.
+>   - **Task:** Work On the presentation and present
+>   - **Date and Time:** 14.12.2021
+>   - **Duration:** 2 hour
+>   - **Type of Work:** Presentation
+
+> Total: 20 hours
