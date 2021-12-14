@@ -460,3 +460,9 @@
 >   - **Task:**  Exported the color codes of the logo I designed. Arranged the colors and visual representation of the Frontend with Berat.
 >   - **Duration:** 1 hour
 >   - **Type of Work:** Documenting, Coding
+
+
+> - 12.
+>   - **Task:**  Merged with frontend dev manually, because Ömer and I both changed Goal Page and it cannot be resolved manually.
+>   - **Duration:** 1 hour
+>   - **Type of Work:** Documenting
