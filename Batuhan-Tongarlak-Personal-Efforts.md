@@ -440,7 +440,13 @@
 >   - **Type of Work:** Coding
 
 
-> - 7.
+> - 8.
 >   - **Task:**  Changing the resource adding feature and moving it into the entity page
 >   - **Duration:** 1 hour
 >   - **Type of Work:** Coding
+
+
+> - 8.
+>   - **Task:**  Final touches and arrangements to the frontend code of my part
+>   - **Duration:** 1 hour
+>   - **Type of Work:** Coding, Documenting
