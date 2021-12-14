@@ -107,3 +107,121 @@
 
 
 > Total: 9 hours
+
+## Week #6 (16.11.2021 - 23.11.2021)
+
+> - 1.
+>   - **Task:** Attending  customer presentation, presenting and listening other presentations.
+>   - **Date and Time:** 16.11.2021, 13:00 - 17:00
+>   - **Duration:** 4 hours
+>   - **Type of Work:** Presentation
+
+> - 2.
+>   - **Task:** Writing individual milestone report. [issue #306](https://github.com/bounswe/2021SpringGroup12/issues/306)
+>   - **Date and Time:** 19.11.2021
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Milestone report
+
+> - 3.
+>   - **Task:** Prepared Executive Summary for milestone report. [issue #300](https://github.com/bounswe/2021SpringGroup12/issues/300)
+>   - **Date and Time:** 20.11.2021
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Milestone report, Documentation
+
+> - 4.
+>   - **Task:** Merging milestone report and making it a single pdf. [issue #305](https://github.com/bounswe/2021SpringGroup12/issues/305)
+>   - **Date and Time:** 20.11.2021
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Milestone report, Documentation
+
+
+## Week #7 (23.11.2021 - 30.11.2021)
+
+> - 1.
+>   - **Task:** Attending [group meeting](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%236-(23.11.2021)) at lab session.
+>   - **Date and Time:** 23.11.2021, 15:00 - 17:00
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Meeting
+
+## Week #8 (30.11.2021 - 07.12.2021)
+
+> - 1.
+>   - **Task:** Attending [group meeting](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%237--(30.11.2021)) at lab session.
+>   - **Date and Time:** 30.11.2021, 15:00 - 17:00
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Meeting
+> - 2.
+>   - **Task:** Group Goal UI including the token 
+>   - **Date and Time:** 6.12.2021
+>   - **Duration:** 1 hour
+>   - **Type of Work:** UI design and initialization
+> - 3.
+>   - **Task:** Group Goal Home Page UI design
+>   - **Date and Time:** 7.12.2021
+>   - **Duration:** 30 minutes
+>   - **Type of Work:** UI design and initialization
+> - 4.
+>   - **Task:** Member Page and relative components UI design
+>   - **Date and Time:** 7.12.2021
+>   - **Duration:** 30 minutes
+>   - **Type of Work:** UI design and initialization
+
+## Week #9 (07.12.2021 - 14.12.2021)
+> - 1.
+>   - **Task:** Attending group meeting 8 at lab session.
+>   - **Date and Time:** 07.12.2021, 15:00 - 17:00
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Meeting
+
+> - 2.
+>   - **Task:** Review Berk's work and rearrange my code structure according to it [pr #361](https://github.com/bounswe/2021SpringGroup12/pull/361).
+>   - **Date and Time:** 13.12.2021
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Review, Supporting Teammate, Meeting, Code reviewing
+
+> - 3.
+>   - **Task:** Android Group Meeting about Group Goal and Calendar feature check
+>   - **Date and Time:** 12.12.2021
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Meeting
+> - 4.
+>   - **Task:** Creating members adapter and fragment and making necessary connections 
+>   - **Date and Time:** 9.12.2021
+>   - **Duration:** 1 hour
+>   - **Type of Work:** Coding 
+> - 5.
+>   - **Task:** Initiliazation of the clipboard for copying token 
+>   - **Date and Time:** 9.12.2021
+>   - **Duration:** 30 minutes
+>   - **Type of Work:** Coding
+> - 6.
+>   - **Task:** Android Group Meeting about Analytics and general errors
+>   - **Date and Time:** 13.12.2021
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Meeting
+> - 7.
+>   - **Task:** Android Group Meeting to gather all we have and check for any errors
+>   - **Date and Time:** 14.12.2021
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Meeting
+> - 8.
+>   - **Task:** Analytics Main Page UI design
+>   - **Date and Time:** 13.12.2021
+>   - **Duration:** 1 hour and 30 minutes
+>   - **Type of Work:** UI design and initialization
+> - 9.
+>   - **Task:** Server API requests according to swagger
+>   - **Date and Time:** 10-13.12.2021(due to changes in endpoints)
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Request managing
+
+> - 10.
+>   - **Task:** Discussing the features, return values with backend team
+>   - **Date and Time:** 10-13.12.2021(due to changes in endpoints etc)
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Communicating with backend
+> - 11.
+>   - **Task:** Preparing the scenario for customer meeting 
+>   - **Date and Time:** 14.12.2021
+>   - **Duration:** 1 hour
+>   - **Type of Work:** Meeting,Customer Meeting
