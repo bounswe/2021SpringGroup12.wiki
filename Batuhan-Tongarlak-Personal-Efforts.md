@@ -445,8 +445,13 @@
 >   - **Duration:** 1 hour
 >   - **Type of Work:** Coding
 
+> - 9.
+>   - **Task:**  Found little bugs on the backend
+>   - **Duration:** 1 hour
+>   - **Type of Work:** Coding
 
-> - 8.
+> - 10.
 >   - **Task:**  Final touches and arrangements to the frontend code of my part
 >   - **Duration:** 1 hour
 >   - **Type of Work:** Coding, Documenting
+
