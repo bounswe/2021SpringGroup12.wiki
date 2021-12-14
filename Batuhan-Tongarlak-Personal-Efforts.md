@@ -455,3 +455,8 @@
 >   - **Duration:** 1 hour
 >   - **Type of Work:** Coding, Documenting
 
+
+> - 11.
+>   - **Task:**  Exported the color codes of the logo I designed. Arranged the colors and visual representation of the Frontend with Berat.
+>   - **Duration:** 1 hour
+>   - **Type of Work:** Documenting, Coding
