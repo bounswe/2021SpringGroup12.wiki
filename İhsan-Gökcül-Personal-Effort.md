@@ -102,3 +102,119 @@
 
 
 > Total: 21.5 hours
+
+## Week #6 (16.11.2021 - 23.11.2021)
+
+> - 1.
+>   - **Task:** Attending presentations at lab session.
+>   - **Date and Time:** 16.11.2021
+>   - **Duration:** 5 hours
+>   - **Type of Work:** Meeting
+
+> - 2.
+>   - **Task:** Attending [group meeting](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting%236-17.11.2021).
+>   - **Date and Time:** 17.11.2021
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Meeting
+
+> - 3.
+>   - **Task:** Writing individual milestone report.[issue #311](https://github.com/bounswe/2021SpringGroup12/issues/311)
+>   - **Date and Time:** 20.11.2021
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Milestone report
+
+> - 4.
+>   - **Task:** Create scenario and mockups for milestone report. [issue #308](https://github.com/bounswe/2021SpringGroup12/issues/308)
+>   - **Date and Time:** 20.11.2021
+>   - **Duration:** 1 hours
+>   - **Type of Work:** Milestone report, Documentation
+
+> - 5.
+>   - **Task:** Adding Requirements, UML Software Designs, Scenarios and Mockups, Project plan and Communication Plan to the Milestone Report [issue #310](https://github.com/bounswe/2021SpringGroup12/issues/310)
+>   - **Date and Time:** 20.11.2021
+>   - **Duration:** 1 hours
+>   - **Type of Work:** Milestone report, Documentation
+
+> - 6.
+>   - **Task:** Merging milestone report [issue #305](https://github.com/bounswe/2021SpringGroup12/issues/305)
+>   - **Date and Time:** 20.11.2021
+>   - **Duration:** 1 hours
+>   - **Type of Work:** Milestone report, Documentation
+
+
+> Total: 12 hours
+
+## Week #7 (23.11.2021 - 30.11.2021)
+
+> - 1.
+>   - **Task:** Attending [group meeting](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%236-(23.11.2021)) at lab session.
+>   - **Date and Time:** 23.11.2021
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Meeting
+
+
+> Total: 2 hours
+
+## Week #8 (30.11.2021 - 07.12.2021)
+
+> - 1.
+>   - **Task:** Attending [group meeting](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%237--(30.11.2021)) at lab session.
+>   - **Date and Time:** 30.11.2021
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Meeting
+
+> - 2.
+>   - **Task:** Started to implementing deadline calendar for task and routine entities[pr#354](https://github.com/bounswe/2021SpringGroup12/pull/354/commits)
+>   - **Date and Time:** 06.12.2021
+>   - **Duration:** 3 hours
+>   - **Type of Work:** Coding
+
+> Total: 5 hours
+
+## Week #9 (07.12.2021 - 14.12.2021)
+
+> - 1.
+>   - **Task:** Attending group meeting at lab session.
+>   - **Date and Time:** 07.12.2021
+>   - **Duration:** 1 hours
+>   - **Type of Work:** Meeting
+
+> - 2.
+>   - **Task:** Adding Calendar view for date selection[issue#315](https://github.com/bounswe/2021SpringGroup12/issues/315).
+>   - **Date and Time:** 10.12.2021
+>   - **Duration:** 4 hours
+>   - **Type of Work:** Coding
+
+> - 3.
+>   - **Task:** Deadline calendar for createTask, createRoutine pages[issue#368](https://github.com/bounswe/2021SpringGroup12/issues/368).
+>   - **Date and Time:** 13.12.2021
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Coding
+
+> - 4.
+>   - **Task:** Routine deadline format changed. It caused errors in the app. Solved this problem[issue#369](https://github.com/bounswe/2021SpringGroup12/issues/369).
+>   - **Date and Time:** 13.12.2021
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Coding
+
+> - 5.
+>   - **Task:** Implementing Routine period feature[issue#375](https://github.com/bounswe/2021SpringGroup12/issues/375).
+>   - **Date and Time:** 13.12.2021
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Coding
+
+
+> - 6.
+>   - **Task:** Deadline calendar for goal, subgoal and groupgoal pages[issue#377](https://github.com/bounswe/2021SpringGroup12/issues/377).
+>   - **Date and Time:** 13.12.2021
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Coding
+
+
+> - 7.
+>   - **Task:** Add deadline extension for task and routines[issue#374](https://github.com/bounswe/2021SpringGroup12/issues/374).[pr#381](https://github.com/bounswe/2021SpringGroup12/pull/381)
+>   - **Date and Time:** 13.12.2021
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Coding
+
+> Total: 15 hours
