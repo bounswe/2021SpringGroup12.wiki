@@ -463,6 +463,6 @@
 
 
 > - 12.
->   - **Task:**  Merged with frontend dev manually, because Ömer and I both changed Goal Page and it cannot be resolved manually.
+>   - **Task:**  Merged with frontend dev manually, because Ömer and I both changed Goal Page and there were TOO MANY :( mixed code fragments that cannot be resolved automatically.
 >   - **Duration:** 1 hour
->   - **Type of Work:** Documenting
+>   - **Type of Work:** Documenting, Waste of time
