@@ -275,7 +275,7 @@ Here is what I've done week by week.
 >   - **Type of Work:** Coding
 
 > - 3.
->   - **Task:** Revising previous code. [issue #321](https://github.com/bounswe/2021SpringGroup12/issues/321), [pr #322](https://github.com/bounswe/2021SpringGroup12/pull/322)
+>   - **Task:** Adding resource functionality. [issue #321](https://github.com/bounswe/2021SpringGroup12/issues/321), [pr #322](https://github.com/bounswe/2021SpringGroup12/pull/322)
 >   - **Date and Time:** 28.11.2021, 14:00 - 17:00
 >   - **Duration:** 3 hours
 >   - **Type of Work:** Coding
