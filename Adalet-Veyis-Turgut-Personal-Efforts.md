@@ -8,6 +8,7 @@ Here is what I've done week by week.
 * [Week 6](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-6-16112021---23112021)
 * [Week 7](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-7-23112021---30112021)
 * [Week 8](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-8-30112021---07122021)
+* [Week 9](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-9-07122021---14122021)
 
 
 ## Week #1 (12.10.2021 - 19.10.2021)
@@ -275,7 +276,7 @@ Here is what I've done week by week.
 
 > - 3.
 >   - **Task:** Revising previous code. [issue #321](https://github.com/bounswe/2021SpringGroup12/issues/321), [pr #322](https://github.com/bounswe/2021SpringGroup12/pull/322)
->   - **Date and Time:** 28.11.2021, 14:00 - 19:00
+>   - **Date and Time:** 28.11.2021, 14:00 - 17:00
 >   - **Duration:** 3 hours
 >   - **Type of Work:** Coding
 
@@ -288,6 +289,7 @@ Here is what I've done week by week.
 > Total: 12 hours
 
 ## Week #8 (30.11.2021 - 07.12.2021)
+
 
 > - 1.
 >   - **Task:** Coding analytics feature. [issue #323](https://github.com/bounswe/2021SpringGroup12/issues/323), [pr #336](https://github.com/bounswe/2021SpringGroup12/pull/336)
@@ -308,10 +310,74 @@ Here is what I've done week by week.
 >   - **Type of Work:** Meeting, help
 
 > - 4.
->   - **Task:** Writing unittest. [issue #327](https://github.com/bounswe/2021SpringGroup12/issues/327).
+>   - **Task:** Writing unittests. [issue #327](https://github.com/bounswe/2021SpringGroup12/issues/327), [pr #344](https://github.com/bounswe/2021SpringGroup12/pull/344).
 >   - **Date and Time:** 06.11.2021, 22:00 - 23:30; 00:30 - 02:00
 >   - **Duration:** 3 hours
 >   - **Type of Work:** Coding
 
 
 > Total: 9 hours
+
+## Week #9 (07.12.2021 - 14.12.2021)
+
+> - 1.
+>   - **Task:** Attending group meeting at lab session. -- Just realized that nobody uploded meeting note to wiki :(
+>   - **Date and Time:** 07.12.2021, 15:00 - 17:00
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Meeting
+
+> - 2.
+>   - **Task:** Meeting with Berk to discuss the structure of the application, i.e, Analytics, deadline functionality, completion behaviour.
+>   - **Date and Time:** 10.12.2021, 23:00 - 23:30
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Meeting
+
+> - 3.
+>   - **Task:** Implemented "get all entities of a user" endpoint upon Batuhan's request. [issue #345](https://github.com/bounswe/2021SpringGroup12/issues/345), [pr #346](https://github.com/bounswe/2021SpringGroup12/pull/346)
+>   - **Date and Time:** 11.12.2021, 14:00 - 14:30
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Coding
+
+> - 4.
+>   - **Task:** Coding subgoals analytics feature. [issue #349](https://github.com/bounswe/2021SpringGroup12/issues/349), [pr #348](https://github.com/bounswe/2021SpringGroup12/pull/348)
+>   - **Date and Time:** 11.12.2021, 14:30 - 15:00
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Coding
+
+> - 5.
+>   - **Task:** Revising goal-subgoal completion feature. [issue #347](https://github.com/bounswe/2021SpringGroup12/issues/347), [pr #348](https://github.com/bounswe/2021SpringGroup12/pull/348).
+>   - **Date and Time:** 11.12.2021, 15:00 - 15:30
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Coding
+
+> - 6.
+>   - **Task:** Revising entity creation code after discussing with Berk. [issue #343](https://github.com/bounswe/2021SpringGroup12/issues/343), [commit](https://github.com/bounswe/2021SpringGroup12/pull/348/commits/3c70a2903dd66261ff81b59b87a2866a14667ad1).
+>   - **Date and Time:** 11.12.2021, 23:00 - 23:30
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Coding
+
+> - 7.
+>   - **Task:** Revising routine extension, deadline logic after discussing with Berk. [pr #355](https://github.com/bounswe/2021SpringGroup12/pull/355).
+>   - **Date and Time:** 12.12.2021, 17:30 - 18:30
+>   - **Duration:** 1 hour
+>   - **Type of Work:** Coding
+
+> - 8.
+>   - **Task:** Fixing groupgoal member return issue. [issue #356](https://github.com/bounswe/2021SpringGroup12/issues/356), [pr #357](https://github.com/bounswe/2021SpringGroup12/pull/357).
+>   - **Date and Time:** 12.12.2021, 17:30 - 18:30
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Coding, bugfix
+
+> - 9.
+>   - **Task:** Various last minute(!) bugfixes
+>   - **Date and Time:** 13.12.2021, 22:00 - 02:00
+>   - **Duration:** 1 hours
+>   - **Type of Work:** Coding, bugfix
+
+> - 10.
+>   - **Task:** Creating customer meeting scenario
+>   - **Date and Time:** 14.12.2021, 10:00 - 11:00
+>   - **Duration:** 1 hours
+>   - **Type of Work:** Customer meeting, scenario
+
+> Total: 8 hours
