@@ -346,8 +346,7 @@ Total time: 1 hour
 
 
 > - 4.
->   - **Task:** Work On [issue #329](https://github.com/bounswe/2021SpringGroup12/issues/329),
-(https://github.com/bounswe/2021SpringGroup12/pull/361).
+>   - **Task:** Work On [issue #329](https://github.com/bounswe/2021SpringGroup12/issues/329)
 >   - **Date and Time:** 06.11.2021
 >   - **Duration:** 4 hours
 >   - **Type of Work:** Coding
