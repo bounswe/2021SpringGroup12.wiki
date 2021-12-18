@@ -113,6 +113,31 @@
 >   - **Duration:** 2 hours
 >   - **Type of Work:** Meeting
 
+> - 2.
+>   - **Task:** Creating used technologies page on wiki
+>   - **Date and Time:** 7.12.2021
+>   - **Duration:** 1 hours
+>   - **Type of Work:** Wiki
 
-> Total: 2 hours
+
+> - 3.
+>   - **Task:** Creating Calendar Page on frontend
+>   - **Date and Time:** 13.12.2021
+>   - **Duration:** 3 hours
+>   - **Type of Work:** Coding
+
+> - 4.
+>   - **Task:** Add new logo on frontend
+>   - **Date and Time:** 13.12.2021
+>   - **Duration:** 1 hours
+>   - **Type of Work:** Coding
+
+> - 5.
+>   - **Task:** Resolving Merge Conflict
+>   - **Date and Time:** 14.12.2021
+>   - **Duration:** 1 hours
+>   - **Type of Work:** Coding
+
+
+> Total: 8 hours
 
