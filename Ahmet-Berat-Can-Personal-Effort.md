@@ -83,3 +83,36 @@
 >   - **Type of Work:** Meeting
 
 > Total: 6 hours
+
+## Week #6 (16.11.2021 - 23.11.2021)
+
+> - 1.
+>   - **Task:** Attending [group meeting](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%236-(23.11.2021)) at lab session.
+>   - **Date and Time:** 16.11.2021
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Meeting
+
+> Total: 2 hours
+
+## Week #7 (23.11.2021 - 30.11.2021)
+
+
+> Total: 0 hours
+
+## Week #8 (30.11.2021 - 7.12.2021)
+
+
+> Total: 0 hours
+
+
+## Week #9 (7.12.2021 - 14.12.2021)
+
+> - 1.
+>   - **Task:** Attending group meeting at lab session.
+>   - **Date and Time:** 7.12.2021
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Meeting
+
+
+> Total: 2 hours
+
