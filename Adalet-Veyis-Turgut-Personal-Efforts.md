@@ -290,33 +290,38 @@ Here is what I've done week by week.
 
 ## Week #8 (30.11.2021 - 07.12.2021)
 
-
 > - 1.
+>   - **Task:** Researching wikidata, wikidata API's, java integration. // Java support is sooo little, most of the libraries are for Python :(
+>   - **Date and Time:** 03.11.2021, 22:00 - 00:00
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Research
+
+> - 2.
 >   - **Task:** Coding analytics feature. [issue #323](https://github.com/bounswe/2021SpringGroup12/issues/323), [pr #336](https://github.com/bounswe/2021SpringGroup12/pull/336)
 >   - **Date and Time:** 05.11.2021, 22:00 - 03:00
 >   - **Duration:** 5 hours
 >   - **Type of Work:** Coding
 
-> - 2.
+> - 3.
 >   - **Task:** Helping Berk to run backend on local.
 >   - **Date and Time:** 05.11.2021, 21:00 - 21:30
 >   - **Duration:** 30 mins
 >   - **Type of Work:** Meeting, help
 
-> - 3.
+> - 4.
 >   - **Task:** Helping Batuhan to run backend on local.
 >   - **Date and Time:** 06.11.2021, 23:30 - 00:00
 >   - **Duration:** 30 mins
 >   - **Type of Work:** Meeting, help
 
-> - 4.
+> - 5.
 >   - **Task:** Writing unittests. [issue #327](https://github.com/bounswe/2021SpringGroup12/issues/327), [pr #344](https://github.com/bounswe/2021SpringGroup12/pull/344).
 >   - **Date and Time:** 06.11.2021, 22:00 - 23:30; 00:30 - 02:00
 >   - **Duration:** 3 hours
 >   - **Type of Work:** Coding
 
 
-> Total: 9 hours
+> Total: 11 hours
 
 ## Week #9 (07.12.2021 - 14.12.2021)
 
