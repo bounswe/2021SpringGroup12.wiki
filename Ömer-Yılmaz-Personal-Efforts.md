@@ -297,3 +297,89 @@ Total time: 1 hour
 
 
 > Total: 29 hours
+
+## Week #6 (16.11.2021 - 23.11.2021)
+
+> - 1.
+>   - **Task:** Attending  customer presentation, presenting and listening other presentations.
+>   - **Date and Time:** 16.11.2021, 13:00 - 17:00
+>   - **Duration:** 4 hours
+>   - **Type of Work:** Presentation
+
+> - 2.
+>   - **Task:** Writing individual milestone report.
+>   - **Date and Time:** 19.11.2021
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Milestone report
+
+> - 3.
+>   - **Task:** Written Frontend part of the "evaluation of tools and processes we used to manage project" of milestone report.
+>   - **Date and Time:** 20.11.2021
+>   - **Duration:** 60 mins
+>   - **Type of Work:** Milestone report, Documentation
+
+> Total: 7 hours
+
+## Week #7 (23.11.2021 - 30.11.2021)
+
+> - 1.
+>   - **Task:** Attending [group meeting](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%236-(23.11.2021)) at lab session.
+>   - **Date and Time:** 23.11.2021, 15:00 - 17:00
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Meeting
+
+> Total: 2 hours
+
+## Week #8 (30.11.2021 - 07.12.2021)
+
+> - 1.
+>   - **Task:** Attending [group meeting](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%237--(30.11.2021)) at lab session.
+>   - **Date and Time:** 30.11.2021, 15:00 - 17:00
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Meeting
+
+> - 2.
+>   - **Task:** Define Tasks for next week, create issues, distribute them among team members. [issue #329](https://github.com/bounswe/2021SpringGroup12/issues/329),[issue #330](https://github.com/bounswe/2021SpringGroup12/issues/330),[issue #331](https://github.com/bounswe/2021SpringGroup12/issues/331),[issue #332](https://github.com/bounswe/2021SpringGroup12/issues/332)
+>   - **Date and Time:** 5.12.2021
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Team Management
+
+
+> - 4.
+>   - **Task:** Work On [issue #329](https://github.com/bounswe/2021SpringGroup12/issues/329),
+(https://github.com/bounswe/2021SpringGroup12/pull/361).
+>   - **Date and Time:** 06.11.2021
+>   - **Duration:** 4 hours
+>   - **Type of Work:** Coding
+
+
+> Total: 8 hours
+
+
+## Week #9 (07.12.2021 - 14.12.2021)
+
+> - 1.
+>   - **Task:** Attending group meeting 8 at lab session.
+>   - **Date and Time:** 07.12.2021, 15:00 - 17:00
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Meeting
+
+> - 2.
+>   - **Task:** Work On the issue and finalize it.  [issue #329](https://github.com/bounswe/2021SpringGroup12/issues/329), [pr #390](https://github.com/bounswe/2021SpringGroup12/pull/390)
+>   - **Date and Time:** 12.12.2021
+>   - **Duration:** 6 hours
+>   - **Type of Work:** Coding
+
+> - 3.
+>   - **Task:** Work On the issue and finalize it.  [issue #332](https://github.com/bounswe/2021SpringGroup12/issues/332), [pr #390](https://github.com/bounswe/2021SpringGroup12/pull/390)
+>   - **Date and Time:** 13.12.2021
+>   - **Duration:** 6 hours
+>   - **Type of Work:** Coding
+
+> - 4.
+>   - **Task:** Work On the presentation
+>   - **Date and Time:** 14.12.2021
+>   - **Duration:** 2 hour
+>   - **Type of Work:** Presentation
+
+> Total: 16 hours
