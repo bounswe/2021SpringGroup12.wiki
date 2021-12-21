@@ -9,6 +9,7 @@ Here is what I've done week by week.
 * [Week 7](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-7-23112021---30112021)
 * [Week 8](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-8-30112021---07122021)
 * [Week 9](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-9-07122021---14122021)
+* [Week 10](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-10-14122021---21122021)
 
 
 ## Week #1 (12.10.2021 - 19.10.2021)
@@ -386,3 +387,19 @@ Here is what I've done week by week.
 >   - **Type of Work:** Customer meeting, scenario
 
 > Total: 8 hours
+
+## Week #10 (14.12.2021 - 21.12.2021)
+
+> - 1.
+>   - **Task:** Writing individual report.
+>   - **Date and Time:** 15.12.2021, 19:00 - 00:00
+>   - **Duration:** 5 hours
+>   - **Type of Work:** Report, Milestone
+
+> - 1.
+>   - **Task:** Writing API documentation part of group report.
+>   - **Date and Time:** 16.12.2021, 20:00 - 01:00
+>   - **Duration:** 5 hours
+>   - **Type of Work:** Report, Milestone
+
+> Total: 10 hours
