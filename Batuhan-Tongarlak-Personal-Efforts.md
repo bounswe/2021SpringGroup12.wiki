@@ -399,7 +399,7 @@
 >   - **Type of Work:** Coding
 </details>
 
-## Week #10 (13.12.2021 - 20.11.2021)
+## Week #10 (13.12.2021 - 19.11.2021)
 <details>
   <summary>Click to expand!</summary>
 
@@ -469,7 +469,7 @@
 
 </details>
 
-## Week #11 (21.12.2021 - 28.11.2021)
+## Week #11 (20.12.2021 - 26.11.2021)
 <details>
   <summary>Click to expand!</summary>
 
