@@ -478,4 +478,7 @@
 >   - **Duration:** 2 hours
 >   - **Type of Work:** Meeting
 
-
+> - 1.
+>   - **Task:** Frontend group meeting to generally investigate what we will do and arrange our work
+>   - **Duration:** 1 hour
+>   - **Type of Work:** Meeting
