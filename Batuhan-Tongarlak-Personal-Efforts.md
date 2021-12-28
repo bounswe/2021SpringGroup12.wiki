@@ -399,7 +399,7 @@
 >   - **Type of Work:** Coding
 </details>
 
-## Week #10 (17.11.2021 - 24.11.2021)
+## Week #10 (13.12.2021 - 20.11.2021)
 <details>
   <summary>Click to expand!</summary>
 
@@ -465,4 +465,17 @@
 > - 12.
 >   - **Task:**  Merged with frontend dev manually, because Ömer and I both changed Goal Page and there were TOO MANY :( mixed code fragments that cannot be resolved automatically.
 >   - **Duration:** 1 hour
->   - **Type of Work:** Documenting, Waste of time
+>   - **Type of Work:** Documenting
+
+</details>
+
+## Week #11 (21.12.2021 - 28.11.2021)
+<details>
+  <summary>Click to expand!</summary>
+
+> - 1.
+>   - **Task:** Attending the lab hour group meeting
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Meeting
+
+
