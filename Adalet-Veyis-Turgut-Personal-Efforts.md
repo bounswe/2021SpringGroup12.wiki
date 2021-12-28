@@ -10,6 +10,7 @@ Here is what I've done week by week.
 * [Week 8](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-8-30112021---07122021)
 * [Week 9](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-9-07122021---14122021)
 * [Week 10](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-10-14122021---21122021)
+* [Week 11](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-11-21122021---28122021)
 
 
 ## Week #1 (12.10.2021 - 19.10.2021)
@@ -403,3 +404,49 @@ Here is what I've done week by week.
 >   - **Type of Work:** Report, Milestone
 
 > Total: 10 hours
+
+## Week #11 (21.12.2021 - 28.12.2021)
+
+> - 1.
+>   - **Task:** Attending group meeting at lab session. Took notes and uploaded it to [wiki](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%239-(21.12.2021)).
+>   - **Date and Time:** 21.12.2021, 15:00 - 17:00
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Meeting
+
+> - 2.
+>   - **Task:** Implementing wikidata. [issue #416](https://github.com/bounswe/2021SpringGroup12/issues/416), [pr #419](https://github.com/bounswe/2021SpringGroup12/pull/419)
+>   - **Date and Time:** 24.12.2021, 21:00 - 03:00
+>   - **Duration:** 6 hours
+>   - **Type of Work:** Coding, Wikidata Standart
+
+> - 3.
+>   - **Task:** Implementing search using exact match and tags.[issue #417](https://github.com/bounswe/2021SpringGroup12/issues/417), [pr #419](https://github.com/bounswe/2021SpringGroup12/pull/419)
+>   - **Date and Time:** 25.12.2021, 13 - 15:00
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Coding
+
+> - 4.
+>   - **Task:** Implementing prototype feature for the marketplace.[issue #418](https://github.com/bounswe/2021SpringGroup12/issues/418), [pr #419](https://github.com/bounswe/2021SpringGroup12/pull/419)
+>   - **Date and Time:** 25.12.2021, 20:00 - 00:00, 26.12.2021, 13:00 - 16:00
+>   - **Duration:** 7 hours
+>   - **Type of Work:** Coding
+
+> - 5.
+>   - **Task:** Implementing hidden tags field. This field expands wikidata support logic. Semantic search is expanded from direct relation to sharing similar tags. [commit #a777dfe](https://github.com/bounswe/2021SpringGroup12/pull/419/commits/a777dfe43ec412061b5f3bb0a65770346d72d46f)
+>   - **Date and Time:** 27.12.2021, 13:00 - 14:00
+>   - **Duration:** 1 hours
+>   - **Type of Work:** Coding
+
+> - 6.
+>   - **Task:** Implementing copying a goal from marketplace. [commit #5a0d065](https://github.com/bounswe/2021SpringGroup12/pull/419/commits/5a0d065e17bb8411c2e970df96a99f39e1dd7247)
+>   - **Date and Time:** 27.12.2021, 19:00 - 22:00
+>   - **Duration:** 3 hours
+>   - **Type of Work:** Coding
+
+> - 7.
+>   - **Task:** Writing unittest of search prototypes. [commit #7e4255e](https://github.com/bounswe/2021SpringGroup12/pull/419/commits/7e4255eece5034905fa6a470d53cc99d66a47493)
+>   - **Date and Time:** 27.12.2021, 222:00 - 00:00
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Coding, Unittest
+
+> Total: 23 hours
