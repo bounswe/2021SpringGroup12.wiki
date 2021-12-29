@@ -498,4 +498,10 @@
 >   - **Task:** Removing Deadline feature on goal and sub-goal related pages
 >   - **Issues and Pull Requests:** [issue #426](https://github.com/bounswe/2021SpringGroup12/issues/426) [pull #462](https://github.com/bounswe/2021SpringGroup12/pull/462)
 >   - **Duration:** 1 hour
->   - **Type of Work:** Meeting
+>   - **Type of Work:** Code, Implementation
+
+> - 3.
+>   - **Task:** Working on Showing the responded data on the analytics page
+>   - **Issues and Pull Requests:** [issue #337](https://github.com/bounswe/2021SpringGroup12/issues/337) [pull #461](https://github.com/bounswe/2021SpringGroup12/pull/461)
+>   - **Duration:** 2 hour
+>   - **Type of Work:** Code, Implementation
