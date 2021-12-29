@@ -521,3 +521,9 @@
 >   - **Duration:** 3 hour
 >   - **Links:** https://www.npmjs.com/package/react-tag-input
 >   - **Type of Work:** Coding, Research
+
+
+> - 6.
+>   - **Task:** Adding Tags Bug has encountered. Corresponding issue has opened.
+>   - **Issues and Pull Requests:** [issue #471](https://github.com/bounswe/2021SpringGroup12/issues/471)
+>   - **Type of Work:** Code, Implementation
