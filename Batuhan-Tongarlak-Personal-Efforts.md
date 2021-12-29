@@ -505,3 +505,11 @@
 >   - **Issues and Pull Requests:** [issue #337](https://github.com/bounswe/2021SpringGroup12/issues/337) [pull #461](https://github.com/bounswe/2021SpringGroup12/pull/461)
 >   - **Duration:** 2 hour
 >   - **Type of Work:** Code, Implementation
+
+
+> - 4.
+>   - **Task:** Research about how to input Tags
+>   - **Issues and Pull Requests:** [issue #459](https://github.com/bounswe/2021SpringGroup12/issues/459)
+>   - **Duration:** 1 hour
+>   - **Links:** https://ant.design/components/tag/#header
+>   - **Type of Work:** Coding, Research
