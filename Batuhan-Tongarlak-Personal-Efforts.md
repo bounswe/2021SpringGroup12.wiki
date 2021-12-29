@@ -469,7 +469,7 @@
 
 </details>
 
-## Week #11 (20.12.2021 - 26.11.2021)
+## Week #11 (20.12.2021 - 26.12.2021)
 <details>
   <summary>Click to expand!</summary>
 
@@ -478,7 +478,24 @@
 >   - **Duration:** 2 hours
 >   - **Type of Work:** Meeting
 
-> - 1.
+> - 2.
 >   - **Task:** Frontend group meeting to generally investigate what we will do and arrange our work
+>   - **Duration:** 1 hour
+>   - **Type of Work:** Meeting
+
+</details>
+
+## Week #12 (27.12.2021 - 03.01.2022)
+<details>
+  <summary>Click to expand!</summary>
+
+> - 1.
+>   - **Task:** Attending the lab hour group meeting
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Meeting
+
+> - 2.
+>   - **Task:** Removing Deadline feature on goal and sub-goal related pages
+>   - **Issues and Pull Requests:** [issue #426](https://github.com/bounswe/2021SpringGroup12/issues/426) [pull #462](https://github.com/bounswe/2021SpringGroup12/pull/462)
 >   - **Duration:** 1 hour
 >   - **Type of Work:** Meeting
