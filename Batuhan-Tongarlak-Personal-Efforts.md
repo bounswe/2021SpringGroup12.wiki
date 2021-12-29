@@ -513,3 +513,11 @@
 >   - **Duration:** 1 hour
 >   - **Links:** https://ant.design/components/tag/#header
 >   - **Type of Work:** Coding, Research
+
+
+> - 5.
+>   - **Task:** Implementing the tags (having a little trouble while implemetation)
+>   - **Issues and Pull Requests:** [issue #459](https://github.com/bounswe/2021SpringGroup12/issues/459)
+>   - **Duration:** 3 hour
+>   - **Links:** https://www.npmjs.com/package/react-tag-input
+>   - **Type of Work:** Coding, Research
