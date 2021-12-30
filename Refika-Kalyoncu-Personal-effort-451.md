@@ -225,3 +225,58 @@
 >   - **Date and Time:** 14.12.2021
 >   - **Duration:** 1 hour
 >   - **Type of Work:** Meeting,Customer Meeting
+## Week #10 (15.12.2021 - 22.12.2021)
+
+> - 1.
+>   - **Task:** Customer Meeting
+>   - **Date and Time:** 15.12.2021
+>   - **Duration:** 30 min
+>   - **Type of Work:** Meeting
+
+> - 2.
+>   - **Task:** Preparing Milestone Report 2
+>   - **Date and Time:** 17.12.2021
+>   - **Duration:** 4 hours
+>   - **Type of Work:** Milestone
+
+## Week #11 (23.12.2021 - 30.12.2021)
+
+> - 1.
+>   - **Task:** Attending group meeting 8 at lab session.
+>   - **Date and Time:** 23.12.2021, 15:00 - 17:00
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Meeting
+> - 2.
+>   - **Task:** Preparing Market Place Home Page and making necessary connections, giving feedback to backend about errors
+>   - **Date and Time:** 23.12.2021
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Coding
+> - 3.
+>   - **Task:** Preparing Search page for the market place
+>   - **Date and Time:** 28.12.2021
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Coding
+> - 4.
+>   - **Task:** Meeting with berk about the search page design
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Design Meeting
+> - 5.
+>   - **Task:** Giving feedback about the download count error to backend
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Meeting
+> - 6.
+>   - **Task:** Giving feedback about the publish error to backend
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Meeting
+> - 7.
+>   - **Task:** Reorganizing the goalpage to add publish feature
+>   - **Duration:** 30 mins
+>   - **Type of Work:** coding
+> - 8.
+>   - **Task:** Preparing the protoype detail page and making neccessary connections
+>   - **Duration:** 3 hours
+>   - **Type of Work:** coding
+> - 9.
+>   - **Task:** Preparing a unittest for empty goal arrays
+>   - **Duration:** 1 hour
+>   - **Type of Work:** coding
