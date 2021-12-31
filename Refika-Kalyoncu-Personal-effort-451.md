@@ -280,3 +280,15 @@
 >   - **Task:** Preparing a unittest for empty goal arrays
 >   - **Duration:** 1 hour
 >   - **Type of Work:** coding
+> - 10.
+>   - **Task:** Creating UI page for reset password request and for creating new password 
+>   - **Duration:** 2 hours
+>   - **Type of Work:** coding
+> - 11.
+>   - **Task:** Making necessary connections for reset password feature 
+>   - **Duration:** 1 hour
+>   - **Type of Work:** coding
+> - 12.
+>   - **Task:** Merging all pr requests and handling errors and conflicts about merging
+>   - **Duration:** 1 hour
+>   - **Type of Work:** git
