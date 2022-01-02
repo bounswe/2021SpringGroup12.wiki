@@ -541,7 +541,13 @@
 >   - **Type of Work:** Code, Implementation
 
 > - 9.
->   - **Task:** Adding Complete Button to the entity pages regarding the new backend endpoints.
+>   - **Task:** Study about Adding Complete Button to the entity pages regarding the new backend endpoints.
 >   - **Issues and Pull Requests:** [issue #487](https://github.com/bounswe/2021SpringGroup12/issues/487) 
+>   - **Duration:** 2 hour
+>   - **Type of Work:** Code, Implementation
+
+> - 10.
+>   - **Task:** Fixing the Linking System to according to the new structure and backend endpoints
+>   - **Issues and Pull Requests:** [issue #495](https://github.com/bounswe/2021SpringGroup12/issues/495) 
 >   - **Duration:** 2 hour
 >   - **Type of Work:** Code, Implementation
