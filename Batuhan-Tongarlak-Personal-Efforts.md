@@ -525,5 +525,10 @@
 
 > - 6.
 >   - **Task:** Adding Tags Bug has encountered. Corresponding issue has opened.
->   - **Issues and Pull Requests:** [issue #471](https://github.com/bounswe/2021SpringGroup12/issues/471)
+>   - **Issues and Pull Requests:** [issue #486](https://github.com/bounswe/2021SpringGroup12/issues/486)
+>   - **Type of Work:** Code, Implementation
+
+> - 7.
+>   - **Task:** The display of the Dashboard Analytics values are implemented.
+>   - **Issues and Pull Requests:** [issue #471](https://github.com/bounswe/2021SpringGroup12/issues/471) [pr #461](https://github.com/bounswe/2021SpringGroup12/pull/461)
 >   - **Type of Work:** Code, Implementation
