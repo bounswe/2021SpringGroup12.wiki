@@ -539,3 +539,9 @@
 >   - **Issues and Pull Requests:** [issue #459](https://github.com/bounswe/2021SpringGroup12/issues/471) [pr #459](https://github.com/bounswe/2021SpringGroup12/pull/461)
 >   - **Duration:** 2 hour
 >   - **Type of Work:** Code, Implementation
+
+> - 9.
+>   - **Task:** Adding Complete Button to the entity pages regarding the new backend endpoints.
+>   - **Issues and Pull Requests:** [issue #487](https://github.com/bounswe/2021SpringGroup12/issues/487) 
+>   - **Duration:** 2 hour
+>   - **Type of Work:** Code, Implementation
