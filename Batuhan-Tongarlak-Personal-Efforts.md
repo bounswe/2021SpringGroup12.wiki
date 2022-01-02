@@ -549,5 +549,5 @@
 > - 10.
 >   - **Task:** Fixing the Linking System to according to the new structure and backend endpoints
 >   - **Issues and Pull Requests:** [issue #495](https://github.com/bounswe/2021SpringGroup12/issues/495) 
->   - **Duration:** 2 hour
+>   - **Duration:** 10 hour (yes, it is true. I spent a lot of time because every period we change it.)
 >   - **Type of Work:** Code, Implementation
