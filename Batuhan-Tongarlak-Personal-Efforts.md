@@ -531,4 +531,11 @@
 > - 7.
 >   - **Task:** The display of the Dashboard Analytics values are implemented.
 >   - **Issues and Pull Requests:** [issue #471](https://github.com/bounswe/2021SpringGroup12/issues/471) [pr #461](https://github.com/bounswe/2021SpringGroup12/pull/461)
+>   - **Duration:** 2 hour
+>   - **Type of Work:** Code, Implementation
+
+> - 8.
+>   - **Task:** The Tagging system has implemented. Unless there is a bug in the group goal tag feature. The backend team has informed about it, the update on backend is waiting. Corresponding pr will be opened after checking the add tag feature on goals, group-goals and sub-goals.
+>   - **Issues and Pull Requests:** [issue #459](https://github.com/bounswe/2021SpringGroup12/issues/471) [pr #459](https://github.com/bounswe/2021SpringGroup12/pull/461)
+>   - **Duration:** 2 hour
 >   - **Type of Work:** Code, Implementation
