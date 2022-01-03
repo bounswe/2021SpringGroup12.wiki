@@ -496,7 +496,7 @@
 
 > - 2.
 >   - **Task:** Removing Deadline feature on goal and sub-goal related pages
->   - **Issues and Pull Requests:** [issue #426](https://github.com/bounswe/2021SpringGroup12/issues/426) [pull #462](https://github.com/bounswe/2021SpringGroup12/pull/462)
+>   - **Issues and Pull Requests:** [issue #426](https://github.com/bounswe/2021SpringGroup12/issues/426) [pull #462](https://github.com/bounswe/2021SpringGroup12/pull/462) 
 >   - **Duration:** 1 hour
 >   - **Type of Work:** Code, Implementation
 
@@ -598,3 +598,9 @@
 >   - **Task:** Opened bug issue for frontend team about displaying group goals
 >   - **Issues and Pull Requests:** [issue #518](https://github.com/bounswe/2021SpringGroup12/issues/518) 
 >   - **Type of Work:** Code, Implementation
+
+> - 19.
+>   - **Task:** Entity structure and the most of the sub-goal structure is fixed. Reviews and regulations are needed.
+>   - **Issues and Pull Requests:** [issue #460](https://github.com/bounswe/2021SpringGroup12/issues/460#issuecomment-1004322929) 
+>   - **Type of Work:** Code, Implementation
+
