@@ -567,7 +567,10 @@
 > - 13.
 >   - **Task:** Continue on dealing with the tags 
 >   - **Issues and Pull Requests:** [issue #459](https://github.com/bounswe/2021SpringGroup12/issues/459)
->   - **Duration:** half an hour
+>   - **Duration:** 1 hour
 >   - **Type of Work:** Code, Implementation
 
-
+> - 14.
+>   - **Task:** A little bug on removing endpoint has encountered, backend team has verbally informed and it is fixed instantly.
+>   - **Issues and Pull Requests:** [issue #459](https://github.com/bounswe/2021SpringGroup12/issues/459)
+>   - **Type of Work:** Code, Implementation
