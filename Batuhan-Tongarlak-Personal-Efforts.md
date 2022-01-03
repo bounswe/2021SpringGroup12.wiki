@@ -557,3 +557,10 @@
 >   - **Issues and Pull Requests:** [issue #510](https://github.com/bounswe/2021SpringGroup12/issues/510) 
 >   - **Duration:** 1 hour
 >   - **Type of Work:** Code, Implementation
+
+> - 12.
+>   - **Task:** Dealing with an authorization bug which is coming from the earlier versions.
+>   - **Issues and Pull Requests:**
+>   - **Duration:** 1 hour
+>   - **Type of Work:** Code, Implementation
+
