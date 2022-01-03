@@ -604,3 +604,14 @@
 >   - **Issues and Pull Requests:** [issue #460](https://github.com/bounswe/2021SpringGroup12/issues/460#issuecomment-1004322929) 
 >   - **Type of Work:** Code, Implementation
 
+</details>
+
+## Week #13 (04.12.2021 - 11.01.2022)
+<details>
+  <summary>Click to expand!</summary>
+
+> - 1.
+>   - **Task:** Starting the implementation of the Feed Page
+>   - **Issues and Pull Requests:** [issue #524](https://github.com/bounswe/2021SpringGroup12/issues/524) 
+>   - **Duration:** 1 hour 
+>   - **Type of Work:** Code, Implementation
