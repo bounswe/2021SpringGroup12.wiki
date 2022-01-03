@@ -234,7 +234,7 @@
 >   - **Type of Work:** Meeting
 
 > - 2.
->   - **Task:** Preparing Milestone Report 2
+>   - **Task:** Preparing Milestone Report 2 [M2](https://github.com/bounswe/2021SpringGroup12/blob/master/deliverables/CM2-Group12.pdf)
 >   - **Date and Time:** 17.12.2021
 >   - **Duration:** 4 hours
 >   - **Type of Work:** Milestone
@@ -247,17 +247,17 @@
 >   - **Duration:** 2 hours
 >   - **Type of Work:** Meeting
 > - 2.
->   - **Task:** Preparing Market Place Home Page and making necessary connections, giving feedback to backend about errors
+>   - **Task:** Preparing Market Place Home Page and making necessary connections, which can be seen in following pr: [pr #432](https://github.com/bounswe/2021SpringGroup12/pull/432) and giving feedback to backend about errors
 >   - **Date and Time:** 23.12.2021
 >   - **Duration:** 2 hours
 >   - **Type of Work:** Coding
 > - 3.
->   - **Task:** Preparing Search page for the market place
+>   - **Task:** Preparing Search page for the market place which can be seen in following pr: [pr #432](https://github.com/bounswe/2021SpringGroup12/pull/432)
 >   - **Date and Time:** 28.12.2021
 >   - **Duration:** 2 hours
 >   - **Type of Work:** Coding
 > - 4.
->   - **Task:** Meeting with berk about the search page design
+>   - **Task:** Meeting with berk about the search page design, the meeting notes of the meeting can be seen in:[meeting](<https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-Android-%23(28.12.2021)>)
 >   - **Duration:** 2 hours
 >   - **Type of Work:** Design Meeting
 > - 5.
@@ -265,30 +265,30 @@
 >   - **Duration:** 30 mins
 >   - **Type of Work:** Meeting
 > - 6.
->   - **Task:** Giving feedback about the publish error to backend
+>   - **Task:** Giving feedback about the publish error to backend which can be seen in following issue: [issue #437](https://github.com/bounswe/2021SpringGroup12/issues/437)
 >   - **Duration:** 30 mins
 >   - **Type of Work:** Meeting
 > - 7.
->   - **Task:** Reorganizing the goalpage to add publish feature
+>   - **Task:** Reorganizing the goalpage to add publish feature which can be seen in following pr: [pr #432](https://github.com/bounswe/2021SpringGroup12/pull/432)
 >   - **Duration:** 30 mins
 >   - **Type of Work:** coding
 > - 8.
->   - **Task:** Preparing the protoype detail page and making neccessary connections
+>   - **Task:** Preparing the protoype detail page and making neccessary connections which can be seen in following commit: https://github.com/bounswe/2021SpringGroup12/pull/432/commits/837ec4ebece5e744d7b21d86c9e1ddededbfa9e1
 >   - **Duration:** 3 hours
 >   - **Type of Work:** coding
 > - 9.
->   - **Task:** Preparing a unittest for empty goal arrays
+>   - **Task:** Preparing a unittest for empty goal detail arrays and using them in Analytics page to check if any of the analytics is empty or not [pr #474](https://github.com/bounswe/2021SpringGroup12/pull/474)
 >   - **Duration:** 1 hour
 >   - **Type of Work:** coding
 > - 10.
->   - **Task:** Creating UI page for reset password request and for creating new password 
+>   - **Task:** Creating UI page for reset password request and for creating new password which can be seen in following commit: https://github.com/bounswe/2021SpringGroup12/pull/479/commits
 >   - **Duration:** 2 hours
 >   - **Type of Work:** coding
 > - 11.
->   - **Task:** Making necessary connections for reset password feature 
+>   - **Task:** Making necessary connections for reset password feature which can be seen in following commit: https://github.com/bounswe/2021SpringGroup12/pull/479/commits
 >   - **Duration:** 1 hour
 >   - **Type of Work:** coding
 > - 12.
->   - **Task:** Merging all pr requests and handling errors and conflicts about merging
->   - **Duration:** 1 hour
+>   - **Task:** Merging all pr requests and handlng errors and conflicts about merging, since I send the pr to master and accidentally merged it I had to fixed it.[pr #479](https://github.com/bounswe/2021SpringGroup12/pull/479) is the last pr I merged ,[pr #477](https://github.com/bounswe/2021SpringGroup12/pull/477) is the pr I merged to master and [pr #478](https://github.com/bounswe/2021SpringGroup12/pull/478) is the pr where I revert the merge to master
+>   - **Duration:** 2 hours
 >   - **Type of Work:** git
