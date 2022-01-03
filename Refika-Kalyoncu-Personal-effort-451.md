@@ -292,3 +292,26 @@
 >   - **Task:** Merging all pr requests and handlng errors and conflicts about merging, since I send the pr to master and accidentally merged it I had to fixed it.[pr #479](https://github.com/bounswe/2021SpringGroup12/pull/479) is the last pr I merged ,[pr #477](https://github.com/bounswe/2021SpringGroup12/pull/477) is the pr I merged to master and [pr #478](https://github.com/bounswe/2021SpringGroup12/pull/478) is the pr where I revert the merge to master
 >   - **Duration:** 2 hours
 >   - **Type of Work:** git
+
+## Week #11 (31.12.2021 - 6.12.2021)
+
+> - 1.
+>   - **Task:** With respect to changes in backnd,Adding name and surname fields to sign-in and log-in pages. The sorresponding issue is:[issue #491](https://github.com/bounswe/2021SpringGroup12/issues/491) and the corresponding pr is:[pr#505](https://github.com/bounswe/2021SpringGroup12/pull/505)
+>   - **Duration:** 1 hour
+>   - **Type of Work:** Coding
+> - 2.
+>   - **Task:** Creating pr request for the republish, publish and unpublish feature in following pr:[pr #508](https://github.com/bounswe/2021SpringGroup12/pull/508)
+>   - **Duration:** 1 hour
+>   - **Type of Work:** Git
+> - 3.
+>   - **Task:** The database is reset so there is no more download count error so I rearranged the code so that the number of downloads of each public goal can be seen in the following pr: [pr#506](https://github.com/bounswe/2021SpringGroup12/pull/506)
+>   - **Duration:** 1 hour
+>   - **Type of Work:** Coding
+> - 4.
+>   - **Task:** Since I couldnt find the right version of prototype view I had to reimplement it in following pr:[pr #511](https://github.com/bounswe/2021SpringGroup12/pull/511)
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Coding
+> - 5.
+>   - **Task:** one of my pr's had so many conflicts so I had to merge it which can be seen in following commit: [commit](https://github.com/bounswe/2021SpringGroup12/pull/506/commits/ebafb1213486ac253b76f06de1905a3dd9bee3f1)
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Coding
