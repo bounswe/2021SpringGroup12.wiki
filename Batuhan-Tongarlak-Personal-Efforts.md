@@ -551,3 +551,9 @@
 >   - **Issues and Pull Requests:** [issue #495](https://github.com/bounswe/2021SpringGroup12/issues/495) 
 >   - **Duration:** 10 hour (yes, it is true. I spent a lot of time because every period we change it, and it is too exhausting)
 >   - **Type of Work:** Code, Implementation
+
+> - 11.
+>   - **Task:** Meeting with Berat to arrange and share the works, opened issue for 
+>   - **Issues and Pull Requests:** [issue #510](https://github.com/bounswe/2021SpringGroup12/issues/510) 
+>   - **Duration:** 1 hour
+>   - **Type of Work:** Code, Implementation
