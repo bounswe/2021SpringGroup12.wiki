@@ -560,7 +560,14 @@
 
 > - 12.
 >   - **Task:** Dealing with an authorization bug which is coming from the earlier versions. Veyis is informed and fixed in a very short period. No need an issue :)
->   - **Issues and Pull Requests:**
 >   - **Duration:** half an hour
 >   - **Type of Work:** Code, Implementation
+
+
+> - 13.
+>   - **Task:** Continue on dealing with the tags 
+>   - **Issues and Pull Requests:** [issue #459](https://github.com/bounswe/2021SpringGroup12/issues/471)
+>   - **Duration:** half an hour
+>   - **Type of Work:** Code, Implementation
+
 
