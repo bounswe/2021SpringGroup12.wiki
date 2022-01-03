@@ -99,6 +99,11 @@
 * [Class Diagram](https://github.com/bounswe/2021SpringGroup12/wiki/Class-Diagram)
 * [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup12/wiki/Sequence-Diagrams)
 
+## Terms of User & Privacy Policy
+* [Terms of Use](https://github.com/bounswe/2021SpringGroup12/wiki/Terms-of-use)
+* [Privacy Policy](https://github.com/bounswe/2021SpringGroup12/wiki/Privacy-Policy)
+
+
 # Milestone Reports (CMPE352)
 * [Milestone 1](https://github.com/bounswe/2021SpringGroup12/blob/master/deliverables/M1-Group12.pdf)
 * [Milestone 2](https://github.com/bounswe/2021SpringGroup12/blob/master/deliverables/M2_Report_Group12.pdf)
