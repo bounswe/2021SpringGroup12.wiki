@@ -586,11 +586,9 @@
 > - 16.
 >   - **Task:** Opened bug issue for Burakcan to create "Tag" feilds on Groupgoals
 >   - **Issues and Pull Requests:** [issue #512](https://github.com/bounswe/2021SpringGroup12/issues/512) 
->   - **Duration:** 2 hour 
 >   - **Type of Work:** Code, Implementation
 
 > - 17.
 >   - **Task:** Opened bug issue for Burakcan to get all subgoals of a goal
 >   - **Issues and Pull Requests:** [issue #513](https://github.com/bounswe/2021SpringGroup12/issues/513) 
->   - **Duration:** 2 hour 
 >   - **Type of Work:** Code, Implementation
