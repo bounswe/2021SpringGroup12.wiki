@@ -615,3 +615,9 @@
 >   - **Issues and Pull Requests:** [issue #524](https://github.com/bounswe/2021SpringGroup12/issues/524) 
 >   - **Duration:** 1 hour 
 >   - **Type of Work:** Code, Implementation
+
+> - 2.
+>   - **Task:** Opened Issue for Berat for Search Implementation
+>   - **Issues and Pull Requests:** [issue #519](https://github.com/bounswe/2021SpringGroup12/issues/519) 
+>   - **Type of Work:** Code, Implementation
+
