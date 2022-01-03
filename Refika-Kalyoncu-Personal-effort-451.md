@@ -315,3 +315,15 @@
 >   - **Task:** one of my pr's had so many conflicts so I had to merge it which can be seen in following commit: [commit](https://github.com/bounswe/2021SpringGroup12/pull/506/commits/ebafb1213486ac253b76f06de1905a3dd9bee3f1)
 >   - **Duration:** 2 hours
 >   - **Type of Work:** Coding
+> - 6.
+>   - **Task:** Reviewed ihsan's Pr's which are: [pr #509](https://github.com/bounswe/2021SpringGroup12/pull/509) and [pr #467](https://github.com/bounswe/2021SpringGroup12/pull/467)
+>   - **Duration:** 1 hour
+>   - **Type of Work:** Review
+> - 7.
+>   - **Task:** Solved conflicts of my pull requests with berk and merged together in a meeting:[pr 1](https://github.com/bounswe/2021SpringGroup12/pull/511),[pr 2](https://github.com/bounswe/2021SpringGroup12/pull/506) and [pr 3](https://github.com/bounswe/2021SpringGroup12/pull/505)
+>   - **Duration:** 1 hour
+>   - **Type of Work:** Git
+> - 8.
+>   - **Task:** Reviewed Berk's PR [pr #531](https://github.com/bounswe/2021SpringGroup12/pull/531)
+>   - **Duration:** 30 min
+>   - **Type of Work:** Review
