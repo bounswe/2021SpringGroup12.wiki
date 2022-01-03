@@ -566,7 +566,7 @@
 
 > - 13.
 >   - **Task:** Continue on dealing with the tags 
->   - **Issues and Pull Requests:** [issue #459](https://github.com/bounswe/2021SpringGroup12/issues/459)
+>   - **Issues and Pull Requests:** [issue #459](https://github.com/bounswe/2021SpringGroup12/issues/459) [pr #517](https://github.com/bounswe/2021SpringGroup12/pull/517)
 >   - **Duration:** 1 hour
 >   - **Type of Work:** Code, Implementation
 
