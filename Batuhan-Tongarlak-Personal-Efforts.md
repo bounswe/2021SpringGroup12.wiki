@@ -576,7 +576,7 @@
 >   - **Type of Work:** Code, Implementation
 
 
-> - 14.
+> - 15.
 >   - **Task:** Work on the bug that "already linked entities should not be displayed on the linkin window"
 >   - **Issues and Pull Requests:** [issue #495](https://github.com/bounswe/2021SpringGroup12/issues/495) [issue #391](https://github.com/bounswe/2021SpringGroup12/issues/391)
 >   - **Duration:** 1 hour 
