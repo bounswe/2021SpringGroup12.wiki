@@ -592,3 +592,9 @@
 >   - **Task:** Opened bug issue for Burakcan to get all subgoals of a goal
 >   - **Issues and Pull Requests:** [issue #513](https://github.com/bounswe/2021SpringGroup12/issues/513) 
 >   - **Type of Work:** Code, Implementation
+
+
+> - 18.
+>   - **Task:** Opened bug issue for frontend team about displaying group goals
+>   - **Issues and Pull Requests:** [issue #518](https://github.com/bounswe/2021SpringGroup12/issues/518) 
+>   - **Type of Work:** Code, Implementation
