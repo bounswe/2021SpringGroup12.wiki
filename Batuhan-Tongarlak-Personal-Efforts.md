@@ -639,3 +639,9 @@
 >   - **Issues and Pull Requests:** [pull #549](https://github.com/bounswe/2021SpringGroup12/pull/549)
 >   - **Duration:** 1 hour 
 >   - **Type of Work:** Code, Implementation
+
+
+> - 5.
+>   - **Task:** Meeting for Final Milestone presentation 
+>   - **Duration:** 2 hour 
+>   - **Type of Work:** Meeting
