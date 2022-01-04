@@ -626,3 +626,10 @@
 >   - **Issues and Pull Requests:** [issue #524](https://github.com/bounswe/2021SpringGroup12/issues/524) [pr #534](https://github.com/bounswe/2021SpringGroup12/pull/534)
 >   - **Duration:** 3 hour 
 >   - **Type of Work:** Code, Implementation
+
+
+> - 4.
+>   - **Task:** The unit tests
+>   - **Issues and Pull Requests:** [issue #527](https://github.com/bounswe/2021SpringGroup12/issues/527)
+>   - **Duration:** 2 hour 
+>   - **Type of Work:** Code, Implementation
