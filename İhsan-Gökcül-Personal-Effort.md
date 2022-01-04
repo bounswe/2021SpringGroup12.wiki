@@ -275,7 +275,7 @@
 >   - **Task:** Continue implementing User search for android. [issue #453](https://github.com/bounswe/2021SpringGroup12/issues/453)
 >   - **Date and Time:** 29.12.2021
 >   - **Duration:** 2 hours
->   - **Type of Work:** Coding, Wikidata Standart
+>   - **Type of Work:** Coding
 
 > - 4.
 >   - **Task:** Solved user search showloading bug android. [issue #480](https://github.com/bounswe/2021SpringGroup12/issues/480)
@@ -290,39 +290,45 @@
 >   - **Type of Work:** Coding
 
 > - 6.
+>   - **Task:** Reported bugs to backend. [issue #483](https://github.com/bounswe/2021SpringGroup12/issues/483)
+>   - **Date and Time:** 01.12.2021
+>   - **Duration:** 30 minutes
+>   - **Type of Work:** Reporting
+
+> - 7.
 >   - **Task:** Implemented User follow feature for android. [issue #481](https://github.com/bounswe/2021SpringGroup12/issues/481)
 >   - **Date and Time:** 02.12.2021
 >   - **Duration:** 1 hours
 >   - **Type of Work:** Coding
 
-> - 7.
+> - 8.
 >   - **Task:** Implemented User unfollow feature for android. [issue #482](https://github.com/bounswe/2021SpringGroup12/issues/482)
 >   - **Date and Time:** 02.12.2021
 >   - **Duration:** 1 hours
 >   - **Type of Work:** Coding
 
-> - 8.
+> - 9.
 >   - **Task:** Implemented Unittests for my parts. [issue #499](https://github.com/bounswe/2021SpringGroup12/issues/499)
 >   - **Date and Time:** 02.12.2021
 >   - **Duration:** 1 hours
 >   - **Type of Work:** Coding
 
-> - 9.
+> - 10.
 >   - **Task:** Implemented User profile page for android. [issue #454](https://github.com/bounswe/2021SpringGroup12/issues/454)
 >   - **Date and Time:** 02.12.2021
 >   - **Duration:** 6 hours
 >   - **Type of Work:** Coding
 
-> - 10.
+> - 11.
 >   - **Task:** Implemented Feed page for android app. [issue #500](https://github.com/bounswe/2021SpringGroup12/issues/500)
 >   - **Date and Time:** 02.12.2021
 >   - **Duration:** 8 hours
 >   - **Type of Work:** Coding
 
-> - 11.
+> - 12.
 >   - **Task:** Meeting with Berk and Refika.
 >   - **Date and Time:** 03.01.2021
 >   - **Duration:** 4 hours
 >   - **Type of Work:** Meeting
 
-> Total: 27.5 hours
+> Total: 28 hours
