@@ -633,3 +633,9 @@
 >   - **Issues and Pull Requests:** [issue #527](https://github.com/bounswe/2021SpringGroup12/issues/527)
 >   - **Duration:** 2 hour 
 >   - **Type of Work:** Code, Implementation
+
+> - 5.
+>   - **Task:** Completion of "Complete button" on entities
+>   - **Issues and Pull Requests:** [pull #549](https://github.com/bounswe/2021SpringGroup12/pull/549)
+>   - **Duration:** 1 hour 
+>   - **Type of Work:** Code, Implementation
