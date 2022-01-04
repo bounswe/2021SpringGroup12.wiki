@@ -641,7 +641,7 @@
 >   - **Type of Work:** Code, Implementation
 
 
-> - 5.
+> - 6.
 >   - **Task:** Meeting for Final Milestone presentation 
 >   - **Duration:** 2 hour 
 >   - **Type of Work:** Meeting
