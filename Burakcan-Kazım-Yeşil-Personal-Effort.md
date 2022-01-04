@@ -117,3 +117,123 @@
 >   - **Date:** 18.00 - 20.00 27.11, 20.00 - 24.00 28.11, 12.00-13.00 29.11 [#325](https://github.com/bounswe/2021SpringGroup12/pull/325)[#324](https://github.com/bounswe/2021SpringGroup12/issues/324)
 >   - **Time:** 7 hr
 >   - **Type of Work:** Coding (Backend)
+
+
+# Week #9 (07.12.2021 - 14.12.2021)
+> - 1.
+>   - **Task:** Fixing bug [#385](https://github.com/bounswe/2021SpringGroup12/issues/385)
+>   - **Time:** 1 hr
+>   - **Issues/PRs:** [#386](https://github.com/bounswe/2021SpringGroup12/pull/386)
+>   - **Type of Work:** Coding / Fix (Backend)
+
+> - 2.
+>   - **Task:** Writing dockerfile for frontend
+>   - **Time:** 1 hr
+>   - **Issues/PRs:** [#248](https://github.com/bounswe/2021SpringGroup12/issues/248) [#406]https://github.com/bounswe/2021SpringGroup12/pull/406
+>   - **Type of Work:** Deployment Frontend
+
+> - 3.
+>   - **Task:** Building and deploying frontend
+>   - **Time:** 2 hr
+>   - **Issues/PRs:** None
+>   - **Type of Work:** Deployment Frontend
+
+> - 4.
+>   - **Task:** Last minute bug fixes and deployment problems for customer meeting
+>   - **Time:** 2 hr
+>   - **Issues/PRs:** None
+>   - **Type of Work:** Deployment Frontend/Bugfixes
+
+> - 5.
+>   - **Task:** Creating customer meeting scenario
+>   - **Time:** 1 hours
+>   - **Issues/PRs:** None
+>   - **Type of Work:** Customer meeting, scenario
+
+> - 6.
+>   - **Task:** Customer Meeting
+>   - **Time:** 1 hours
+>   - **Issues/PRs:** None
+>   - **Type of Work:** Customer meeting
+
+# Week #9 (14.12.2021 - 21.12.2021)
+> - 1.
+>   - **Task:** Writing individual report.
+>   - **Time:** 4 hours
+>   - **Type of Work:** Milestone
+
+> - 2.
+>   - **Task:** Writing API documentation part of group report.
+>   - **Time:** 4 hours
+>   - **Type of Work:** Milestone
+
+
+# Week #11 (29.12.2021 - 04.01.2022)
+> - 1.
+>   - **Task:** Implementing new logic for entity linking
+>   - **Time:** 6 hours
+>   - **Issues/PRs:** [#457](https://github.com/bounswe/2021SpringGroup12/issues/457) [#458](https://github.com/bounswe/2021SpringGroup12/pull/458)
+>   - **Type of Work:** Coding Backend
+
+> - 2.
+>   - **Task:** User follow and unfollow
+>   - **Time:** 3 hours
+>   - **Issues/PRs:** [#475](https://github.com/bounswe/2021SpringGroup12/issues/475) [#476](https://github.com/bounswe/2021SpringGroup12/pull/476)
+>   - **Type of Work:** Coding Backend
+
+> - 3.
+>   - **Task:** Fixing bug [#483](https://github.com/bounswe/2021SpringGroup12/issues/483)
+>   - **Time:** 2 hours
+>   - **Issues/PRs:** [#485](https://github.com/bounswe/2021SpringGroup12/pull/485)
+>   - **Type of Work:** Coding Backend Bugfix
+
+
+> - 4.
+>   - **Task:** Writing Unittests for Group Goal Service and making code more test friendly
+>   - **Time:** 6 hours
+>   - **Issues/PRs:** [#498](https://github.com/bounswe/2021SpringGroup12/issues/498) [#501](https://github.com/bounswe/2021SpringGroup12/pull/501)
+>   - **Type of Work:** Coding Backend/Unittest
+
+
+> - 5.
+>   - **Task:** Fixing bug [#512](https://github.com/bounswe/2021SpringGroup12/issues/512) and implementing tag feature for group goal
+>   - **Time:** 2 hours
+>   - **Issues/PRs:** [#521](https://github.com/bounswe/2021SpringGroup12/pull/521)
+>   - **Type of Work:** Coding Backend/Bugfix
+
+
+> - 6.
+>   - **Task:** Unittests for Entities and fixing old tests
+>   - **Time:** 4 hours
+>   - **Issues/PRs:** [#502](https://github.com/bounswe/2021SpringGroup12/issues/502) [#503](https://github.com/bounswe/2021SpringGroup12/pull/503)
+>   - **Type of Work:** Coding Backend/Unittest
+
+> - 7.
+>   - **Task:** Implementing feature from issue [#513](https://github.com/bounswe/2021SpringGroup12/issues/513)
+>   - **Time:** 2 hours
+>   - **Issues/PRs:** [#516](https://github.com/bounswe/2021SpringGroup12/pull/516)
+>   - **Type of Work:** Coding Backend
+
+> - 8.
+>   - **Task:** Implementing entiti-goal linking for issue [#523](https://github.com/bounswe/2021SpringGroup12/issues/523)
+>   - **Time:** 4 hours
+>   - **Issues/PRs:** [#525](https://github.com/bounswe/2021SpringGroup12/pull/525)
+>   - **Type of Work:** Coding Backend
+
+> - 9.
+>   - **Task:** Fixing the bug in [#525](https://github.com/bounswe/2021SpringGroup12/issues/525)
+>   - **Time:** 1 hours
+>   - **Issues/PRs:** [#525](https://github.com/bounswe/2021SpringGroup12/pull/525)
+>   - **Type of Work:** Coding Backend/Bugfixing
+
+> - 10.
+>   - **Task:** Building and deploying the frontend server 
+>   - **Time:** 1 hours
+>   - **Issues/PRs:** None
+>   - **Type of Work:** Deployment
+
+> - 11.
+>   - **Task:** Server maintenance and log checking for the Amazon EC2 instance we use. 
+>   - **Time:** 2 hours
+>   - **Issues/PRs:** None
+>   - **Type of Work:** Maintenance
