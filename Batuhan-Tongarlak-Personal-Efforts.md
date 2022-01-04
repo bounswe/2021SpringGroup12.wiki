@@ -611,7 +611,7 @@
   <summary>Click to expand!</summary>
 
 > - 1.
->   - **Task:** Starting the implementation of the Feed Page
+>   - **Task:** Starting and gathering information about the implementation of the Feed Page
 >   - **Issues and Pull Requests:** [issue #524](https://github.com/bounswe/2021SpringGroup12/issues/524) 
 >   - **Duration:** 1 hour 
 >   - **Type of Work:** Code, Implementation
@@ -621,3 +621,8 @@
 >   - **Issues and Pull Requests:** [issue #519](https://github.com/bounswe/2021SpringGroup12/issues/519) 
 >   - **Type of Work:** Code, Implementation
 
+> - 3.
+>   - **Task:** The implementation of the Feed Page
+>   - **Issues and Pull Requests:** [issue #524](https://github.com/bounswe/2021SpringGroup12/issues/524) [pr #534](https://github.com/bounswe/2021SpringGroup12/pull/534)
+>   - **Duration:** 3 hour 
+>   - **Type of Work:** Code, Implementation
