@@ -11,6 +11,7 @@ Here is what I've done week by week.
 * [Week 9](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-9-07122021---14122021)
 * [Week 10](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-10-14122021---21122021)
 * [Week 11](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-11-21122021---28122021)
+* [Week 12](https://github.com/bounswe/2021SpringGroup12/wiki/Adalet-Veyis-Turgut-Personal-Efforts#week-12-28122021---04012021)
 
 
 ## Week #1 (12.10.2021 - 19.10.2021)
@@ -450,3 +451,115 @@ Here is what I've done week by week.
 >   - **Type of Work:** Coding, Unittest
 
 > Total: 23 hours
+
+## Week #12 (28.12.2021 - 04.01.2022)
+
+> - 1.
+>   - **Task:** Attending group meeting at lab session.
+>   - **Date and Time:** 28.12.2021, 15:00 - 17:00
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Meeting
+
+> - 2.
+>   - **Task:** Researched activity stream 2.0, looked at other groups' repos to understand how they integrated it. Noted activity types, actor types, origin schemas. Planned how I can implement this. [issue #442](https://github.com/bounswe/2021SpringGroup12/issues/442)
+>   - **Date and Time:** 29.12.2021, 21:00 - 00:00
+>   - **Duration:** 3 hours
+>   - **Type of Work:** Research
+
+> - 3.
+>   - **Task:** Implemented unpublish-republish goal features. [issue #437](https://github.com/bounswe/2021SpringGroup12/issues/437), [pr #466](https://github.com/bounswe/2021SpringGroup12/pull/466)
+>   - **Date and Time:** 30.12.2021, 20:00 - 21:00
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Coding
+
+> - 4.
+>   - **Task:** Fixed add tag bug. [issue #471](https://github.com/bounswe/2021SpringGroup12/issues/471),[pr #472](https://github.com/bounswe/2021SpringGroup12/pull/472)
+>   - **Date and Time:** 30.12.2021, 21:00 - 21:30
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Coding
+
+> - 5.
+>   - **Task:** Modified search goals endpoint. [issue #443](https://github.com/bounswe/2021SpringGroup12/issues/443), [pr #472](https://github.com/bounswe/2021SpringGroup12/pull/472)
+>   - **Date and Time:** 30.12.2021, 22:00 - 22:30
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Coding
+
+> - 6.
+>   - **Task:** Flattened the subgoals-entities of a prototype when GET called. [issue #441](https://github.com/bounswe/2021SpringGroup12/issues/441), [pr #472](https://github.com/bounswe/2021SpringGroup12/pull/472)
+>   - **Date and Time:** 30.12.2021, 22:30 - 23:00
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Coding
+
+> - 7.
+>   - **Task:** Integrated activity stream standart to the system. [issue #442](https://github.com/bounswe/2021SpringGroup12/issues/442), [pr #473](https://github.com/bounswe/2021SpringGroup12/pull/473)
+>   - **Date and Time:** 30.12.2021, 23:00 - 00:00, 31.12.2021, 10:00 - 13:00
+>   - **Duration:** 4 hours
+>   - **Type of Work:** Coding
+
+> - 8.
+>   - **Task:** Went over through requirements to identify missing points. Pointed out the requirements we did not implement and notified teammates.
+>   - **Date and Time:** 02.12.2021, 10:30 - 11:00
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Wiki, Review, Requirements
+
+> - 9.
+>   - **Task:** Added name-surname fields according to the requirements. [issue #489](https://github.com/bounswe/2021SpringGroup12/issues/489) [pr #496](https://github.com/bounswe/2021SpringGroup12/pull/496)
+>   - **Date and Time:** 03.12.2021, 12:30 - 12:40
+>   - **Duration:** 10 mins
+>   - **Type of Work:** Coding
+
+> - 10.
+>   - **Task:** Revised search system so that it supports popular goals since it was specified in the requirements. [issue #490](https://github.com/bounswe/2021SpringGroup12/issues/490), [pr #496](https://github.com/bounswe/2021SpringGroup12/pull/496)
+>   - **Date and Time:** 03.12.2021, 12:40 - 13:00
+>   - **Duration:** 20 mins
+>   - **Type of Work:** Coding
+
+> - 11.
+>   - **Task:** Configured security settings before final version. [pr #497](https://github.com/bounswe/2021SpringGroup12/pull/497)
+>   - **Date and Time:** 03.12.2021, 13:00 - 13:10
+>   - **Duration:** 10 mins
+>   - **Type of Work:** Coding
+
+> - 12.
+>   - **Task:** Added the activities of the following users to the feed. [pr #497](https://github.com/bounswe/2021SpringGroup12/pull/497)
+>   - **Date and Time:** 03.12.2021, 13:10 - 13:30
+>   - **Duration:** 20 mins
+>   - **Type of Work:** Coding, Security
+
+> - 13.
+>   - **Task:** Created [Terms of Use](https://github.com/bounswe/2021SpringGroup12/wiki/Terms-of-use) and [Privacy Policy](https://github.com/bounswe/2021SpringGroup12/wiki/Privacy-Policy) and added to wiki page. [issue #504](https://github.com/bounswe/2021SpringGroup12/issues/504)
+>   - **Date and Time:** 03.12.2021, 14:00 - 15:00
+>   - **Duration:** 1 hour
+>   - **Type of Work:** Privacy concerns, non-functional requirements
+
+> - 14.
+>   - **Task:** Fixed previous unittest since they were broken after we add new dependencies. Also written unittests of activity stream. [pr #507](https://github.com/bounswe/2021SpringGroup12/pull/507)
+>   - **Date and Time:** 03.12.2021, 15:00 - 18:00
+>   - **Duration:** 3 hours
+>   - **Type of Work:** Coding, Unittest
+
+> - 15.
+>   - **Task:** Reviewed Burakcan's pull requests. [#pr 458](https://github.com/bounswe/2021SpringGroup12/pull/458), [#pr 476](https://github.com/bounswe/2021SpringGroup12/pull/476), [#pr 483](https://github.com/bounswe/2021SpringGroup12/pull/483), [#pr 501](https://github.com/bounswe/2021SpringGroup12/pull/501), [#pr 503](https://github.com/bounswe/2021SpringGroup12/pull/503), [#pr 521](https://github.com/bounswe/2021SpringGroup12/pull/521), [#pr 525](https://github.com/bounswe/2021SpringGroup12/pull/525)
+>   - **Duration:** 3 hours
+>   - **Type of Work:** Code review
+
+> - 16.
+>   - **Task:** Several hotfixes in the demo morning, merging everything to master and tagging.
+>   - **Date and Time:** 04.12.2021, 10:00 - 12:50
+>   - **Duration:** 3 hours
+>   - **Type of Work:** Coding
+
+> - 17.
+>   - **Task:** Creating data for the scenario.
+>   - **Date and Time:** 04.12.2021, 14:00 - 15:00
+>   - **Duration:** 1 hours
+>   - **Type of Work:** Presentation
+
+
+> Total: 25 hours
+
+*I'll miss writing these lines...*
+
+https://www.youtube.com/watch?v=X_DVS_303kQ
+
+***FIN***
