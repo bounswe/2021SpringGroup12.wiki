@@ -78,6 +78,10 @@
 
 ## Milestone Reports (CMPE451)
 * [Milestone 1](https://github.com/bounswe/2021SpringGroup12/blob/master/deliverables/CM1-Group12.pdf)
+* [Milestone 1](https://github.com/bounswe/2021SpringGroup12/blob/master/deliverables/CM2-Group12.pdf)
+
+## Documentation
+* [API Documentation](https://github.com/bounswe/2021SpringGroup12/wiki/API-Documentation)
 
 # Requirements
 * [Related Software Systems Analysis Table](https://github.com/bounswe/2021SpringGroup12/wiki/Related-Softwares-Tables)
