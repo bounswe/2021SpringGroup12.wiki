@@ -3,6 +3,9 @@
 
 [home]: https://github.com/bounswe/2021SpringGroup12/wiki/Home
 
+## System Manual
+* [System Manual](https://github.com/bounswe/2021SpringGroup12/wiki/System-Manual)
+
 ## Repo Rules 
 * [Git Usage (Branching, Merging)][gitusage]
 
