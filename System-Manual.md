@@ -4,13 +4,18 @@
 
 ## System Requirements
 
-### - Android
+###  Android
 
 - Minimum Android Sdk version: **21** (Devices with SDK 21 or higher can run the application)
 - Compile SDK version: **31** (A computer with SDK 31 can compile the application to create '.apk' file)
 - Devices need Internet connection to run the application
 
-### - Frontend
+###  Backend
+
+- minimum JDK version: 11
+- Gradle
+
+###  Frontend
 
 - Minimum npm version: 8.0.0
 - One of web browsers: Chrome, firefox, safari
@@ -20,7 +25,7 @@
 
 ## Installation Instructions
 
-### - Android 
+###  Android 
 Opening the project using Android Studio:
 
 1) After cloning or downloading the project to your machine, you need to open [Android Studio](https://developer.android.com/studio)
@@ -37,7 +42,29 @@ Running the application on Emulator:
 1) Set-up an emulator device with at least SDK 21, using the instructions on this [page](https://developer.android.com/studio/run/managing-avds)
 2) Run the application on the created emulator using the instructions on this [page](https://developer.android.com/studio/run/emulator#runningapp)
 
-### - Frontend
+###  Backend
+
+To build the image we first need to build a bootable jar. Then we can create our image using Dockerfile provided, then run it with `docker-compose.yml` file and `docker-compose`.
+
+- To build the bootable jar of our application, in the root directory of our backend project we need to run:
+```
+./gradlew bootJar
+```
+
+- After gradle built our project, we can create our Docker Image by running
+```
+docker build . -t beabeeapp/beabee
+```
+in the same directory as before.
+
+- After creating our Docker Image we can run it using docker compose. In the parent directory of our application, run:
+```
+docker-compose up -d beabee-server
+```
+This will run our backend server and an PostgreSQL container at the same docker network. Even if you do not have PostgreSQL image in your system it will pull it from the DockerHub.
+
+###  Frontend
+
 Since the backend URL is hardcoded in the project files, first we need to clone the repository. Locate the index.tsx file. In that file change 
 
 ```
