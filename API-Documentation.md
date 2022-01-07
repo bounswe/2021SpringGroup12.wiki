@@ -1,0 +1,1 @@
+Documentation can be found [here](https://github.com/bounswe/2021SpringGroup12/blob/master/documentation/API_endpoints.pdf) in our repository.
