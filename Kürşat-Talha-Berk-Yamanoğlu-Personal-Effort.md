@@ -284,3 +284,112 @@ https://github.com/bounswe/2021SpringGroup12/wiki/Git-Usage-Rules-(Branching,-Me
 >   - **Type of Work:** Presentation
 
 > Total: 20 hours
+
+
+## Week #10 (14.12.2021 - 21.12.2021)
+
+> - 1.
+>   - **Task:** Writing individual report.
+>   - **Date and Time:** 18.12.2021
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Report, Milestone
+
+> - 1.
+>   - **Task:** Writing Executive Summary For Group Report.
+>   - **Date and Time:** 18.12.2021
+>   - **Duration:** 1 hour1
+>   - **Type of Work:** Report, Milestone
+
+> Total: 3 hours
+
+## Week #11 (21.12.2021 - 28.12.2021)
+
+> - 1.
+>   - **Task:** Attending group [meeting](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-%239-(21.12.2021)).
+>   - **Date and Time:** 21.12.2021, 15:00 - 17:00
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Meeting
+
+> - 2.
+>   - **Task:** Helping Refika design the marketplace page ui and logic [issue #449](https://github.com/bounswe/2021SpringGroup12/issues/449), [Meeting](https://github.com/bounswe/2021SpringGroup12/wiki/Meeting-Android-%23(28.12.2021))
+>   - **Date and Time:** 28.12.2021
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Meeting, Design
+
+> Total: 4 hours
+
+## Week #12 (28.12.2021 - 04.01.2022)
+
+> - 1.
+>   - **Task:** Attending group meeting at lab session.
+>   - **Date and Time:** 28.12.2021, 15:00 - 17:00
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Meeting
+
+> - 2.
+>   - **Task:** Fixing Goal/Subgoal/entity page issues, changing necessary parts according to the changes in backend [issue #447](https://github.com/bounswe/2021SpringGroup12/issues/447), [pr #531](https://github.com/bounswe/2021SpringGroup12/pull/531)
+>   - **Date and Time:** 30.12.2021-03.01.2022
+>   - **Duration:** 5 hours
+>   - **Type of Work:** Coding, Testing Backend
+
+> - 3.
+>   - **Task:** Discussing with Burakcan, and documenting Backend issues. [issue #523](https://github.com/bounswe/2021SpringGroup12/issues/523), [issue #526](https://github.com/bounswe/2021SpringGroup12/issues/526)
+>   - **Date and Time:** 03.01.2022
+>   - **Duration:** 4 hours
+>   - **Type of Work:** Coding, Meeting, Documenting issues
+
+> - 4.
+>   - **Task:** Discussing [issue #420](https://github.com/bounswe/2021SpringGroup12/issues/420) with the team, dispatching the pages to Refika and Ihsan, Adding Search Icon to top bar. [issue #440](https://github.com/bounswe/2021SpringGroup12/issues/440),[pr #452](https://github.com/bounswe/2021SpringGroup12/pull/452)
+>   - **Date and Time:** 31.12.2021
+>   - **Duration:** 1 hour
+>   - **Type of Work:** Coding, Designing, Management
+
+> - 5.
+>   - **Task:** Helping Refika's Marketplace with a custom view  -> [commit](https://github.com/bounswe/2021SpringGroup12/pull/432/commits/2629ed655bec2f33af0cfe0c1cf6260f7e255884), [pr #432](https://github.com/bounswe/2021SpringGroup12/pull/432)
+>   - **Date and Time:** 30.12.2021
+>   - **Duration:** 1 hour
+>   - **Type of Work:** Coding
+
+> - 6.
+>   - **Task:** Helping Ihsan's Feed Page with redirection. [pr #541](https://github.com/bounswe/2021SpringGroup12/pull/541)
+>   - **Date and Time:** 03.01.2022
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Coding, Meeting
+
+> - 7.
+>   - **Task:** Add and Remove Tag Feature [issue #542](https://github.com/bounswe/2021SpringGroup12/issues/542), [pr #545](https://github.com/bounswe/2021SpringGroup12/pull/545)
+>   - **Date and Time:** 03.01.2022
+>   - **Duration:** 1 hour
+>   - **Type of Work:** Coding
+
+> - 8.
+>   - **Task:** Terms&Conditions and Privacy Policy added to Android app [issue #546](https://github.com/bounswe/2021SpringGroup12/issues/546), [pr #547](https://github.com/bounswe/2021SpringGroup12/pull/547)
+>   - **Date and Time:** 03.01.2022
+>   - **Duration:** 1 hour 30 mins
+>   - **Type of Work:** Coding
+
+> - 9.
+>   - **Task:** Remove Deadline Feature From UI [issue #445](https://github.com/bounswe/2021SpringGroup12/issues/445) [pr #548](https://github.com/bounswe/2021SpringGroup12/pull/548)
+>   - **Date and Time:** 03.01.2022
+>   - **Duration:** 30 mins
+>   - **Type of Work:** Coding
+
+> - 10.
+>   - **Task:** Reviewing Refika's prs and merging them with her. [pr #432](https://github.com/bounswe/2021SpringGroup12/pull/432), [pr #474](https://github.com/bounswe/2021SpringGroup12/pull/474), [pr #477](https://github.com/bounswe/2021SpringGroup12/pull/477), [pr #505](https://github.com/bounswe/2021SpringGroup12/pull/505), [pr #506](https://github.com/bounswe/2021SpringGroup12/pull/506), [pr #508](https://github.com/bounswe/2021SpringGroup12/pull/508), [pr #511](https://github.com/bounswe/2021SpringGroup12/pull/511)
+>   - **Date and Time:** 03.01.2022
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Coding, Reviewing
+
+> - 11.
+>   - **Task:** Reviewing Ihsan's prs and merging them with him. [pr #467](https://github.com/bounswe/2021SpringGroup12/pull/467), [pr #509](https://github.com/bounswe/2021SpringGroup12/pull/509)
+>   - **Date and Time:** 03.01.2022
+>   - **Duration:** 1 hour
+>   - **Type of Work:** Coding, Reviewing
+
+> - 12.
+>   - **Task:** Creating data for the scenario and preparing for presentation.
+>   - **Date and Time:** 04.12.2021
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Presentation
+
+> Total: 21.5 hours
