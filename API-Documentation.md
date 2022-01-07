@@ -1,1 +1,17 @@
-Documentation can be found [here](https://github.com/bounswe/2021SpringGroup12/blob/master/documentation/API_endpoints.pdf) in our repository.
+Documentation can also be found [here](https://github.com/bounswe/2021SpringGroup12/blob/master/documentation/API_endpoints.pdf) in our repository in pdf format.
+
+![API_endpoints-01](https://user-images.githubusercontent.com/47869761/148524337-6784f0f7-9390-4235-9760-029f67b37a3a.jpg)
+![API_endpoints-02](https://user-images.githubusercontent.com/47869761/148524380-3781ddec-d596-442d-a3d4-bd8015deafbe.jpg)
+![API_endpoints-03](https://user-images.githubusercontent.com/47869761/148524384-efd9a101-6215-4092-867c-05b67b863c64.jpg)
+![API_endpoints-04](https://user-images.githubusercontent.com/47869761/148524388-3cf670e1-ce98-456a-a22a-b861edfb6ca2.jpg)
+![API_endpoints-05](https://user-images.githubusercontent.com/47869761/148524393-826a3764-a1c8-435b-9c42-c4cd74d7d691.jpg)
+![API_endpoints-06](https://user-images.githubusercontent.com/47869761/148524398-4f9c67bb-039d-426e-9382-2805a9fae2c9.jpg)
+![API_endpoints-07](https://user-images.githubusercontent.com/47869761/148524400-9a1324ae-8f7e-4cc3-98c6-92146e8ba7c4.jpg)
+![API_endpoints-08](https://user-images.githubusercontent.com/47869761/148524444-8b216865-1a72-4659-bebe-25984604ed11.jpg)
+![API_endpoints-09](https://user-images.githubusercontent.com/47869761/148524448-74d6f283-d76f-46a9-ad85-fe90f9b971bf.jpg)
+![API_endpoints-10](https://user-images.githubusercontent.com/47869761/148524451-4072c501-0dc3-465a-99fa-1fe2fa9a9a1d.jpg)
+![API_endpoints-11](https://user-images.githubusercontent.com/47869761/148524454-ca16c546-831b-435f-89f5-8f8aee6fd6e6.jpg)
+![API_endpoints-12](https://user-images.githubusercontent.com/47869761/148524455-bbc7d13f-e9a3-4410-9119-f93ea02381ca.jpg)
+![API_endpoints-13](https://user-images.githubusercontent.com/47869761/148524458-43e891a4-dca2-4414-8d82-45be1bc9017a.jpg)
+![API_endpoints-14](https://user-images.githubusercontent.com/47869761/148524459-5d87fe2e-3950-4734-a920-d04c97263b83.jpg)
+![API_endpoints-15](https://user-images.githubusercontent.com/47869761/148524461-23b3bee4-adab-455c-be56-28a0bffa02b3.jpg)
