@@ -6,6 +6,8 @@ You can reach all the pages via sidebar as well. <br>
 ## Beabee
 ![BeABee (6)](https://user-images.githubusercontent.com/63856065/140909377-5c06921c-47af-4740-ab62-d79fe2111321.JPEG)
 
+## System Manual
+* [System Manual](https://github.com/bounswe/2021SpringGroup12/wiki/System-Manual)
 ---
 
 ## Group Members 🏃 🏃  
