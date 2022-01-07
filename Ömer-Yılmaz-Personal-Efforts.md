@@ -382,3 +382,89 @@ Total time: 1 hour
 >   - **Type of Work:** Presentation
 
 > Total: 16 hours
+
+## Week #10 (14.12.2021 - 21.12.2021)
+
+
+> - 1.
+>   - **Task:** Attending group meeting at lab session.
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Meeting
+
+> - 2.
+>   - **Task:** Meeting with Batuhan to clear the entity-goal structure
+>   - **Duration:** 1 hours
+>   - **Type of Work:** Meeting
+
+> Total: 3 hours
+
+## Week #11 (21.12.2021 - 28.12.2021)
+
+
+> - 1.
+>   - **Task:** Attending the lab hour group meeting
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Meeting
+
+> - 2.
+>   - **Task:** Frontend group meeting to generally investigate what we will do and arrange our work
+>   - **Duration:** 1 hour
+>   - **Type of Work:** Meeting
+
+> Total: 3 hours
+
+## Week #12 (28.12.2021 - 04.01.2022)
+
+
+> - 1.
+>   - **Task:** Attending the lab hour group meeting
+>   - **Duration:** 2 hours
+>   - **Type of Work:** Meeting
+
+> - 2.
+>   - **Task:** Create Profile page for users
+>   - **Issues and Pull Requests:** https://github.com/bounswe/2021SpringGroup12/issues/444 https://github.com/bounswe/2021SpringGroup12/pull/530
+>   - **Duration:** 4 hour
+>   - **Type of Work:** Code, Implementation
+
+> - 3.
+>   - **Task:** Creating unittests for goal, group goal pages
+>   - **Issues and Pull Requests:**  https://github.com/bounswe/2021SpringGroup12/issues/446 https://github.com/bounswe/2021SpringGroup12/issues/527 https://github.com/bounswe/2021SpringGroup12/pull/539
+>   - **Duration:** 2 hour
+>   - **Type of Work:** Code, Implementation
+
+
+> - 4.
+>   - **Task:** Displaying group goals has a problem
+>   - **Issues and Pull Requests:** https://github.com/bounswe/2021SpringGroup12/issues/518 https://github.com/bounswe/2021SpringGroup12/pull/532
+>   - **Duration:** 2 hour
+>   - **Type of Work:** Coding, Bugfix
+
+
+> - 5.
+>   - **Task:** Create publish, republish, unpublish buttons for the goal
+>   - **Issues and Pull Requests:** https://github.com/bounswe/2021SpringGroup12/issues/533 https://github.com/bounswe/2021SpringGroup12/pull/536
+>   - **Duration:** 2 hour
+>   - **Type of Work:** Coding, Implementation
+
+
+> - 6.
+>   - **Task:** Edit Goal page is not loading
+>   - **Issues and Pull Requests:** https://github.com/bounswe/2021SpringGroup12/issues/537 https://github.com/bounswe/2021SpringGroup12/pull/538
+>   - **Duration:** 1 hour
+>   - **Type of Work:** Code, Implementation
+
+> - 7.
+>   - **Task:** Prototype pages for Goal, subgoal and entities.
+>   - **Issues and Pull Requests:** https://github.com/bounswe/2021SpringGroup12/issues/540 https://github.com/bounswe/2021SpringGroup12/pull/544
+>   - **Duration:** 4 hour
+>   - **Type of Work:** Code, Implementation
+
+
+> - 8.
+>   - **Task:** Meeting for Final Milestone presentation 
+>   - **Duration:** 2 hour 
+>   - **Type of Work:** Meeting
+
+
+> Total: 19 hours
