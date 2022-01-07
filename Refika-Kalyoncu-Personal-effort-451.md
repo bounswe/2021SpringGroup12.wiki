@@ -327,3 +327,19 @@
 >   - **Task:** Reviewed Berk's PR [pr #531](https://github.com/bounswe/2021SpringGroup12/pull/531)
 >   - **Duration:** 30 min
 >   - **Type of Work:** Review
+> - 9.
+>   - **Task:** Reviewed Berk's PR [pr #548](https://github.com/bounswe/2021SpringGroup12/pull/548)
+>   - **Duration:** 30 min
+>   - **Type of Work:** Review
+> - 10.
+>   - **Task:** Reviewed Berk's PR [pr #547](https://github.com/bounswe/2021SpringGroup12/pull/547)
+>   - **Duration:** 30 min
+>   - **Type of Work:** Review
+> - 11.
+>   - **Task:** Reviewed Berk's PR [pr #545](https://github.com/bounswe/2021SpringGroup12/pull/545)
+>   - **Duration:** 30 min
+>   - **Type of Work:** Review
+> - 12.
+>   - **Task:** Preperation of customer meeting : we decided on what should be the scenario be for the customer meeting and what should we show to customer 
+>   - **Duration:** 2 hours 
+>   - **Type of Work:** Review
