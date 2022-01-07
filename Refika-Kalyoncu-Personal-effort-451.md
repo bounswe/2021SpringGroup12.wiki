@@ -342,4 +342,4 @@
 > - 12.
 >   - **Task:** Preperation of customer meeting : we decided on what should be the scenario be for the customer meeting and what should we show to customer 
 >   - **Duration:** 2 hours 
->   - **Type of Work:** Review
+>   - **Type of Work:** Meeting
