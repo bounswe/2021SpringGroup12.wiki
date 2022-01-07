@@ -65,8 +65,13 @@ You can reach all the pages via sidebar as well. <br>
 * [Meeting #7 (30.11.2021)][Meeting7]
 * [Meeting #9 (21.12.2021)][Meeting9]
 
+
 ## Milestone Reports (CMPE451)
 * [Milestone 1](https://github.com/bounswe/2021SpringGroup12/blob/master/deliverables/CM1-Group12.pdf)
+* [Milestone 2](https://github.com/bounswe/2021SpringGroup12/blob/master/deliverables/CM2-Group12.pdf)
+
+## Documentation
+* [API Documentation](https://github.com/bounswe/2021SpringGroup12/wiki/API-Documentation)
 
 
 ## Requirements
