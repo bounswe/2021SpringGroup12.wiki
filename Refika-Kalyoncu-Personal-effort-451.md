@@ -190,7 +190,7 @@
 >   - **Duration:** 1 hour
 >   - **Type of Work:** Coding 
 > - 5.
->   - **Task:** Initiliazation of the clipboard for copying token 
+>   - **Task:** Initialization of the clipboard for copying token 
 >   - **Date and Time:** 9.12.2021
 >   - **Duration:** 30 minutes
 >   - **Type of Work:** Coding
@@ -224,7 +224,7 @@
 >   - **Task:** Preparing the scenario for customer meeting 
 >   - **Date and Time:** 14.12.2021
 >   - **Duration:** 1 hour
->   - **Type of Work:** Meeting,Customer Meeting
+>   - **Type of Work:** Meeting, Customer Meeting
 ## Week #10 (15.12.2021 - 22.12.2021)
 
 > - 1.
@@ -269,11 +269,11 @@
 >   - **Duration:** 30 mins
 >   - **Type of Work:** Meeting
 > - 7.
->   - **Task:** Reorganizing the goalpage to add publish feature which can be seen in following pr: [pr #432](https://github.com/bounswe/2021SpringGroup12/pull/432)
+>   - **Task:** Reorganizing the goal page to add publish feature which can be seen in following pr: [pr #432](https://github.com/bounswe/2021SpringGroup12/pull/432)
 >   - **Duration:** 30 mins
 >   - **Type of Work:** coding
 > - 8.
->   - **Task:** Preparing the protoype detail page and making neccessary connections which can be seen in following commit: https://github.com/bounswe/2021SpringGroup12/pull/432/commits/837ec4ebece5e744d7b21d86c9e1ddededbfa9e1
+>   - **Task:** Preparing the prototype detail page and making necessary connections which can be seen in following commit: https://github.com/bounswe/2021SpringGroup12/pull/432/commits/837ec4ebece5e744d7b21d86c9e1ddededbfa9e1
 >   - **Duration:** 3 hours
 >   - **Type of Work:** coding
 > - 9.
@@ -289,14 +289,14 @@
 >   - **Duration:** 1 hour
 >   - **Type of Work:** coding
 > - 12.
->   - **Task:** Merging all pr requests and handlng errors and conflicts about merging, since I send the pr to master and accidentally merged it I had to fixed it.[pr #479](https://github.com/bounswe/2021SpringGroup12/pull/479) is the last pr I merged ,[pr #477](https://github.com/bounswe/2021SpringGroup12/pull/477) is the pr I merged to master and [pr #478](https://github.com/bounswe/2021SpringGroup12/pull/478) is the pr where I revert the merge to master
+>   - **Task:** Merging all pr requests and handling errors and conflicts about merging, since I send the pr to master and accidentally merged it I had to fixed it.[pr #479](https://github.com/bounswe/2021SpringGroup12/pull/479) is the last pr I merged ,[pr #477](https://github.com/bounswe/2021SpringGroup12/pull/477) is the pr I merged to master and [pr #478](https://github.com/bounswe/2021SpringGroup12/pull/478) is the pr where I revert the merge to master
 >   - **Duration:** 2 hours
 >   - **Type of Work:** git
 
 ## Week #11 (31.12.2021 - 6.12.2021)
 
 > - 1.
->   - **Task:** With respect to changes in backnd,Adding name and surname fields to sign-in and log-in pages. The sorresponding issue is:[issue #491](https://github.com/bounswe/2021SpringGroup12/issues/491) and the corresponding pr is:[pr#505](https://github.com/bounswe/2021SpringGroup12/pull/505)
+>   - **Task:** With respect to changes in backend, Adding name and surname fields to sign-in and log-in pages. The corresponding issue is:[issue #491](https://github.com/bounswe/2021SpringGroup12/issues/491) and the corresponding pr is:[pr#505](https://github.com/bounswe/2021SpringGroup12/pull/505)
 >   - **Duration:** 1 hour
 >   - **Type of Work:** Coding
 > - 2.
@@ -308,7 +308,7 @@
 >   - **Duration:** 1 hour
 >   - **Type of Work:** Coding
 > - 4.
->   - **Task:** Since I couldnt find the right version of prototype view I had to reimplement it in following pr:[pr #511](https://github.com/bounswe/2021SpringGroup12/pull/511)
+>   - **Task:** Since I couldn't find the right version of prototype view I had to reimplement it in following pr:[pr #511](https://github.com/bounswe/2021SpringGroup12/pull/511)
 >   - **Duration:** 2 hours
 >   - **Type of Work:** Coding
 > - 5.
@@ -343,3 +343,15 @@
 >   - **Task:** Preperation of customer meeting : we decided on what should be the scenario be for the customer meeting and what should we show to customer 
 >   - **Duration:** 2 hours 
 >   - **Type of Work:** Meeting
+> - 13.
+>   - **Task:** Preperation of Individual Report 
+>   - **Duration:** 4 hours 
+>   - **Type of Work:** Report
+> - 14.
+>   - **Task:** Preparing over 50 relalistic posts for the database 
+>   - **Duration:** 2 hours 
+>   - **Type of Work:** Data preperation 
+> - 15.
+>   - **Task:** Preparing User Manual for Groupgoal, Rating and Analytics 
+>   - **Duration:** 4 hours 
+>   - **Type of Work:** User Manual 
