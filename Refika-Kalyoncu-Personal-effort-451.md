@@ -293,7 +293,7 @@
 >   - **Duration:** 2 hours
 >   - **Type of Work:** git
 
-## Week #11 (31.12.2021 - 6.12.2021)
+## Week #11 (31.12.2021 - 7.12.2021)
 
 > - 1.
 >   - **Task:** With respect to changes in backend, Adding name and surname fields to sign-in and log-in pages. The corresponding issue is:[issue #491](https://github.com/bounswe/2021SpringGroup12/issues/491) and the corresponding pr is:[pr#505](https://github.com/bounswe/2021SpringGroup12/pull/505)
