@@ -141,3 +141,62 @@
 
 > Total: 8 hours
 
+## Week #10 (21.12.2021 - 28.12.2021)
+
+> - 1.
+>   - **Task:** Implement Analytics Page.
+>   - **Date and Time:** 23.12.2021
+>   - **Duration:** 2
+>   - **Type of Work:** Coding
+
+> - 2.
+>   - **Task:** Update layout and alignment of Goals page.
+>   - **Date and Time:** 26.12.2021
+>   - **Duration:** 4
+>   - **Type of Work:** Coding
+
+> - 3.
+>   - **Task:** Implement Analytics Page.
+>   - **Date and Time:** 26.12.2021
+>   - **Duration:** 2
+>   - **Type of Work:** Coding
+
+
+
+> Total: 8 hours
+
+## Week #11 (28.12.2021 - 04.12.2022)
+
+> - 1.
+>   - **Task:** Implement Analytics Page.
+>   - **Date and Time:** 29.12.2021
+>   - **Duration:** 2
+>   - **Type of Work:** Coding
+
+> - 2.
+>   - **Task:** Implement reset password page.
+>   - **Date and Time:** 29.12.2021
+>   - **Duration:** 2
+>   - **Type of Work:** Coding
+
+> - 3.
+>   - **Task:** Implement privacy policy and terms and conditions.
+>   - **Date and Time:** 03.01.2022
+>   - **Duration:** 4
+>   - **Type of Work:** Coding
+
+> - 4.
+>   - **Task:** Implement frontend unit tests.
+>   - **Date and Time:** 04.01.2022
+>   - **Duration:** 2
+>   - **Type of Work:** Coding
+
+> - 5.
+>   - **Task:** Implement search page.
+>   - **Date and Time:** 04.01.2022
+>   - **Duration:** 4
+>   - **Type of Work:** Coding
+
+
+> Total: 14 hours
+
